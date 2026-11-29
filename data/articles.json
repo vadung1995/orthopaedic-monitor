@@ -1,5 +1,390 @@
 [
   {
+    "id": "PMC:PMC13813807",
+    "title": "The lateral (modified paramedian) approach versus the conventional paramedian approach for spinal anesthesia in patients aged ≥80 years undergoing hip surgery: a retrospective cohort study",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Zhou J, Cui L, Zhang Z, Lin Z.",
+    "published_date": "2026-11-28",
+    "doi": "",
+    "pmid": "",
+    "url": "https://europepmc.org/article/PMC/PMC13813807",
+    "abstract": "",
+    "open_access": true,
+    "publication_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/21925682261509576",
+    "title": "Mapping Invasiveness in Metastatic Spinal Tumor Surgery: A Scoping Review of Operative Surrogates.",
+    "journal": "Global Spine Journal",
+    "journal_list": "A",
+    "authors": "De la Garza Ramos R, Weber MH, Charest-Morin R, Pahuta M, Patel SS, MacLean MA, Versteeg AL, Sahgal A, Rhines LD, Sciubba DM, Netzer C, Dea N, Verlaan JJ, Gasbarrini A, Reynolds JJ, Barzilai O, Bettegowda C, Fisher CG, Gokaslan ZL, Lazary A, Laufer I, Shin JH, Goodwin CR, AO Spine Knowledge Forum Tumor.",
+    "published_date": "2026-11-28",
+    "doi": "10.1177/21925682261509576",
+    "pmid": "43104801",
+    "url": "https://doi.org/10.1177/21925682261509576",
+    "abstract": "Study DesignScoping Review.ObjectiveTo identify operative variables and associated clinical outcomes reported in metastatic spinal tumor surgery (MSTS) that may inform the characterization of surgical invasiveness.MethodsA literature search of PubMed/MEDLINE covered January 1, 2009 to February 29, 2024. The search included terms related to operative variables, complications, and outcomes. Descriptive statistics and a narrative synthesis summarized operative characteristics, perioperative metrics, and clinical outcomes, distinguishing univariable from multivariable analyses.ResultsA total of 78 articles were included, with reported sample sizes totaling 86,353 patients. Reported variables were organized into eleven descriptive categories. One study explicitly assessed invasiveness using an MSTS-specific index, while another used a general spine surgery index. Frequently reported outcome measures included perioperative complications, blood loss, and length of stay. Higher complication rates were associated with surgical technique, greater operative extent, combined approaches, and emergency surgery in some studies. Overall, 53 of 78 studies (68%) reported at least one statistically significant association between operative variables and outcomes. Among these, 28 (53%) performed multivariable analyses, whereas 25 (47%) performed univariable analyses only.ConclusionA widely accepted framework for characterizing surgical invasiveness in MSTS remains lacking. Explicit measurement was uncommon, and reported associations were heterogeneous and frequently based on univariable analyses, limiting conclusions about independent associations. These findings underscore the need for further development and validation of an invasiveness framework to provide a common language for describing surgical extent in this population.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s11701-026-04252-1",
+    "title": "Thirty-day perioperative safety of robotic-assisted reverse shoulder arthroplasty during early adoption.",
+    "journal": "Journal of Robotic Surgery",
+    "journal_list": "B",
+    "authors": "Singh D, Nagra MS, Nocek M, Buac NP, Randall ZD, Menendez ME.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s11701-026-04252-1",
+    "pmid": "43102697",
+    "url": "https://doi.org/10.1007/s11701-026-04252-1",
+    "abstract": "Robotic assistance can improve the accuracy and reproducibility of glenoid preparation in reverse shoulder arthroplasty (rTSA), but its early perioperative safety profile remains poorly characterized. This study evaluated 30-day complications and healthcare utilization following robotic-assisted rTSA during early clinical adoption. We retrospectively reviewed 75 consecutive patients who underwent completed primary elective robotic-assisted rTSA using the Mako system (Stryker, Kalamazoo, MI) at an ambulatory surgery center by a single fellowship-trained surgeon between October 2025 and July 2026, beginning with the surgeon's first robotic-assisted case. One additional robotic case was converted to manual technique and was not included. Electronic health record encounters were reviewed for events occurring within 30 days of surgery. Events were adjudicated for surgical attribution and graded using the Clavien-Dindo classification. We report the surgical-complication rate and an all-cause adverse-event rate, and compared NSQIP-defined complications with age-standardized expected rates from published data. Mean age was 70.1 ± 8.0 years, and 42.7% of patients were ASA class III. Seventy patients (93.3%) were discharged on the day of surgery. Median operative time was 78 min; it was longer for cases 1-20 (median 94.5 min) than for cases 21-75 (74 min). There were no failed registrations, checkpoint or array problems, or abandoned procedures among the 75 completed cases. Four patients (5.3%; 95% CI, 1.5%-13.1%) experienced complications attributable to surgery: three wound-related events and one minimally displaced coracoid tip fracture (Clavien-Dindo Grade I in three, Grade II in one). No complication required procedural intervention. A transient brachial plexopathy of indeterminate cause was not counted; counting it gives 5 patients (6.7%). Counting every event regardless of attribution, 25 patients (33.3%; 95% CI, 22.9%-45.2%) had at least one adverse event. NSQIP-defined complications occurred in 4 patients (5.3%) versus 6.5 expected (8.6%) from age-standardized published rates. No dislocations, deep infections, periprosthetic fractures, glenoid component failures, reoperations, venous thromboembolic events, or deaths occurred within 30 days. Five patients (6.7%) presented to the emergency department, five (6.7%) had an unplanned same-day admission, and one (1.3%) was readmitted with acute kidney injury attributed to NSAID exposure. In this early-adoption series, robotic-assisted rTSA using the Mako system was followed by a low rate of surgical complications, with no reoperations and no Grade III-V events within 30 days. Larger and longer-term studies are needed to determine whether the accuracy of robotic glenoid preparation translates into better implant survivorship or function.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s11701-026-04249-w",
+    "title": "The anatomical origin of varus predicts the pattern of intraoperative gap imbalance and the correction required to balance the knee in robotic-assisted total knee arthroplasty: a retrospective cohort study.",
+    "journal": "Journal of Robotic Surgery",
+    "journal_list": "B",
+    "authors": "Li H, Ma Q, Liu H, Liu T, Ma J, Wang B.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s11701-026-04249-w",
+    "pmid": "43102522",
+    "url": "https://doi.org/10.1007/s11701-026-04249-w",
+    "abstract": "Varus knees with similar overall alignment may differ considerably in joint line orientation and soft-tissue tension according to the bony origin of varus. We investigated whether this anatomical origin predicts the pattern of intraoperative gap imbalance, and whether knees of different origins achieve similar final gaps and outcomes. Patients with primary osteoarthritis undergoing robotic-assisted total knee arthroplasty (RA-TKA) were retrospectively classified by the medial proximal tibial angle (MPTA) and mechanical lateral distal femoral angle (mLDFA) as tibial, femoral, combined or intra-articular phenotypes. Outcomes were initial and final medial and lateral gaps in extension and flexion, implant adjustment, resection thicknesses, and 12-month Knee Society Score (KSS) and Forgotten Joint Score-12 (FJS-12). Ninety-seven knees were analysed. Initial gap imbalance was position specific (phenotype × position interaction, P = 0.005): femoral and combined phenotypes had a wider lateral gap in extension, and tibial and combined phenotypes a tighter medial gap in flexion. Mediolateral resection asymmetry and total implant adjustment differed among phenotypes (all P < 0.01), but the final maximal absolute gap difference did not (medians ≤ 1.0 mm; P = 0.351); 94.8% achieved simultaneous extension and flexion balance. At 12 months, KSS was 3.4 points lower in the combined than the intra-articular phenotype (P = 0.028), below the minimal clinically important difference. The anatomical origin of varus predicts the pattern of intraoperative gap imbalance in RA-TKA. Although resection and implant adjustment differ among phenotypes, similar postoperative gap balance and clinical outcomes can be achieved.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Digital Orthopaedics & Surgical Technology"
+    ],
+    "matched_keywords": [
+      "robotic-assisted total knee arthroplasty"
+    ]
+  },
+  {
+    "id": "doi:10.1007/s11701-026-04242-3",
+    "title": "Remote robotic surgery for orthopedic trauma and spinal procedures: a systematic review and meta-analysis.",
+    "journal": "Journal of Robotic Surgery",
+    "journal_list": "B",
+    "authors": "Hammadeh BM, Al-Qunbar A, Hussein AM, Al-Barbarawi MK.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s11701-026-04242-3",
+    "pmid": "43102518",
+    "url": "https://doi.org/10.1007/s11701-026-04242-3",
+    "abstract": "Fifth-generation (5G) mobile networks allow an expert surgeon to plan and control orthopedic robots in distant hospitals, but evidence on the performance and safety of this approach remains scattered across small studies. We aim to synthesize the technical feasibility, implant accuracy, perioperative efficiency, and safety of 5G telerobotic surgery for orthopedic trauma and spinal disorders. We searched PubMed, Scopus, Web of Science, and CENTRAL for clinical studies of 5G telerobotic orthopedic trauma or spine surgery, in which a surgeon at a different site controls a robotic arm over a 5G network. We pooled outcomes reported by at least three studies with random-effects standardized mean differences (SMD), generalized linear mixed models for proportions, or exact intervals for pooled counts. Five non-randomized studies from two Chinese expert centers (343 patients; 176 treated remotely) met the criteria. Compared with local robot-assisted surgery, 5G telerobotic surgery showed no significant difference in operative time (three studies, 316 patients; SMD - 0.12, 95% CI -0.61 to 0.36; I² = 0%) or blood loss (SMD - 0.23, 95% CI -0.72 to 0.26; I² = 0%); intervals were wide. Breach-free screw placement was 98.6% (213 of 216) for pelvic and acetabular screws and 86.7% (104 of 120) for pedicle screws graded Gertzbein-Robbins A (97.5% grade A or B); an exploratory overall estimate was 96.2% (95% CI 67.3% to 99.7%) with substantial heterogeneity. All 176 procedures in five studies reached completion as planned (95% CI 97.9% to 100%), without network failure (0 of 176; 95% CI 0% to 2.1%) or robot malfunction (0 of 150); no neurovascular injury occurred in 70 patients followed to day 5 or discharge or in 106 followed for 6 to 16 months, and no surgical-site infection in 106 patients (two studies). These findings are preliminary and show technical feasibility only. In five small non-randomized studies from two Chinese expert centers, 5G telerobotic orthopedic trauma and spine surgery was completed as planned in all reported procedures, pelvic screw accuracy was high, and no network or robot failures were reported. No statistically significant difference in operative time or blood loss versus local robot-assisted surgery was detected, but the intervals were wide, equivalence was not tested, and confounding and selection bias cannot be excluded. Short follow-up, sparse network data, and the expert-center setting preclude conclusions about equivalence, long-term safety, or generalizability; prospective multicenter comparative studies should precede wider adoption.",
+    "open_access": false,
+    "publication_types": [
+      "Meta-Analysis",
+      "IM",
+      "Systematic Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Digital Orthopaedics & Surgical Technology"
+    ],
+    "matched_keywords": [
+      "robot-assisted surgery",
+      "robotic surgery"
+    ]
+  },
+  {
+    "id": "doi:10.1016/j.knee.2026.104691",
+    "title": "Reliability of the Patellar Stability Flexion Test (PSFT): a novel approach to assessing patellofemoral stability.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Mieth Alviar K, Duperly J, Rojas Lievano J, Carrillo Arango G, Zayed G, Lizarazo Vera JP, Camacho A, Alarcón Perico D.",
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.knee.2026.104691",
+    "pmid": "43103024",
+    "url": "https://doi.org/10.1016/j.knee.2026.104691",
+    "abstract": "The Patellar Stability Flexion Test (PSFT) is a novel clinical maneuver that quantifies the minimum knee flexion angle at which the patella achieves stability without lateral displacement during a manual translational stress maneuver. This study evaluated its inter- and intra-observer reliability. In the volunteer cohort (85 asymptomatic volunteers; 170 knees; 58.8% female; mean age 20 ± 2 years; mean body mass index [BMI] 22.5 ± 3.1 kg/m2), three orthopedic surgeons independently performed the PSFT, blinded to each other's ratings, to assess inter-observer reliability. In the patient cohort (124 knee clinic patients; 248 knees; 80.6% female; mean age 37.9 ± 14.5 years; mean BMI 22.9 ± 3.1 kg/m2), each patient was assessed twice by the same surgeon (median interval 34 days, interquartile range [IQR] 16-77), blinded to their own prior measurement, to assess intra-observer reliability. Patellar stability was categorized as stable ( 70°). Reliability was quantified using Gwet's AC1 coefficient with 95% confidence intervals. Inter-observer reliability was substantial (AC1 = 0.73, 95% confidence interval [CI] 0.67-0.79). Intra-observer reliability ranged from substantial to almost perfect (Surgeon 1: 0.91, 95% CI 0.85-0.97; Surgeon 2: 0.77, 95% CI 0.66-0.88; Surgeon 3: 0.73, 95% CI 0.59-0.88). Agreement between pairs of surgeons ranged from 0.64 to 0.83. Reliability did not differ meaningfully between right and left knees. The PSFT showed substantial-to-almost-perfect inter- and intra-observer agreement in stability category across three examiners. Its diagnostic accuracy and clinical utility were not evaluated.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "PMC:PMC13814093",
+    "title": "National Accreditation Council for Graduate Medical Education Case Log Analysis Reveals Persistently Low Elbow Arthroscopy Exposure and a Declining Share of Total Arthroscopy Experience",
+    "journal": "Arthroscopy, Sports Medicine, and Rehabilitation",
+    "journal_list": "A",
+    "authors": "Hayes T, Galvin J, Patterson B, Buckwalter J, Karam M.",
+    "published_date": "2026-11-27",
+    "doi": "",
+    "pmid": "",
+    "url": "https://europepmc.org/article/PMC/PMC13814093",
+    "abstract": "",
+    "open_access": true,
+    "publication_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s11657-026-01806-6",
+    "title": "Mediterranean diet adherence and the association between vitamin D status and bone resorption among women within 10 years after menopause.",
+    "journal": "Archives of Osteoporosis",
+    "journal_list": "A",
+    "authors": "Domingo-Molina R, Sañudo B, Tejero S, Reverte-Pagola G, Martínez-Maestre MÁ.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s11657-026-01806-6",
+    "pmid": "43104170",
+    "url": "https://doi.org/10.1007/s11657-026-01806-6",
+    "abstract": "In women within 10 years after menopause, an interaction between Mediterranean diet adherence and 25-hydroxyvitamin D concentrations was observed for C-terminal telopeptide of type I collagen (CTX), but not bone mineral density or 3D-derived bone parameters. A positive association between serum 25(OH)D concentrations and CTX was observed only among women with low adherence to the Mediterranean diet. To evaluate whether adherence to a Mediterranean dietary pattern modifies the association between serum 25-hydroxyvitamin D [25(OH)D] concentrations and bone outcomes in women within 10 years after menopause. This cross-sectional study included 120 postmenopausal women. Adherence to the Mediterranean diet was assessed using the Mediterranean Diet Score (MDS; range 0-9). Bone outcomes included bone mineral density, three-dimensional DXA-derived structural parameters, and bone turnover markers, including C-terminal telopeptide of type I collagen (CTX) and procollagen type I N-terminal propeptide (P1NP). Multivariable linear regression models were used to assess interactions between serum 25(OH)D concentrations and MDS. Serum 25(OH)D concentrations increased across MDS categories (P = 0.025). No significant interactions were observed for bone mineral density, three-dimensional DXA-derived structural parameters, or P1NP. In contrast, a significant interaction was identified for CTX (β = -0.00063, 95% confidence interval -0.00113 to -0.00013; P = 0.013), which remained significant after adjustment for body composition variables. A positive association between serum 25(OH)D concentrations and CTX was observed only among women with low adherence to the Mediterranean diet. In women within 10 years after menopause, Mediterranean diet adherence was associated with differences in the relationship between vitamin D status and bone resorption, but not structural bone outcomes. The CTX interaction was observed in an exploratory cross-sectional analysis and should therefore be considered hypothesis-generating.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s00296-026-06361-4",
+    "title": "Increased patellar tendon and plantar fascia stiffness in radiographic axial spondyloarthritis: a cross-sectional ultrasonography and shear-wave elastography study.",
+    "journal": "Rheumatology International",
+    "journal_list": "B",
+    "authors": "Erdoğan MK, Yağcı İ.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s00296-026-06361-4",
+    "pmid": "43102527",
+    "url": "https://doi.org/10.1007/s00296-026-06361-4",
+    "abstract": "This study aimed to evaluate multiple entheseal sites using ultrasonography and shear-wave elastography (SWE) in patients with radiographic axial spondyloarthritis (r-axSpA). Patients aged 18-65 years fulfilled the 2009 ASAS classification criteria for r-axSpA and healthy volunteers were enrolled. Twelve entheseal sites were assessed bilaterally: the triceps tendon, quadriceps tendon, proximal and distal patellar tendon insertions, Achilles tendon, and plantar fascia. The Madrid Sonographic Enthesitis Index (MASEI) was used to quantify entheseal pathology. SWE measurements were obtained from each tendon; the patellar tendon, Achilles tendon, and plantar fascia were each divided into proximal, middle, and distal thirds. Intra- and inter-rater reliability were assessed using the intraclass correlation coefficient (ICC). 36 patients with r-axSpA and 35 healthy controls were included. The total MASEI score was significantly higher in the r-axSpA group (25.27 ± 10.94 vs. 10.25 ± 5.43, p < 0.001). SWE revealed significantly increased stiffness at the bilateral patellar tendon and plantar fascia, the left triceps tendon, and the middle portion of the left Achilles tendon in patients compared to controls. SWE stiffness showed no consistent correlations with demographic or clinical variables; only isolated, unilateral weak-to-moderate correlations were observed with disease duration, BASFI, and MASEI at specific entheseal sites (rho = 0.33-0.52; all p < 0.05). SWE measurements showed good-to-excellent intra-rater (ICC 0.841-0.999) and moderate-to-excellent inter-rater reliability (ICC 0.640-0.999) across all evaluated entheses. Tendon stiffness assessed by SWE is increased at multiple entheseal sites in r-axSpA, extending beyond the Achilles tendon to the patellar tendon and plantar fascia. The limited and site-specific correlations with clinical and sonographic measures can suggest that SWE may provide complementary information on entheseal involvement, although its relationship with disease characteristics requires further investigation.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.knee.2026.104702",
+    "title": "High overall return-to-sport rates but lower return to preinjury level and predominantly time-based clearance after medial patellofemoral ligament reconstruction: a systematic review.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "van der List JP, Taoufik T, Levens E, Magnussen RA, Flanigan DC.",
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.knee.2026.104702",
+    "pmid": "43103022",
+    "url": "https://doi.org/10.1016/j.knee.2026.104702",
+    "abstract": "To assess return to sport (RTS) rates and previous level RTS following medial patellofemoral ligament reconstruction (MPFLR), patient-reported outcome measures (PROMs), and rehabilitation and conditional criteria for RTS in the literature. In this systematic review with meta-analysis, databases of PubMed, Embase, and Cochrane were searched for studies reporting RTS criteria between 2010 and 2025. Exclusion criteria consisted of concomitant bony or restorative cartilage procedures. Meta-analysis was performed using random effect models and presented as estimated mean [95% confidence intervals]. Thirty-eight studies (2133 knees) were included with mean age of 21 years (mean range 12-26 years), 62% females, and mean follow-up of 3.5 years (mean range 1.8-9.7 years). An overall RTS of 91.6% [87.8-94.4] was reported with mean time to RTS of 6.4 months [5.1-7.6], and return to previous level of 79.3% [73.1-84.4]. Favorable PROMs were reported with estimated Tegner of 5.6 [4.5-6.7], Kujala of 92.1 [89.4-94.8], and Lysholm of 90.5 [86.9-94.1]. Majority of studies (87%) reported guidance on weightbearing, range of motion (89%), and immobilization/bracing (82%). Only 42% of studies reported activity progression. Majority of studies (84%) used time-based criteria for RTS, and only 34% set conditional criteria for RTS. Although 92% of patients return to sports following MPFLR, only 79% return to previous level. Rehabilitation in literature mostly focuses on weightbearing guidance and the use of bracing and follows time-based criteria for RTS. More emphasis on strength criteria, functional assessment, and psychological readiness are needed to improve RTS outcomes following MPFLR.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "PMC:PMC13813069",
+    "title": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers",
+    "journal": "Arthroscopy, Sports Medicine, and Rehabilitation",
+    "journal_list": "A",
+    "authors": "Patil R, Patel S, Hartman H, Shao Tung W, Gianakos A.",
+    "published_date": "2026-11-27",
+    "doi": "",
+    "pmid": "",
+    "url": "https://europepmc.org/article/PMC/PMC13813069",
+    "abstract": "",
+    "open_access": true,
+    "publication_types": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "PMC:PMC13813072",
+    "title": "Glenohumeral Arthroscopic Arthrodesis Grants Satisfactory Clinical Scores With Minimal Complications as a Salvage Procedure: A Systematic Review",
+    "journal": "Arthroscopy, Sports Medicine, and Rehabilitation",
+    "journal_list": "A",
+    "authors": "Erosa R, Chong X, Denard P, Ho S, Cochard B, Collin P, van Rooij F, Lädermann A.",
+    "published_date": "2026-11-27",
+    "doi": "",
+    "pmid": "",
+    "url": "https://europepmc.org/article/PMC/PMC13813072",
+    "abstract": "",
+    "open_access": true,
+    "publication_types": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s11657-026-01793-8",
+    "title": "Epidemiology of distal radius, proximal humerus and vertebral compression fractures in Qatar population.",
+    "journal": "Archives of Osteoporosis",
+    "journal_list": "A",
+    "authors": "Alsaed O, Lutf A, Kim G, Poil A, Alebbi S, Abdulmomen I, Padmakumar A, Abualsuod R, Yasin A, Hamad H, Shalatouni D, Abdulla N, Alam F, Alemadi SAAR.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s11657-026-01793-8",
+    "pmid": "43102705",
+    "url": "https://doi.org/10.1007/s11657-026-01793-8",
+    "abstract": "Epidemiological data on non-hip major osteoporotic fractures (MOF) are globally limited and even more scarce within the Arab population. Accurate estimates of the local incidence rates (IR) of MOF including hip, distal radius, proximal humerus, and vertebral compression fractures are essential for calibrating Qatar's national fracture risk assessment tool (FRAX). In this epidemiological study, the incidence rates of distal radius, proximal humerus, and vertebral compression fractures among Qatari individuals were found to be at the lower end of the range when compared with the international figures. Estimate the annual IR of distal radius, proximal humerus and vertebral compression fractures in Qatari individuals aged ≥40 years from January 2017 to December 2019. Hamad Medical Corporation (HMC) and Primary Health Care Corporation (PHCC) are government-operated medical institutions, both utilizing a unified cloud-based electronic medical records management system (Cerner®). Cases of distal radius, proximal humerus, and vertebral compression fractures were identified by reviewing the relevant x-rays (humerus, shoulder, wrist, lumbar spine, and thoracic spine) conducted for Qatari individuals aged 40 years and older at all HMC and PHCC facilities between 2017 and 2019. The observed census in 2017 and the estimated censuses of 2018 and 2019 were used to calculate the age-sex-specific annual IR in the population aged ≥40 years. The world population in 2010 was used to calculate the age-adjusted standardized IR in the population aged ≥50 years. A total of 9617 participants underwent at least one x-ray examination from 2017 to 2019. There were 446 documented fracture events, comprising 193 (43.3%) vertebral compression fractures, 162 (36.3%) distal radius fractures, and 91 (20.4%) proximal humerus fractures. The mean age (±SD) at the time of fracture was 64.7 (±12.8) years, with females accounting for 67.5% of cases. In 2017, 2018, and 2019, the age-adjusted standardized IRs per 100,000 population, along with the corresponding 95% confidence intervals (CI), for distal radius fractures were 82.1 (79.4-84.7), 97.1 (94.3-100.0), and 123.3 (120.1-126.5), respectively. For proximal humerus fractures, the IRs were 39.8 (37.8-41.7), 65.6 (63.2-68.0), and 90.1 (87.4-92.8), and for vertebral compression fractures, the IRs were 156.7 (153.1-160.2), 126.3 (123.1-129.5), and 128.1 (124.9-131.2), respectively. The annual age-adjusted standardized IRs of distal radius, proximal humerus and vertebral compression fractures per 100,000 inhabitants aged ≥ 50 years were at the lower range of the global figures.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s00256-026-05446-2",
+    "title": "Disc-Reins-Wall classification of TFCC injuries: imaging correlates, pitfalls, and structured reporting using MRI and MR arthrography.",
+    "journal": "Skeletal Radiology",
+    "journal_list": "A",
+    "authors": "Bouredoucen H, Resnick D.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s00256-026-05446-2",
+    "pmid": "43104148",
+    "url": "https://doi.org/10.1007/s00256-026-05446-2",
+    "abstract": "Recent advances in arthroscopic anatomy have led to a three-dimensional understanding of the triangular fibrocartilage complex (TFCC), organized around the articular disc, the distal radioulnar ligaments acting as stabilizing \"reins,\" and the peripheral capsuloligamentous wall. Building on this updated anatomic concept, the Disc-Reins-Wall (D-R-W) classification provides a three-dimensional framework for mapping TFCC injuries according to the component involved and a description of combined injury patterns. TFCC injuries have historically been described using several classification systems, progressively expanded by the recognition of additional injury patterns, including deep foveal, radial, and peripheral lesions, further complicating their translation to imaging findings. Application of the D-R-W framework to magnetic resonance imaging (MRI) and MR arthrography relies on precise anatomic localization of the injured structure and multiplanar assessment adapted to the orientation of the different TFCC components. Disc injuries include degenerative and traumatic lesions; radioulnar ligament injuries include ulnar foveal and styloid abnormalities as well as different radial injury patterns; and wall injuries include peripheral capsuloligamentous and ulnocarpal lesions. Diagnostic challenges related to MRI include the difficulty in detection of longitudinal tears of the ulnotriquetral ligament, although MR arthrography may overcome some of these pitfalls. Recognition of anatomic variants, those changes related to a specific forearm position, and nonspecific imaging findings are essential to reduce false-positive findings, false-negative findings, and incorrect assignment of the precise site of injury. This review integrates the D-R-W classification system with imaging findings in order to facilitate meaningful communication between radiologists and hand surgeons.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s00402-026-06570-3",
+    "title": "Diabetes mellitus, perioperative glycaemic control and infection-related revision arthroplasty: a retrospective cohort study of 5071 patients.",
+    "journal": "Archives of Orthopaedic and Trauma Surgery",
+    "journal_list": "A",
+    "authors": "Jacobs MMJ, Hommel I, Heesterbeek PJC.",
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s00402-026-06570-3",
+    "pmid": "43102641",
+    "url": "https://doi.org/10.1007/s00402-026-06570-3",
+    "abstract": "Patients with diabetes mellitus (DM) are at increased risk of postoperative infections and all-cause revision after total joint arthroplasty. This retrospective study aims to investigate whether patients with DM were more likely to undergo revision hip or knee arthroplasty due to infection rather than other indications. In addition, we explored perioperative glycaemic control during revision surgery. Data on revision arthroplasties was obtained from our revision database and combined with data on DM diagnoses and perioperative glucose measurements. 2,928 rTKA and 2,143 rTHA patients were included, of whom 576 had DM (11.4%). Univariate testing of potential risk factors for infection as revision indication was performed, followed by multivariable logistic regression. Glucose measurements in DM patients were transformed into last preoperative, mean postoperative day 0 (POD + 0) and mean postoperative day 1 (POD + 1) values, and the incidence of hyperglycaemia (glucose ≥ 10 mmol/l) per time point was evaluated. Changes in glucose levels over time were analyzed using a repeated-measures ANOVA. Infection as revision indication occurred in 10.0% (rTKA) and 16.6% (rTHA) of patients. In rTKA patients, both DM (P = 0.041) and male sex (P = 0.001) were associated with infection as revision indication. In rTHA patients, only male sex was significantly associated with infection (P < 0.001). The mean glucose was 8.5 mmol/l preoperatively, 11.6 mmol/l on POD + 0 (P < 0.001) and 9.8 mmol/l on POD + 1 (P < 0.001). This study showed that patients with DM were more likely to have infection as indication for their rTKA than patients without DM, whereas no such finding was observed among patients undergoing rTHA. Male sex was an independent nonmodifiable risk factor for both rTHA and rTKA patients. Postoperative hyperglycaemia occurred in the majority of patients with DM. Future studies should focus on identifying poorly regulated DM patients and investigate whether interventions to optimize glycaemic control can mitigate infection risk in these patients.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/21925682261504441",
+    "title": "Comparison of Outcomes Between Single-Level Cervical Disc Arthroplasty and Anterior Cervical Discectomy and Fusion in Nicotine-Dependent Patients.",
+    "journal": "Global Spine Journal",
+    "journal_list": "A",
+    "authors": "Hirpara A, Narendran N, Warren J, Moyal A, Florentino S, Cheng CW, Furey CG, Rajan PV.",
+    "published_date": "2026-11-27",
+    "doi": "10.1177/21925682261504441",
+    "pmid": "43103410",
+    "url": "https://doi.org/10.1177/21925682261504441",
+    "abstract": "Study designRetrospective cohort.ObjectiveTo compare rates of post-operative complications, healthcare utilization, opioid prescriptions, and cervical reoperation in nicotine-dependent patients undergoing single-level cervical disc arthroplasty (CDA) versus anterior cervical discectomy and fusion (ACDF).MethodsTriNetX was queried to identify patients aged 18-60 years with nicotine dependence who underwent isolated, primary, single-level ACDF or CDA. ACDF patients with pathology that precluded CDA or would have prompted surgeons to preferentially select fusion were excluded. 1:1 propensity score matching was performed using demographics, comorbidities, substance use, and surgical indication. Outcomes included complications and healthcare utilization within three months, opioid prescriptions within two years, and implant failure and cervical reoperation within five years.ResultsWithin three months, ACDF in nicotine-dependent patients was associated with higher rates of readmission (p<0.001) and dysphagia (p=0.009). More patients in the ACDF cohort were prescribed opioids at all time points within two years (all p<0.001), and they were given a greater number of prescriptions up to one month post-operatively. ACDF was associated with higher rates of subsequent cervical fusion at one, two, and five years (all p<0.001) as well as higher rates of any cervical reoperation at one (p=0.047), two (p=0.007), and five years (p<0.001). There was no significant difference in implant failure at five years (p=0.552).ConclusionACDF, compared to CDA, in nicotine-dependent patients was associated with higher rates of readmission, dysphagia, and opioid prescriptions. Although there was no significant difference in implant failure, ACDF was associated with higher rates of subsequent cervical fusion and overall reoperation.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.knee.2026.104690",
+    "title": "Clinical outcomes after combined anterior cruciate ligament reconstruction and cartilage restoration: a systematic review with narrative synthesis and exploratory meta-analysis.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Limaye D, Contreras A, Liu T, Kremen TJ.",
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.knee.2026.104690",
+    "pmid": "43103023",
+    "url": "https://doi.org/10.1016/j.knee.2026.104690",
+    "abstract": "To systematically review and synthesize clinical outcomes following combined anterior cruciate ligament reconstruction (ACLR) and cartilage restoration through narrative synthesis, and to provide exploratory pooled estimates of patient-reported outcomes (PROs) and return-to-sport (RTS) rates. A Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)-compliant systematic review of PubMed, Embase, and CENTRAL was conducted. Studies reporting clinical outcomes following concomitant ACLR and microfracture (MF), osteochondral autograft transfer (OAT), or autologous chondrocyte implantation (ACI/MACI) were included. Given the heterogeneous and predominantly observational literature, the primary synthesis was narrative; exploratory random-effects pooled pre-to-post standardized mean differences (Hedges' g) with 95% prediction intervals were calculated for global function, pain, and activity. Thirteen studies comprising 380 patients were included; six were Level IV. Narrative synthesis identified pre-to-post improvement in every cohort. Pooled Hedges' g was 2.35 for global function (95% CI, 1.47-3.24; I2 = 95.5%), 1.41 for pain (0.69-2.13; I2 = 92.8%), and 1.56 for activity (0.61-2.52; I2 = 93.0%); all prediction intervals included zero. The pooled RTS rate was 83.6% (four studies). Effect sizes were largest in OAT cohorts and reported reoperations occurred only in ACI cohorts, but these indirect comparisons were confounded by lesion size and follow-up. Patients undergoing combined ACLR and cartilage restoration generally report improvement in knee function, pain, and activity; however, confidence in the magnitude of these effects is limited by substantial heterogeneity, predominantly observational study designs, and uncontrolled pre-to-post comparisons. Reported outcomes differed across technique-specific cohorts, although meaningful comparisons between techniques were limited by clinical heterogeneity and treatment-selection bias.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1186/s13244-026-02461-8",
     "title": "Bone tumours with wash-out on dynamic contrast-enhanced MRI: beyond giant cell tumour of bone.",
     "journal": "Insights into Imaging",
@@ -10,12 +395,58 @@
     "pmid": "43099215",
     "url": "https://doi.org/10.1186/s13244-026-02461-8",
     "abstract": "Dynamic contrast-enhanced (DCE) MRI is a well-known technique to characterise perfusion in bone tumours, yet the diagnostic value of the wash-out phenomenon-rapid peak enhancement followed by a decline in signal intensity-remains underappreciated in musculoskeletal imaging. Wash-out is characteristic of giant cell tumours of bone, and this enhancement pattern may aid both diagnosis and treatment response assessment. This critical review summarises current applications of DCE-MRI in bone tumours, explains its principles, and highlights key findings from recent literature. We based our results on a systematic literature search in PubMed performed in March 2025, using these keywords: (1) magnetic resonance imaging, (2) bone tumour, (3) perfusion/wash-out, and added relevant MeSH terms and synonyms. We identified nineteen different bone tumour entities for which time-intensity curves were shown. Tumours with wash-out were either benign or malignant, including osteosarcoma, multiple myeloma, bone metastases of several primary tumours, and rare neoplasms such as epithelioid haemangioma or Erdheim-Chester disease. Notably, wash-out does not reliably distinguish benign from malignant lesions due to overlapping perfusion characteristics. We highlighted the clinical utility of DCE-MRI in narrowing differential diagnoses, monitoring treatment response, and detecting recurrence, particularly in complex postoperative scenarios. We observed significant heterogeneity in time-intensity curve classification and interpretation between different studies. In summary, wash-out is an advanced MRI feature that occurs across a diverse spectrum of primary and metastatic bone tumours. Greater awareness of wash-out patterns beyond giant cell tumour of bone may serve to enhance diagnostic confidence, especially in challenging cases. KEY POINTS: Question We critically reviewed the literature on wash-out (dynamic contrast-enhanced (DCE) variable) in bone tumours to give an overview of entities demonstrating this perfusion characteristic. Findings Wash-out is not exclusive to giant cell tumour of bone and occurs in both benign and malignant primary bone tumours and in metastases. Critical relevance statement Wash-out on DCE-MRI is a valuable diagnostic feature present in a diverse spectrum of primary bone tumours and bone metastases. Greater awareness of wash-out patterns can enhance diagnostic confidence and help assess treatment response or tumour recurrence in challenging cases.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "review-article",
       "Review",
       "Journal Article"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.acra.2026.10.012",
+    "title": "Automated Sacroiliac Joint Localization and Multilabel Classification of MRI Structural Lesions in Axial Spondyloarthritis: Multicenter External Validation and Radiologist Comparison.",
+    "journal": "Academic Radiology",
+    "journal_list": "B",
+    "authors": "Yang Q, Chen Z, Chen X, Zhang R, Shao Y, Huang M, Zhou M, Xie Z, Hu S, Yang W, Zhao Y.",
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.acra.2026.10.012",
+    "pmid": "43103967",
+    "url": "https://doi.org/10.1016/j.acra.2026.10.012",
+    "abstract": "Structural lesions of the sacroiliac joints (SIJs), including erosion, sclerosis, and ankylosis, are central imaging features in axial spondyloarthritis (AxSpA) but may be challenging to detect consistently on magnetic resonance imaging (MRI), particularly for subtle or early abnormalities. This study aimed to develop and evaluate a deep learning pipeline that automatically localizes SIJs and classifies these three structural lesions, and to assess its performance against radiologists in a multicenter external validation. Retrospective multicenter data from 833 patients with AxSpA were collected from three centers. Center A (n = 705) was divided into training (n = 587) and internal testing (n = 118) sets; Centers B and C formed the external test set (n = 128). Axial T1-weighted and oblique coronal fat-suppressed T1-weighted images were processed using an nnDetection-based three-dimensional detector and ResNet-50 classifier. Consensus radiologist assessment was the reference standard. Metrics included Dice coefficient, area under the free-response receiver operating characteristic curve (AUFROC), area under the receiver operating characteristic curve (AUC), accuracy, sensitivity, and specificity; gradient-weighted class activation mapping assessed interpretability. The detector achieved Dice coefficients >0.75 and AUFROC/AP@0.5 values >0.90. Internal-test AUCs were 0.866 for erosion, 0.848 for sclerosis, and 0.986 for ankylosis; external-test AUCs were 0.807, 0.822, and 0.970, respectively. In external testing, the model outperformed the junior radiologist for ankylosis detection: accuracy, 91.0% vs. 82.8%, p = 0.011; specificity, 91.2% vs. 80.3%, p < 0.01. Model performance was comparable with that of the senior radiologist. This automated, interpretable pipeline enabled multicenter MRI-based sacroiliac joint localization and structural lesion classification. External validation showed strongest stability for ankylosis, supporting its potential as a radiologist-assistive tool after prospective validation.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.bone.2026.118181",
+    "title": "A knock-in strategy identifies Prx1-expressing cells as progenitors of periodontal ligament cells, osteocytes, and cementoblasts.",
+    "journal": "BONE",
+    "journal_list": "A",
+    "authors": "Issa DR, Geng X, Intini G.",
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.bone.2026.118181",
+    "pmid": "43103480",
+    "url": "https://doi.org/10.1016/j.bone.2026.118181",
+    "abstract": "Expression of Paired-related homeobox 1 (Prrx1 or Prx1) has been widely used to identify postnatal skeletal stem/progenitor cells. While the transgenic Prx1-CreER strategy has been quite successfully useful for identifying postnatal Prx1-expressing cells (pnPrx1+ cells) in craniofacial and dental tissues during development, limitations have emerged using this strategy to identify and trace pnPrx1+ cells of the periodontium. Given the recent evidence demonstrating greater labeling efficiency of mesenchymal and dermal progenitors with a Prx1-CreER knock-in strategy, we hypothesized that such strategy would more precisely define the distribution and contribution of periodontal pnPrx1+ cells. Therefore, we compared the lineage-tracing efficiency of a traditional transgenic Prx1-CreER construct (transgenic mice) with the Prx1-CreER knock-in construct (knock-in mice) during periodontal homeostasis and regeneration in a mouse model. In homeostasis, tdTomato-expressing progeny of pnPrx1+ cells (tdTomato+ cells) were not significantly detectable in transgenic mice; however, they were readily detected in knock-in mice. Similarly, following periodontal injury, tdTomato+ cells were significantly more abundant during periodontal regeneration in knock-in mice. We then utilized the superior cell-labeling efficiency of knock-in mice to perform a thorough lineage tracing analysis, finding that pnPrx1+ cells are critically involved in the maintenance and regeneration of periodontal ligament, alveolar bone, and cementum, with their progeny identified as resident cells within these tissues.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -54,8 +485,9 @@
     "pmid": "43097160",
     "url": "https://doi.org/10.1007/s00402-026-06573-0",
     "abstract": "Introduction Operative treatment of proximal radius fractures is reported to have increased, but it is unclear how much of the increase reflects demographic change and whether the balance between osteosynthesis and arthroplasty has shifted. We describe inpatient operative treatment of proximal radius fractures coded as multifragmentary in Germany, 2010-2024, and how coding, denominators and care setting affect its interpretation. Materials and methods DRG procedure statistics of the Federal Statistical Office identified osteosynthesis of multifragmentary articular fractures of the proximal radius (OPS 5-794.*4) and radial head arthroplasty (OPS 5-824.3). Rates were modelled with quasi-Poisson, the arthroplasty proportion with quasi-binomial regression; Kitagawa decomposition separated demographic change. Sub-period analyses, alternative denominators and a coding-drift indicator were added. Results Procedures rose from 5,351 to 7,163 (+ 33.9%), mainly before 2020 (rate ratio 1.026 per year, 95% CI 1.017-1.035); demographic change explained 6-13%. The share of multifragmentary codes among open reductions rose from 64.1% to 70.0%. The proportion of arthroplasty rose from 13.8% to 16.8% between 2010 and 2013, stayed at 15.6-17.3% until 2022 without a trend (odds ratio 0.994 per year, 95% CI 0.986-1.002) and reached 19.9% in 2024, probably inflated by a shift of osteosynthesis to the outpatient sector. Conclusions The data do not show a steady shift from osteosynthesis towards arthroplasty. Code counts depend on coding, denominators and care setting; without indication, fracture classification and outcome, the statistics cannot show whether treatment decisions changed.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -117,8 +549,9 @@
     "pmid": "43101753",
     "url": "https://doi.org/10.1002/atn2.70422",
     "abstract": "Autologous chondrocyte implantation requires stable fixation of a collagen membrane to maintain the transplanted cartilage. Conventional fixation methods, including end-to-end suturing and anchor fixation, are associated with technical complexity, bone damage, or uneven compression. We herein describe a modified fixation technique using a knotless all-suture (soft) anchor (Q-FIX KNOTLESS; Smith & Nephew Endoscopy, Andover, MA) combined with a knotless suture bridge construct. This method enables minimally invasive fixation with smaller bone tunnels while maintaining a broad and uniform contact pressure across the membrane.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "other",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -268,8 +701,9 @@
     "pmid": "43101381",
     "url": "https://doi.org/10.1002/atn2.70408",
     "abstract": "This technical note describes a knotless onlay lateral extra-articular tenodesis technique that uses a low-profile all-suture anchor to provide a secure alternative to traditional fixation methods. By aiming the drill guide distally and anteriorly, this method effectively mitigates the common risks of femoral tunnel collision and direct staple or screw injury to the anterior cruciate ligament graft. The knotless mechanism further reduces the potential for symptomatic hardware prominence and soft-tissue irritation compared with bulky implants, whereas precise graft tensioning in 30° of flexion and neutral rotation ensures the restoration of rotatory stability without overconstraining the joint.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "other",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -352,8 +786,9 @@
     "pmid": "43094384",
     "url": "https://doi.org/10.1177/21925682261510676",
     "abstract": "Study Design: Randomized controlled trial. Objectives: The objective of this supplemental analysis was to confirm superiority of fusion of P-15L (PearlMatrix TM P-15 Peptide Enhanced Bone Graft) compared with local autograft control at 6-, 12-, and 24-months. Methods: Skeletally mature patients with degenerative disc disease were randomized 1:1 to P-15L or the local autograft (control) during single-level transforaminal lumbar interbody fusion with a polyetheretherketone cage and supplemental pedicle screw fixation. The data analysis used a gatekeeping strategy such that fusion rates at 6-, 12-, and 24-months could not be compared unless (1) the primary endpoint demonstrated that P-15L was non-inferior to the control with respect to Composite Clinical Success at Month 24, and (2) Kaplan-Meier (KM) and statistics confirmed the superiority of P-15L relative to control in the time-to-fusion distribution. If the conditions of the gatekeeping strategy were met, fusion rates at the individual timepoints could be analyzed with the Wald z-test. Results: All conditions of the gatekeeping strategy were met; thus, fusion rates at the individual timepoints were analyzed. The Wald z-test for superiority revealed that KM fusion rates of the P-15L group were superior to the control group at 6-, 12-, and 24-months (P Conclusions: Together, the results from the composite clinical success endpoint, time-to fusion, and the Wald z-tests robustly demonstrate that P-15L was superior to autograft in facilitating fusion at 6-, 12-, and 24-months.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -373,8 +808,9 @@
     "pmid": "43097699",
     "url": "https://doi.org/10.2340/17453674.2026.47064",
     "abstract": "Background and purpose The impact of dislocation on patient-reported improvements after total hip arthroplasty (THA) is largely unknown. We aimed to analyze the association between dislocation treated with closed reduction and patient-reported improvements from baseline to 12 months after primary THA. Methods This population-based cohort study included 5,102 primary THAs in 4,725 patients due to primary osteoarthritis performed at 3 Danish departments from 2019 to 2024. Early dislocation was the primary exposure, defined as a first-time dislocation within 3 months after surgery, whereas late dislocation was defined as a first-time dislocation 3 to 12 months after surgery. Dislocations were identified using the Danish Hip Arthroplasty Register (DHR). Oxford Hip Scores (OHSs) were collected preoperatively and 3, 12, and 24 months after the primary THA. Marginal mean differences (MMDs) with 95% confidence intervals (CIs) were estimated using multilevel Tobit regression and adjusted for age, sex, and Charlson comorbidity index obtained from the DHR. Results The incidence of early dislocation was 2.5% (125/5,102), whereas it was 0.5% (24/5,102) for late dislocation. After 12 months, patients with an early dislocation had an adjusted OHS improvement of 18.1 (CI 16.1-20.1), compared with 22.5 (CI 22.2-22.8) in patients without a dislocation, corresponding to an adjusted difference in OHS improvement of -4.4 (CI -6.4 to -2.4). For late dislocation, the adjusted difference in OHS improvement was -1.2 (CI -6.0 to 3.6). Conclusion Early dislocation treated with closed reduction was associated with smaller patient-reported improvements 12 months after THA compared with no dislocation. This difference was just below the minimal important difference, but a clinically relevant association could not be excluded. Estimates for late dislocation were imprecise. These findings support continued efforts to prevent dislocation.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Multicenter Study",
       "Journal Article"
     ],
@@ -482,8 +918,9 @@
     "pmid": "43101011",
     "url": "https://doi.org/10.1002/ars2.70179",
     "abstract": "Purpose To assess the correlation between the tibial tubercle-trochlear groove (TT-TG) distance and the tibial tubercle-lateral trochlear ridge (TT-LTR) distance and to determine the diagnostic accuracy of the TT-LTR sign for predicting an abnormal TT-TG. Methods This Institutional Review Board-approved retrospective investigation included patients aged 8 to 64 years with International Classification of Diseases 9th and 10th Revision codes for patellofemoral instability. Included patients had available axial T1 knee magnetic resonance images completed between 2014 and 2024. The TT-TG and TT-LTR, measured in mm, and the TT-LTR sign (positive or negative) were reviewed by 2 fellowship-trained orthopaedic sports medicine surgeons. Statistical analyses included Pearson's correlation ( r ), specificity, sensitivity, positive predictive value, negative predictive value, and accuracy. Statistical significance was defined as P Results In total, 84 knees from 77 patients were included. The average TT-TG and TT-LTR were 13.2 ± 6.1 and -8.0 ± 5.9 mm, respectively. There was a significant positive correlation between the TT-LTR and TT-TG ( r = 0.91; P Conclusions When the tibial tubercle is lateral to the lateral trochlear ridge (positive TT-LTR sign), this finding is highly specific for an abnormal TT-TG distance and has a high positive predictive value. Level of evidence Level IV, retrospective case series.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -634,8 +1071,9 @@
     "pmid": "43101319",
     "url": "https://doi.org/10.1002/atn2.70358",
     "abstract": "The acetabular labrum plays a major role for hip stability. When irreparable, labral reconstruction has shown to appropriately recreate the biomechanics with proven favorable clinical outcomes. We describe a refined knotless pull-through technique featuring portal optimization that enhances graft passage trajectory and maintains unobstructed visualization throughout fixation. This configuration provides superior graft trajectory along the acetabular rim, eliminates visual field obstruction during sequential anchor fixation, and streamlines workflow in labral reconstructions. The technique uses low-profile knotless all-suture anchors with posterior tibialis allograft and is applicable to segmental, circumferential, and augmentation procedures based on intraoperative findings.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "other",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -1744,9 +2182,10 @@
     "pmid": "43101480",
     "url": "https://doi.org/10.7717/peerj.21910",
     "abstract": "Background Knee shape has been implicated in various musculoskeletal conditions, and understanding the factors influencing its variation is crucial for improving diagnosis and treatment. Sex differences in knee morphology have been documented in several studies, yet a comprehensive analysis of variation associated with this factor remains scarce. This systematic review and meta-analysis aimed to examine the impact of sex on the patella by synthesizing existing data on knee dimensions across male and female populations. Methods A systematic search of the literature was conducted across multiple databases (CINAHL, EMBASE, MEDLINE, Scopus and Web of Science) from inception to January 2026, using keywords related to shape, sex differences, and the patella. Studies were included if they reported quantitative data for patella dimensions (including width, height and thickness) in healthy human adults, stratified by sex. Measurements were captured in 2D or 3D from imaging data (computed tomography (CT), magnetic resonance imaging (MRI), X-Ray), or collected using callipers. Results A total of 24 studies, encompassing 3,438 participants, met the eligibility criteria and were included in the analysis. Data were extracted and pooled using quality-effects (QE) models to assess sex-based differences in knee shape. Statistical heterogeneity was assessed using I 2 and Cochrane's Q statistics. Sub-analyses were conducted to investigate sources of heterogeneity with papers included in the meta-analysis categorised by measurement modality, location, side and era. The analysis revealed that males exhibit significantly larger patella dimensions across all measured categories. Specifically, males had greater values for patella height (by 12.80%), thickness (11.90%), width (12.22%), medial facet width (11.93%), lateral facet width (11.76%), articular facet height (11.50%), facet thickness (10.36%), and angle (2.04%). Patella tilt in males is on average 14.75% less than females. However, there was high heterogeneity present across the majority of measurements, even after categorising by measurement modality, location, side and era. Discussion This systematic review and meta-analysis confirms that male individuals consistently exhibit larger patellar dimensions compared to females. High heterogeneity likely reflects a high population diversity in the study due to large sample numbers. These findings highlight the importance of considering sex as a significant factor when assessing anterior knee morphology and related clinical outcomes. The observed sex differences may have implications for the design of patellar-related treatments and interventions, including the development of sex-specific medical devices and rehabilitation strategies.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
       "Meta-Analysis",
+      "research-article",
       "Systematic Review",
       "Journal Article"
     ],
@@ -4888,6 +5327,28 @@
     "matched_keywords": []
   },
   {
+    "id": "PMC:PMC13812690",
+    "title": "Temporal Trends in Preoperative Expectations and Postoperative Satisfaction Among Patients Undergoing Total Hip and Knee Arthroplasty, 1998–2019",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Chung C, Prasad N, Copp G, Alshehri D, Matthews T, Mahomed N, Zywiel M, Kim C.",
+    "published_date": "2026-11-17",
+    "doi": "",
+    "pmid": "",
+    "url": "https://europepmc.org/article/PMC/PMC13812690",
+    "abstract": "",
+    "open_access": true,
+    "publication_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1111/os.70463",
     "title": "Survival Prediction Models for Metastatic Bone Disease: A Comprehensive Review of Development, External Validation, and Clinical Applicability.",
     "journal": "Orthopaedic Surgery",
@@ -5097,6 +5558,49 @@
     "pmid": "43094896",
     "url": "https://doi.org/10.1177/23259671261497617",
     "abstract": "Background The orthopaedic sports medicine fellowship match involves a highly competitive process that utilizes many factors to stratify prospective applicants. The 2025-2026 match cycle was the first to utilize applicant preference \"signaling,\" which permitted applicants to identify their top 10 desired programs prior to interviews being offered, the effects of which are unknown. Purpose To survey program directors (PDs) of orthopaedic sports medicine fellowships at the beginning and the conclusion of the fellowship match cycle and assess how the new applicant signaling process affected interview offers and overall evaluation of prospective applicants. Study design Cross-sectional study. Methods Anonymous surveys were sent to 105 PDs at 97 different sports medicine fellowship programs in November 2025 (preinterview) and April 2026 (postmatch). Responses were recorded and analyzed. Results The preinterview survey received 61 responses (58.1% response rate), and the postmatch survey received 31 responses (29.5% response rate). In the preinterview survey, 31 of 61 (50.8%) of respondents anticipated signals to be very or extremely valuable. Programs interviewing ≤25% of applicants had 5.2-fold greater odds of planning to rarely or never interview nonsignaling applicants than less selective programs (odds ratio [OR], 5.2; P = .03). In the postmatch survey, signals were found to be very valuable for interview selection but less so for final rank list creation (median signal value: 3 [IQR, 2.0-3.5] vs 2 [IQR, 1-3]; P = .02). Although 28 of 31 respondents (90.3%) interviewed ≥1 nonsignaling applicant, 16 of 30 (53.3%) matched only applicants who had signaled. After the match, 25 of 31 respondents (80.6%) reported no decrease in application volume compared with the preceding cycle. Overall, 27 of 31 respondents (87.1%) supported continuing preference signaling in future cycles. Conclusion Most orthopaedic sports medicine fellowship PDs used the newly implemented applicant preference signaling as an important factor in the fellowship interview and match process. Future studies will be important to assess trends in utilization and impacts of preference signaling in subsequent match cycles.",
+    "open_access": true,
+    "publication_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.artd.2026.102205",
+    "title": "Pericapsular Nerve Group Blocks Reduce Immediate Postoperative Opioid Consumption Among Patients Undergoing Anterior Total Hip Arthroplasty but Not Posterior Total Hip Arthroplasty.",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Pastore MA, Taniguchi KM, Kackman RM, Penn JK, Khachatrian AA, Wilde JM.",
+    "published_date": "2026-11-17",
+    "doi": "10.1016/j.artd.2026.102205",
+    "pmid": "43105147",
+    "url": "https://doi.org/10.1016/j.artd.2026.102205",
+    "abstract": "Pericapsular nerve group (PENG) blocks used for total hip arthroplasty (THA) provide postoperative anesthesia without the associated motor weakness implicated with other regional blocks. The purpose of this study was to assess the effect of PENG blocks on perioperative opioid consumption, early ambulation, length of stay, and orthopaedic complications in patients who underwent anterior or posterior THA. We reviewed 559 primary THA (260 anterior and 299 posterior); PENG blocks were used in 57% of anterior and 63% of posterior cases. Postanesthesia care unit (PACU) and inpatient floor opioid consumption was converted to morphine milligram equivalents. Ambulation distance on postoperative day 0, length of hospital stay, and orthopaedic complications were evaluated. Anterior patients who received a PENG block consumed less opioids than those without a PENG block in PACU, but there was no difference once patients transitioned to inpatient floor (18.3 and 24.4 morphine milligram equivalents; P = .006). Among anterior patients, those with a PENG block walked farther on postoperative day 0 than those without the PENG block (P < .001). Length of stay was similar between PENG groups for both anterior and posterior THA. There was a significant difference in orthopaedic complications between PENG block groups among anterior THA patients (P = .005), but not among posterior THA patients. PENG blocks significantly reduced PACU opioid consumption in anterior THA but not posterior THA. These findings support the use of PENG blocks in anterior THA, particularly in the outpatient setting, to reduce postoperative opioid use and facilitate early recovery. III.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "PMC:PMC13812661",
+    "title": "Pericapsular Nerve Group Blocks Reduce Immediate Postoperative Opioid Consumption Among Patients Undergoing Anterior Total Hip Arthroplasty but Not Posterior Total Hip Arthroplasty",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Pastore M, Taniguchi K, Kackman R, Penn J, Khachatrian A, Wilde J.",
+    "published_date": "2026-11-17",
+    "doi": "",
+    "pmid": "",
+    "url": "https://europepmc.org/article/PMC/PMC13812661",
+    "abstract": "",
     "open_access": true,
     "publication_types": [
       "research-article",
