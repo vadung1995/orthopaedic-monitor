@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-11-28T14:17:03+00:00",
+  "updated_at_utc": "2026-11-29T02:24:44+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -3385,6 +3385,94 @@
     "doi:10.1016/j.jbiomech.2026.113681": {
       "en": "Dynamic spinal segmental loads in lumbar spinal stenosis depend primarily on activity and only modestly on sagittal alignment: a combined clinical and musculoskeletal modeling study.",
       "vi": "Phần xương sống động chứa những khối u trong tủy sống co giãn chủ yếu tùy thuộc vào hoạt động và chỉ khiêm tốn trên đường thẳng sagttal: một nghiên cứu tổng hợp y tế và musculoskeleal kết hợp."
+    },
+    "PMC:PMC13813807": {
+      "en": "The lateral (modified paramedian) approach versus the conventional paramedian approach for spinal anesthesia in patients aged ≥80 years undergoing hip surgery: a retrospective cohort study",
+      "vi": "Phương pháp chữa trị ung thư theo cách truyền thống chống lại phương pháp gây tê cột sống của các bệnh nhân già 80 tuổi đang trải qua phẫu thuật hông: một nghiên cứu hồi tưởng của đoàn thể"
+    },
+    "doi:10.1177/21925682261509576": {
+      "en": "Mapping Invasiveness in Metastatic Spinal Tumor Surgery: A Scoping Review of Operative Surrogates.",
+      "vi": "Sự xâm chiếm trong phẫu thuật Hình học Siêu tĩnh: Một bản thảo ôn lại hoạt động của những người máy thay thế."
+    },
+    "doi:10.1007/s11701-026-04252-1": {
+      "en": "Thirty-day perioperative safety of robotic-assisted reverse shoulder arthroplasty during early adoption.",
+      "vi": "Ba mươi ngày cho phép hoạt động an toàn trong quá trình nhận con nuôi."
+    },
+    "doi:10.1007/s11701-026-04249-w": {
+      "en": "The anatomical origin of varus predicts the pattern of intraoperative gap imbalance and the correction required to balance the knee in robotic-assisted total knee arthroplasty: a retrospective cohort study.",
+      "vi": "Nguồn gốc giải phẫu học của varus dự đoán mô hình của sự mất cân bằng khoảng cách không hoạt động và sự sửa chữa cần thiết để cân bằng đầu gối trong việc hỗ trợ hoàn toàn đầu gối robot: một nghiên cứu tập thể hồi sinh."
+    },
+    "doi:10.1007/s11701-026-04242-3": {
+      "en": "Remote robotic surgery for orthopedic trauma and spinal procedures: a systematic review and meta-analysis.",
+      "vi": "Phẫu thuật robot từ xa cho chấn thương chỉnh hình và phẫu thuật cột sống: kiểm tra hệ thống và phân tích siêu vi."
+    },
+    "doi:10.1016/j.knee.2026.104691": {
+      "en": "Reliability of the Patellar Stability Flexion Test (PSFT): a novel approach to assessing patellofemoral stability.",
+      "vi": "Tính bền vững của bài kiểm tra Tính bền vững Patellar (PSFT): một cách tiếp cận mới mẻ để đánh giá sự ổn định tinh thần."
+    },
+    "PMC:PMC13814093": {
+      "en": "National Accreditation Council for Graduate Medical Education Case Log Analysis Reveals Persistently Low Elbow Arthroscopy Exposure and a Declining Share of Total Arthroscopy Experience",
+      "vi": "Hội đồng công nhận quốc gia về việc tốt nghiệp vụ nghiên cứu hồ sơ phân tích bệnh án y tế cho thấy tính kiên trì của bệnh viện Elbow Arthros scan tiếp cận và một sự chia sẻ thất bại của toàn bộ kinh nghiệm chụp siêu tân tinh"
+    },
+    "doi:10.1007/s11657-026-01806-6": {
+      "en": "Mediterranean diet adherence and the association between vitamin D status and bone resorption among women within 10 years after menopause.",
+      "vi": "Chế độ ăn Địa Trung Hải và sự kết hợp giữa trạng thái vitamin D và sự phục hồi xương của phụ nữ trong vòng 10 năm sau khi mãn kinh."
+    },
+    "doi:10.1007/s00296-026-06361-4": {
+      "en": "Increased patellar tendon and plantar fascia stiffness in radiographic axial spondyloarthritis: a cross-sectional ultrasonography and shear-wave elastography study.",
+      "vi": "Sự cứng nhắc của bệnh xơ cứng cổ trong bệnh viêm màng não phóng xạ: một chứng siêu vi phẫu thuật cắt lớp và nghiên cứu sóng siêu âm."
+    },
+    "doi:10.1016/j.knee.2026.104702": {
+      "en": "High overall return-to-sport rates but lower return to preinjury level and predominantly time-based clearance after medial patellofemoral ligament reconstruction: a systematic review.",
+      "vi": "Tỷ lệ quay trở lại đến điểm xuất nhập cảng cao nhưng thấp hơn trở lại mức độ tiền định và sự giải phóng dựa trên thời gian chủ yếu sau khi truyền thông patellofectment: một sự xem xét hệ thống."
+    },
+    "PMC:PMC13813069": {
+      "en": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers",
+      "vi": "Trạng thái sức khỏe vitamin D ở Elite Athletes là kết hợp với nguy cơ mắc chứng căng thẳng thấp, suy luận xương cao hơn, và giảm thiểu điểm thưởng xương."
+    },
+    "PMC:PMC13813072": {
+      "en": "Glenohumeral Arthroscopic Arthrodesis Grants Satisfactory Clinical Scores With Minimal Complications as a Salvage Procedure: A Systematic Review",
+      "vi": "Chương trình nghiên cứu của Glenohmeral Arthrcopic Arthrodesis Grants Satiscatey Cities với các biến số nhỏ như là một quy trình phân hủy: Một cuộc kiểm tra hệ thống"
+    },
+    "doi:10.1007/s11657-026-01793-8": {
+      "en": "Epidemiology of distal radius, proximal humerus and vertebral compression fractures in Qatar population.",
+      "vi": "Động vật học của bán kính tách rời, ống dẫn trứng và xương sống bị gãy ở dân số Qatar."
+    },
+    "doi:10.1007/s00256-026-05446-2": {
+      "en": "Disc-Reins-Wall classification of TFCC injuries: imaging correlates, pitfalls, and structured reporting using MRI and MR arthrography.",
+      "vi": "Phân loại các chấn thương TFCC: hình ảnh tương quan, cạm bẫy, và cấu trúc báo cáo bằng cách chụp cộng hưởng từ và chụp cộng hưởng từ."
+    },
+    "doi:10.1007/s00402-026-06570-3": {
+      "en": "Diabetes mellitus, perioperative glycaemic control and infection-related revision arthroplasty: a retrospective cohort study of 5071 patients.",
+      "vi": "Chẩn đoán mellitus, kiểm soát nhiễm sắc thể đối tác và hiệu chỉnh sự nhiễm trùng liên quan đến động mạch chủ: một nghiên cứu tái tạo của 5071 bệnh nhân."
+    },
+    "doi:10.1177/21925682261504441": {
+      "en": "Comparison of Outcomes Between Single-Level Cervical Disc Arthroplasty and Anterior Cervical Discectomy and Fusion in Nicotine-Dependent Patients.",
+      "vi": "So sánh giữa các kết quả xuất hiện giữa các bệnh nhân bị bệnh xơ cứng cổ đơn thân và bệnh nhân bị cắt bỏ xương não và bệnh nhân bị viêm màng não."
+    },
+    "doi:10.1016/j.knee.2026.104690": {
+      "en": "Clinical outcomes after combined anterior cruciate ligament reconstruction and cartilage restoration: a systematic review with narrative synthesis and exploratory meta-analysis.",
+      "vi": "Kết quả y tế sau khi tổng hợp các dây chằng trước và tái tạo lại động mạch chủ: một bài phê bình có hệ thống với tổng hợp các câu chuyện và phân tích siêu nhân."
+    },
+    "doi:10.1016/j.acra.2026.10.012": {
+      "en": "Automated Sacroiliac Joint Localization and Multilabel Classification of MRI Structural Lesions in Axial Spondyloarthritis: Multicenter External Validation and Radiologist Comparison.",
+      "vi": "Sự kết hợp tự động của Sacroliac và sự phân loại đa nhãn hiệu của bệnh viêm khớp MRI Structal ở viêm khớp mãn tính: Tính đa ngôn ngữ bên ngoài và sự so sánh phóng xạ."
+    },
+    "doi:10.1016/j.bone.2026.118181": {
+      "en": "A knock-in strategy identifies Prx1-expressing cells as progenitors of periodontal ligament cells, osteocytes, and cementoblasts.",
+      "vi": "Một chiến lược gây chấn động cho tế bào Prx1 được xác định là tế bào tổ chức tế bào tử cung, tế bào xương chậu và xi măng."
+    },
+    "PMC:PMC13812690": {
+      "en": "Temporal Trends in Preoperative Expectations and Postoperative Satisfaction Among Patients Undergoing Total Hip and Knee Arthroplasty, 1998–2019",
+      "vi": "Phản ứng tạm thời trong dự đoán trước khi hợp tác và sau khi giải phẫu trong số các bệnh nhân bị gián đoạn hoàn toàn hip and knee Artroplasy, 1998–2019"
+    },
+    "doi:10.1016/j.artd.2026.102205": {
+      "en": "Pericapsular Nerve Group Blocks Reduce Immediate Postoperative Opioid Consumption Among Patients Undergoing Anterior Total Hip Arthroplasty but Not Posterior Total Hip Arthroplasty.",
+      "vi": "Nhóm Nerve của Pericapstal Nerve giảm khối u miễn dịch sau khi giải phẫu Opioid tiêu thụ trong số các bệnh nhân bên trong tổng bộ hip Artroplasty nhưng không phải là nền tảng của hip Artroplasty."
+    },
+    "PMC:PMC13812661": {
+      "en": "Pericapsular Nerve Group Blocks Reduce Immediate Postoperative Opioid Consumption Among Patients Undergoing Anterior Total Hip Arthroplasty but Not Posterior Total Hip Arthroplasty",
+      "vi": "Nhóm Nhiễm trùng thần kinh Pericapstal Blocks giảm sức khỏe sau phẫu thuật thần kinh sau khi giải phẫu rối loạn tâm lý trong số các bệnh nhân nằm trong cơ quan tổng hợp hip Artroplasty nhưng không phải là nền tảng hoàn toàn phù hợp với hip Artroplassty"
     }
   }
 }
