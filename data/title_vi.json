@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-11-29T14:19:45+00:00",
+  "updated_at_utc": "2026-11-30T02:32:21+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -3473,6 +3473,62 @@
     "PMC:PMC13812661": {
       "en": "Pericapsular Nerve Group Blocks Reduce Immediate Postoperative Opioid Consumption Among Patients Undergoing Anterior Total Hip Arthroplasty but Not Posterior Total Hip Arthroplasty",
       "vi": "Nhóm Nhiễm trùng thần kinh Pericapstal Blocks giảm sức khỏe sau phẫu thuật thần kinh sau khi giải phẫu rối loạn tâm lý trong số các bệnh nhân nằm trong cơ quan tổng hợp hip Artroplasty nhưng không phải là nền tảng hoàn toàn phù hợp với hip Artroplassty"
+    },
+    "doi:10.1177/19386400261507998": {
+      "en": "Primary Versus Revision Total Ankle Arthroplasty: Patterns of ED Admission and Timing of Postoperative Complications.",
+      "vi": "Các đối tượng chính chống lại tổng bộ Ankle Artroplasty: mẫu thử nghiệm và thời gian của sự hợp tác sau khi hợp tác."
+    },
+    "doi:10.1177/10711007261504444": {
+      "en": "Mini-open Achilles Tendon Repair With or Without Suture Anchors: A Biomechanical and Ultrasonographic Comparative Study.",
+      "vi": "Sửa chữa Achilles Tendon mở nhỏ bằng hoặc không có Suture Anchors: một nghiên cứu tương đối cơ học và tương tự đại học."
+    },
+    "doi:10.1002/ars2.70188": {
+      "en": "National Accreditation Council for Graduate Medical Education Case Log Analysis Reveals Persistently Low Elbow Arthroscopy Exposure and a Declining Share of Total Arthroscopy Experience.",
+      "vi": "Hội đồng công nhận quốc gia về các vụ án giáo dục tốt nghiệp về nghiên cứu bệnh viện cho thấy tính kiên trì của bệnh viện Elbow Arthros scan tiếp xúc và một sự chia sẻ thất bại của toàn bộ kinh nghiệm chụp siêu tân tinh."
+    },
+    "doi:10.1002/ars2.70143": {
+      "en": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers.",
+      "vi": "Trạng thái sức khỏe vitamin D ở Elite Athletes là kết hợp với các mối nguy hiểm về căng thẳng thấp, suy luận xương xương cao hơn, và giảm thiểu lượng thuốc giảm đau xương."
+    },
+    "doi:10.1002/ccr3.74021": {
+      "en": "Long-Term Outcome of Wrist Arthrodesis After Giant Cell Tumor of Bone Resection.",
+      "vi": "Kết quả lâu dài của Wrist Arthrodesis Sau khối u tế bào khổng lồ của xương tái sinh."
+    },
+    "PMC:PMC13815701": {
+      "en": "Preoperative Hemoglobin-Guided Blood Monitoring Protocol for Total Knee Arthroplasty: Reducing Unnecessary Laboratory Testing While Maintaining Patient Safety",
+      "vi": "Bộ phận giám sát máu trước khi giải phẫu Hemoglobin-Guided Giao thức giám sát cho tổng bộ xương gối: tái tạo các phòng thí nghiệm không cần thiết trong khi duy trì sự an toàn của bệnh nhân"
+    },
+    "PMC:PMC13815311": {
+      "en": "Preoperative Glucagon-Like Peptide–1 Receptor Agonist Therapy and Prior Bariatric Surgery in Obese Patients Undergoing Total Knee Arthroplasty: Two Parallel National Propensity-Matched Analyses",
+      "vi": "Phần trước hoạt động Glucagon- like Peptide–1 Receptor Agonist Theorapy và Prior Bariatric phẫu thuật tại Obese bệnh nhân trung tâm thần kinh toàn cầu: hai chủ nghĩa quốc gia song song song-Matched Analys"
+    },
+    "PMC:PMC13815315": {
+      "en": "Preoperative Exposure to Oral First-Generation Cephalosporins and Periprosthetic Joint Infection: A Cautionary Association in the U.S. Population Level",
+      "vi": "Sự tiếp xúc trước khi hợp tác với Oral First-Graneration Cephalosporin và bệnh Perprosthetic: một hiệp hội cảnh giác ở mức dân số Hoa Kỳ."
+    },
+    "doi:10.1016/j.artd.2026.102212": {
+      "en": "Temporal Trends in Preoperative Expectations and Postoperative Satisfaction Among Patients Undergoing Total Hip and Knee Arthroplasty, 1998-2019.",
+      "vi": "Phản ứng tạm thời trong dự đoán trước khi giải phẫu và sau khi giải phẫu xong trong số các bệnh nhân hoàn toàn thất bại ở Hip and knee Artroplasy, 1998-19."
+    },
+    "doi:10.1016/j.jot.2026.101258": {
+      "en": "Region-specific ncRNA delivery strategies for osteoarthritis treatment.",
+      "vi": "Chiến thuật vận chuyển vùng đặc biệt cho việc điều trị viêm khớp xương não."
+    },
+    "doi:10.1016/j.jot.2026.101255": {
+      "en": "Impact of neurological disorders and medications on bone homeostasis: A brain-bone axis perspective.",
+      "vi": "Ảnh hưởng của rối loạn thần kinh và thuốc men trên các xương xương xương: một góc nhìn của trục xương não."
+    },
+    "doi:10.1016/j.jot.2026.101266": {
+      "en": "Establishment and comparative analysis of etiologically distinct mouse models reveal heterogeneity in early osteoarthritis pathogenesis.",
+      "vi": "Thiết lập và phân tích so sánh các mô hình khác nhau của chuột cho thấy sự khác biệt giữa các bệnh viêm khớp thời ban đầu."
+    },
+    "doi:10.3389/fsurg.2026.1974107": {
+      "en": "The lateral (modified paramedian) approach versus the conventional paramedian approach for spinal anesthesia in patients aged ≥80 years undergoing hip surgery: a retrospective cohort study.",
+      "vi": "Cách tiếp cận theo phương pháp gây tê cột sống thông thường so với phương pháp gây tê cột sống thông thường của các bệnh nhân ở tuổi 80 đang trải qua phẫu thuật hông: một cuộc nghiên cứu hồi tưởng của đoàn thể."
+    },
+    "doi:10.1016/j.jcot.2026.103649": {
+      "en": "Assessment & management of postoperative infection following reverse and anatomic total shoulder arthroplasty.",
+      "vi": "Hỗ trợ quản lý nhiễm trùng sau khi phẫu thuật đảo ngược và hoàn toàn động tác phụ."
     }
   }
 }
