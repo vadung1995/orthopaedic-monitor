@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-01T03:24:20+00:00",
+  "updated_at_utc": "2026-12-01T15:33:34+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -3929,6 +3929,66 @@
     "doi:10.1007/s00296-026-06349-0": {
       "en": "Higher knowledge test scores after training health professionals to address sexual and intimacy issues in rheumatic and musculoskeletal diseases: a retrospective pilot pre-post study.",
       "vi": "Sau khi huấn luyện các chuyên gia về sức khỏe để giải quyết các vấn đề về tình dục và thân mật trong các bệnh thấp khớp và musculoskeletle: một nghiên cứu tái tạo trước khi làm nhiệm vụ phi công."
+    },
+    "doi:10.1016/j.knee.2026.104695": {
+      "en": "Differences in patellofemoral joint stress between transition and continuous steps during stair ascent in asymptomatic adults.",
+      "vi": "Sự khác biệt trong sự căng thẳng chung về luân lý giữa sự chuyển tiếp và các bước liên tục trong quá trình leo thang của những người trưởng thành."
+    },
+    "doi:10.1016/j.knee.2026.104693": {
+      "en": "Can varus-valgus motion be detected in a hinged knee prosthesis during gait? A clinical study of a spherical center axial rotating-hinge knee prosthesis.",
+      "vi": "Có thể phát hiện chuyển động varus-valgus trong một bộ phận giả trên đầu gối trong suốt quá trình vận chuyển? một nghiên cứu lâm sàng về một trung tâm hình cầu quay trục xương đầu gối."
+    },
+    "doi:10.1016/j.injury.2026.113941": {
+      "en": "Diagnostic accuracy of artificial intelligence-assisted radiographic detection of pediatric elbow fractures: A systematic review and meta-analysis.",
+      "vi": "Chẩn đoán chính xác của phát hiện phóng xạ thông minh nhân tạo bị vỡ khuỷu tay tiểu đường: một bài phê bình hệ thống và siêu phân tích."
+    },
+    "doi:10.1016/j.ejrad.2026.113357": {
+      "en": "CT-like MR bone imaging for quantitative lumbar morphometry: Agreement with computed tomography in a non-degenerative pediatric cohort.",
+      "vi": "Hình ảnh chụp cắt lớp xương cho hình học hình học định lượng: sự đồng thuận với hình học đã được tính toán trong một đội ngũ tiểu sử không có nguồn gốc."
+    },
+    "doi:10.1016/j.artd.2026.102219": {
+      "en": "Preoperative Hemoglobin-Guided Blood Monitoring Protocol for Total Knee Arthroplasty: Reducing Unnecessary Laboratory Testing While Maintaining Patient Safety.",
+      "vi": "Hệ thống xét nghiệm máu trước khi phẫu thuật Hemoglobin-Guided Giao thức giám sát tổng não bộ: tái tạo thử nghiệm phòng thí nghiệm không cần thiết trong khi duy trì sự an toàn của bệnh nhân."
+    },
+    "doi:10.1016/j.jham.2026.100519": {
+      "en": "Regional differences in orthopaedics and sports medicine journals: A SCImago-based bibliometric analysis with special reference to Indian journals.",
+      "vi": "Phân tích sinh trắc học dựa trên hình nón dựa trên hình vuông dựa trên hình học dựa trên định kiến và tạp chí y học thể thao: Một phân tích sinh trắc học dựa trên hình học dựa trên hình nón với đặc biệt liên quan đến các tạp chí Ấn Độ."
+    },
+    "doi:10.1016/j.injury.2026.113911": {
+      "en": "The procedure room is safe for minor paediatric orthopaedic surgeries: A single-centre cohort of 491 surgical encounters.",
+      "vi": "Phòng phẫu thuật an toàn cho các ca phẫu thuật phụ khoa nhỏ: một đội phẫu thuật đơn tập trung 441 lần."
+    },
+    "doi:10.1016/j.jot.2026.101229": {
+      "en": "Spinal functional reconstruction: Demand-driven evolution from mechanical fixation to intelligent and biologically integrated surgery.",
+      "vi": "Sự tái tạo chức năng cơ bản: sự tiến hóa có nhu cầu từ sự sửa chữa cơ học đến phẫu thuật thông minh và sinh học tích hợp."
+    },
+    "doi:10.1016/j.artd.2026.102208": {
+      "en": "Preoperative Glucagon-Like Peptide-1 Receptor Agonist Therapy and Prior Bariatric Surgery in Obese Patients Undergoing Total Knee Arthroplasty: Two Parallel National Propensity-Matched Analyses.",
+      "vi": "Trước khi giải phẫu Glucagon-như Peptide-1 Receptor Agonist Theorapy và Prior Bariatric phẫu thuật tại Obese bệnh nhân trung tâm thần kinh toàn cầu: hai chính sách quốc gia song song song-Matched Analys."
+    },
+    "doi:10.1016/j.jot.2026.101257": {
+      "en": "Metabolic reprogramming in intervertebral disc degeneration: Mechanisms and potential therapeutic implications.",
+      "vi": "Sự tái lập trình trong sự phân hủy giữa các đĩa liên tĩnh: chủ nghĩa cơ khí và tiềm năng các tác động chữa bệnh."
+    },
+    "doi:10.1016/j.artd.2026.102211": {
+      "en": "Preoperative Exposure to Oral First-Generation Cephalosporins and Periprosthetic Joint Infection: A Cautionary Association in the U.S. Population Level.",
+      "vi": "Trước khi giải phẫu tiếp xúc với Oral First-Graneration Cephalosporin và Periprosthetic: một hiệp hội thận trọng ở mức dân số Hoa Kỳ."
+    },
+    "doi:10.1016/j.jot.2026.101264": {
+      "en": "Lineage tracing and spatial transcriptomic analysis reveal reparative Prrx1-lineage cells and their conserved tenogenic program during Achilles tendon healing.",
+      "vi": "Phân tích tuyến tính và không gian mô phỏng cho thấy sự sắp xếp tế bào Prrx1 và chương trình bảo tồn chất gây tạo mạch của chúng trong quá trình chữa bệnh Achilles."
+    },
+    "doi:10.1177/23259671261492845": {
+      "en": "An Indirect Comparison of Platelet-Rich Plasma Versus Patch Augmentation Versus Bone Marrow Stimulation as Rotator Cuff Repair Augmentation Techniques: A Network Meta-analysis of Randomized Controlled Trials.",
+      "vi": "Một sự so sánh gián tiếp của phép so sánh đĩa-Rich plasma đối lập với Patch Augmentation so với xương Marrow kích thích như là một người sửa chữa Cuffmentation Techniques: một siêu phân tích mạng lưới của các thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1016/j.jot.2026.101234": {
+      "en": "A novel rat tail herniation model defines the efferocytosis-fibrosis axis in disc herniation disease.",
+      "vi": "Một mô hình nhận dạng đuôi chuột mới lạ định nghĩa trục xơ cứng sợi hiệu quả trong việc phân loại bệnh liên kết tế bào."
+    },
+    "doi:10.1016/j.jbiomech.2026.113696": {
+      "en": "Biomechanical effects of a propulsion-posture-derived 3D-printed orthosis on lower limb joint loading in normal-weight and overweight females with flexible flatfoot.",
+      "vi": "Tác động cơ học của một loài động vật có kích thước 3D có khả năng tự động hóa ở khớp chân dưới, chất lên những con cái cân bình thường và thừa cân với đôi chân phẳng linh hoạt."
     }
   }
 }
