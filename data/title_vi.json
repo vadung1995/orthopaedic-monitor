@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-11-30T14:39:57+00:00",
+  "updated_at_utc": "2026-12-01T03:24:20+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -3529,6 +3529,406 @@
     "doi:10.1016/j.jcot.2026.103649": {
       "en": "Assessment & management of postoperative infection following reverse and anatomic total shoulder arthroplasty.",
       "vi": "Hỗ trợ quản lý nhiễm trùng sau khi phẫu thuật đảo ngược và hoàn toàn động tác phụ."
+    },
+    "doi:10.1002/msc.70273": {
+      "en": "Women's Ways of Coping With Chronic Widespread Pain-A Phenomenographic Study.",
+      "vi": "Cách đối phó của phụ nữ với các nghiên cứu về cơn đau phổ biến rộng rãi-A Phenmenographic."
+    },
+    "doi:10.1002/msc.70309": {
+      "en": "When Patients Decline Indicated Orthopaedic Surgery: Causes and Practical Clinical Approaches-A Narrative Review.",
+      "vi": "Khi bệnh nhân được chứng minh là phẫu thuật chỉnh hình: nguyên nhân và cách tiếp cận y tế thực tế-A Narrative Review."
+    },
+    "doi:10.1097/bot.0000000000003261": {
+      "en": "What Is New With Patient-Reported Outcomes Measurement Information System in Orthopaedic Trauma.",
+      "vi": "Cái mới với hệ thống thông tin đo lường thông tin trong chấn thương chỉnh hình."
+    },
+    "doi:10.1097/bot.0000000000003260": {
+      "en": "Vertically Unstable Pelvic Ring Injuries: Impact of Multilevel and Transsacral Fixation Strategy on Failure Rate.",
+      "vi": "Theo chiều dọc, vành đai Pelvic bất khả xâm phạm: ảnh hưởng của sự thay đổi đa cấp độ và Transsacral Strateity trên tỷ lệ thất bại."
+    },
+    "doi:10.1097/bot.0000000000003263": {
+      "en": "Utility of Patient-Reported Outcome Measures in Clinical Trauma Practice.",
+      "vi": "Tiện ích của bệnh nhân-được thông báo ra ngoài đo lường trong bài tập chấn thương tâm lý."
+    },
+    "doi:10.1097/bot.0000000000003262": {
+      "en": "The Intersection of Mental Health and Orthopaedic Trauma Outcomes.",
+      "vi": "Giải pháp song song giữa sức khỏe tâm thần và chấn thương tâm lý."
+    },
+    "doi:10.1097/bot.0000000000003268": {
+      "en": "The Emergence of Patient Reported Outcomes for the Chest Wall: A PRO Frontier for Orthothoracic Surgery.",
+      "vi": "Cuộc giải phẫu tâm lý của bệnh nhân được báo cáo là có kết quả cho Bức Tường Ngực: Một cuộc giải phẫu Orthothoracic."
+    },
+    "doi:10.1002/msc.70306": {
+      "en": "The Effect of Shoulder Support on Shoulder Subluxation in Stroke Survivors Based on Ultrasonography Findings: A Randomized Clinical Trial.",
+      "vi": "Hiệu ứng hỗ trợ vai trò trên hệ thống bảo vệ thân thiện, dựa trên chương trình tìm kiếm siêu sát thủ: một phiên tòa pháp y ngẫu nhiên."
+    },
+    "doi:10.1002/msc.70300": {
+      "en": "The Effect of Adding a Home-Based Exercise Programme to Corticosteroid Injection for Plantar Fasciitis on Pain and Functional Performance: A Single-Centre, Randomised Clinical Study.",
+      "vi": "Hiệu quả của việc thêm một chương trình thể dục tại nhà vào Corticosteroid cho viêm khớp thực vật trên đau đớn và thực hiện hàm số: một đơn, một nghiên cứu lâm sàng ngẫu nhiên."
+    },
+    "doi:10.1002/msc.70303": {
+      "en": "Telehealth for the Initial Evaluation of Musculoskeletal Disorders: Perspectives of Patients, Healthcare Providers and Key Stakeholders Through Semi-Structured Interviews in France.",
+      "vi": "Điện tín cho sự đánh giá ban đầu của rối loạn thoái hóa Musculoskeleal: phối hợp của bệnh nhân, nhà cung cấp chăm sóc sức khỏe và chìa khóa thông qua các phỏng vấn có tính hợp lý ở Pháp."
+    },
+    "doi:10.1002/micr.70337": {
+      "en": "Superior Lateral Genicular Artery Perforator Flap for Reconstruction of Anterolateral Knee Soft Tissue Defects.",
+      "vi": "Chương trình xây dựng lại hệ thống thần kinh vỏ bọc sau lưng cho việc tái cấu trúc xương đầu gối mềm mềm."
+    },
+    "doi:10.1002/msc.70283": {
+      "en": "Structural Validity and Measurement Properties of the Tampa Scale for Kinesiophobia in Knee Osteoarthritis: Comparison of Candidate Factor Structures.",
+      "vi": "Cấu trúc hợp lệ và tính chất đo lường của thang máy Tampa cho bệnh Kinesiophobia ở kneesoarthrtis: so sánh tác nhân gây dựng cơ chế sinh học."
+    },
+    "doi:10.1002/msc.70271": {
+      "en": "Social Support Modifies the Pain-Disability Relationship in Degenerative Spine Disease: Evidence From the PROGRES Study.",
+      "vi": "Sự hỗ trợ xã hội làm giảm mối quan hệ đau đớn trong dịch bệnh Spine thoái hóa: bằng chứng từ cuộc nghiên cứu Proglotes."
+    },
+    "doi:10.1097/bot.0000000000003265": {
+      "en": "Short- to Medium-Term Results of Displaced Femoral Neck Fractures in Patients Younger than 50 Years Undergoing Repair: Comparison of Open versus Closed Reduction.",
+      "vi": "Kết quả ngắn hạn-Term-Term de Displaced Fecict trong bệnh nhân Younger hơn 50 năm sau khi sửa chữa: so sánh giữa việc mở cửa và việc đóng cửa."
+    },
+    "doi:10.1002/msc.70302": {
+      "en": "Self-Perceived Health and Personal Goals of Patients With Rheumatic Diseases: Applying the Positive Health Framework.",
+      "vi": "Sức khỏe tự duy trì và mục tiêu cá nhân của bệnh nhân với những căn bệnh về thần kinh: Áp dụng khung sức khỏe tích cực."
+    },
+    "doi:10.1097/bot.0000000000003269": {
+      "en": "Selecting Appropriate Patient-Reported Outcome Measures in Orthopaedic Trauma: A Framework With Foot and Ankle Trauma as a Case Example.",
+      "vi": "Chọn những biện pháp thích hợp nhất cho bệnh nhân-được công bố ra ngoài gây chấn thương tâm lý Orthopicac: Một khung làm việc với chân và chấn thương Ankle như là một ví dụ điển hình."
+    },
+    "doi:10.1111/jep.70727": {
+      "en": "Response Is Not Recovery: A Trajectory-Based Interpretation of Clinical Improvement in Osteoarthritis.",
+      "vi": "Phản ứng không phải là phục hồi: một sự liên kết giữa các bệnh nhân và bệnh nhân."
+    },
+    "doi:10.1097/bot.0000000000003236": {
+      "en": "Reliability of Modified Radiographic Union Scale for Tibial Fractures (mRUST) Scores in Ballistic Lower Extremity Trauma.",
+      "vi": "Khả năng sửa chữa lại quy trình của Liên minh vô tuyến hóa cho các mối nối Tibil (mRIT) thành tích chấn thương nghiêm trọng dưới mức độ vũ trụ."
+    },
+    "doi:10.1002/msc.70289": {
+      "en": "Rates of Screening, Diagnosis, and Treatment of Depression in Patients With Extremity Soft Tissue Sarcomas.",
+      "vi": "Tỷ lệ biểu diễn, chẩn đoán và điều trị chứng trầm cảm trong bệnh nhân với sự căng thẳng mềm mềm."
+    },
+    "doi:10.1097/bot.0000000000003279": {
+      "en": "Quantifying the Impact of Postoperative Complications Using PROMIS-Global Physical Health Scores in Orthopaedic Trauma Patients.",
+      "vi": "Tính hiệu quả của tác động hậu phẫu sử dụng PROMIS-Global Health Ghi điểm trong các bệnh nhân chấn thương tâm lý."
+    },
+    "doi:10.1097/bot.0000000000003256": {
+      "en": "Quantifying the Effects of Eccentrically Drilled Distal Interlock Screws in Cadaveric Tibias.",
+      "vi": "Điều chỉnh hiệu ứng của các tác dụng của bệnh rối loạn tâm lý ở Cadaveric Tirias."
+    },
+    "doi:10.1097/bot.0000000000003258": {
+      "en": "Postoperative Subclinical Nerve Injury After Closed Reduction and Percutaneous Pinning of Pediatric Supracondylar Humerus Fractures: A Prospective Electromyographic Study.",
+      "vi": "Sau khi đóng cửa trại cải tạo chống trầm cảm sau khi giải phẫu thần kinh sau khi đóng cửa."
+    },
+    "doi:10.1097/bot.0000000000003257": {
+      "en": "Plate Fixation With and Without Suture Endobutton Augmentation of the Coracoclavicular Ligament in Displaced Lateral Clavicle Fractures: A Comparative Outcome Study.",
+      "vi": "Sự sửa đổi với và không có nút Suture Endo phụ trách việc nghiên cứu thu nhập tương đối."
+    },
+    "doi:10.1002/msc.70280": {
+      "en": "Physical Activity and the Association Between Musculoskeletal Complaints and Sleep Quality in Adults and Older Adults From Primary Care: A Cross-Sectional Study.",
+      "vi": "Hoạt động thể chất và Hiệp hội giữa các khiếu nại và chất lượng giấc ngủ trong người lớn và người lớn tuổi từ trung tâm chăm sóc chính: một nghiên cứu thập phân."
+    },
+    "doi:10.1002/micr.70349": {
+      "en": "Pedicled Radial Artery Perforator Flaps for Reconstruction of the Upper Limb: A Systematic Review and Meta-Analysis of Single-Arm Studies.",
+      "vi": "Một bản tóm tắt hệ thống và phân tích gộp của một nghiên cứu đơn độc về vũ khí."
+    },
+    "doi:10.1097/bot.0000000000003271": {
+      "en": "Patient-Reported Outcomes in Orthopaedic Trauma: Transforming Care Delivery and Quality Improvement.",
+      "vi": "Bệnh nhân-được thông báo kết quả trong các chấn thương chỉnh hình: biến đổi chăm sóc và cải thiện chất lượng."
+    },
+    "doi:10.1002/msc.70281": {
+      "en": "Patient Experiences of Chronic Low Back Pain: Development of a Conceptual Model Based on a Targeted Literature Review and Qualitative Patient Interviews.",
+      "vi": "Những kinh nghiệm của bệnh nhân về cơn đau lưng kinh niên: Sự phát triển của một mô hình cảm nhận dựa trên một bài kiểm tra văn học mục tiêu và phỏng vấn bệnh nhân có thẩm quyền."
+    },
+    "doi:10.1002/msc.70299": {
+      "en": "Paraspinal Muscle Quality and Functional Outcomes Following Lumbar Fusion: A Systematic Review.",
+      "vi": "Chất lượng cơ bắp và kết quả hàm số theo Lumbar Fusition: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1097/bot.0000000000003259": {
+      "en": "Outcomes of Aseptic, Septic, and Occult Infected Index Nonunion Repair: A Retrospective Comparative Study.",
+      "vi": "Kết quả của việc sửa chữa các chỉ số không hợp lệ (Aspeptic), Sepic, và Ocith: Một cuộc học hỏi tương ứng với nhau."
+    },
+    "doi:10.1097/bot.0000000000003247": {
+      "en": "Outcomes After Retrograde Intramedullary Nailing of 33C Femur Fractures.",
+      "vi": "Kết quả ra đời sau khi Retrograd Intrameduary đóng đinh 33C Femuctures."
+    },
+    "doi:10.1002/msc.70275": {
+      "en": "Musculoskeletal Disorders and Health-Related Quality of Life Among Information Technology Professionals in the Post-Pandemic Period: A Cross-Sectional Occupational Health Study.",
+      "vi": "Cơn rối loạn môi trường và chất lượng sức khỏe tái phân hủy trong ngành công nghệ thông tin trong thời kỳ hậu kỳ: một cuộc nghiên cứu về sức khỏe thực vật chéo nhau."
+    },
+    "doi:10.1097/bot.0000000000003248": {
+      "en": "Medializing the Reaming Entry Point for Pertrochanteric Femur Fractures Treated with Cephalomedullary Nails: A Technical Trick.",
+      "vi": "Phương tiện hóa điểm tái lập mục mục cho các công trình kiến trúc Femur Femur Cephamedullary: Một trò lừa kỹ thuật."
+    },
+    "doi:10.1002/msc.70285": {
+      "en": "Measurement Properties of Hand-Held Dynamometry for Ankle Strength Assessment: A COSMIN-Based Systematic Review and Meta-Analysis.",
+      "vi": "Tính chất đo lường của Hệ thống Thống Tổng hợp Held Dynamry for Ankle strength Assesment: A COSMIN-Bastin Review và phân tích gộp."
+    },
+    "doi:10.1002/msc.70278": {
+      "en": "Low Physical Therapy Referral Rates for Knee Osteoarthritis Present a Barrier to Care for Patients With Medicaid.",
+      "vi": "Cơ thể vật lý thấp có đề cập đến tỉ lệ viêm màng não có thể gây ra rào chắn để chăm sóc bệnh nhân với thuốc men."
+    },
+    "doi:10.1097/bot.0000000000003273": {
+      "en": "Lessons Learned from Patient-Reported Outcome Measure Databases for Orthopaedic Trauma Patients: A Rapid Scoping Review.",
+      "vi": "Bài học rút ra từ cơ sở dữ liệu của bệnh nhân và bệnh nhân bị chấn thương não: Một cuộc họp báo nhanh chóng."
+    },
+    "doi:10.1002/msc.70308": {
+      "en": "Isolated Aerobic Exercise in Conservatively Managed Lumbar Disc Herniation: A Structured Narrative Review of a Sparse Evidence Base.",
+      "vi": "Tập thể dục độc lập ở Bảo thủ quản lý việc ghi chép Lumbar: Một bản tóm tắt về một căn cứ bằng chứng Sparse."
+    },
+    "doi:10.1097/bot.0000000000003255": {
+      "en": "Is the Use of Retrospectively Collected Radiographic Scores an Accurate Method to Determine Time to Union? A Retrospective Clinical Cohort.",
+      "vi": "Có phải việc sử dụng phương pháp phóng xạ để xác định thời gian cho Liên Minh không?"
+    },
+    "doi:10.1002/msc.70279": {
+      "en": "Intra-Articular Adelmidrol Plus Hyaluronic Acid Injections as a Part of a Multimodal Treatment for Shoulder Conditions: A Retrospective Case Series.",
+      "vi": "Thuật toán nội soi Adelmidrol Plus Hyaluronic acid Intripers như là một phần của phương pháp trị liệu đa khoa cho vai trò: Một môn thể dục trường hợp."
+    },
+    "doi:10.1002/msc.70288": {
+      "en": "Integrated Behavioural Health Services for Individuals With Chronic Musculoskeletal Pain: Perspectives From Rheumatology Healthcare Professionals.",
+      "vi": "Dịch vụ Y tế tích hợp cho những cá nhân bị đau mãn tính: Quan điểm của các chuyên gia về chăm sóc sức khỏe."
+    },
+    "doi:10.1002/msc.70307": {
+      "en": "Increases in Agility and Quantitative Movement Quality Following a Coach-Led, Basketball-Specific Neuromuscular Training Warm-Up Programme in Adolescent Athletes.",
+      "vi": "Tăng khả năng sinh sản và chất lượng vận động theo sau một huấn luyện viên, Basketball-Specifal Ecifal Eat-up Chương trình đào tạo thần kinh ấm áp ở thiếu niên Athletes."
+    },
+    "doi:10.1097/bot.0000000000003272": {
+      "en": "Impact of Social Determinants of Health on Patient-Reported Outcome Measures and Survey Completion in Orthopaedic Trauma.",
+      "vi": "Ảnh hưởng của thuốc giảm đau xã hội ở bệnh nhân-được thông báo về khả năng thu nhập và hoàn thiện khảo sát trong chấn thương tâm lý chỉnh hình."
+    },
+    "doi:10.1002/msc.70287": {
+      "en": "From Bench to Bedside: Evaluating the Accuracy of Clinical Sensory Testing in Detecting Somatosensory Disorders. A Systematic Review.",
+      "vi": "Từ Bench đến Bedside: Đánh giá sự chính xác của việc kiểm tra cảm biến phòng khám trong việc phát hiện các rối loạn tâm thần."
+    },
+    "doi:10.1002/msc.70276": {
+      "en": "From Beliefs to Practice: A Mixed Methods Study of Clinical Reasoning and Barriers to Evidence-Based Management of Back Pain Among Physiotherapists.",
+      "vi": "Từ niềm tin đến thực hành: một cuộc nghiên cứu phương pháp phối hợp về lý luận và rào chắn đến việc quản lý bằng chứng về những cơn đau lưng giữa các nhà vật lý trị liệu."
+    },
+    "doi:10.1002/msc.70269": {
+      "en": "Focused Extracorporeal Shock Wave Therapy Versus Therapeutic Ultrasound as Adjuncts to Exercise-Based Rehabilitation for Functional Limitation in Ankylosing Spondylitis: An Assessor-Blinded Randomized Comparative Trial.",
+      "vi": "Tập trung vào các xung điện sốc kích thích chống lại siêu âm trị liệu như Adjuncts để thực hiện việc tái định hướng chức năng cho hạn chế hàm trong viêm khớp thần kinh: một chứng rối loạn tương ứng ngẫu nhiên-Blinated Trial."
+    },
+    "doi:10.1002/msc.70295": {
+      "en": "Flipping Patients' Understanding of Pain-Flipped Learning Pain Education Model in Physical Therapy.",
+      "vi": "Đánh bật sự hiểu biết của bệnh nhân về thuốc giảm đau và học tập mô hình giáo dục đau đớn về thể chất trị liệu."
+    },
+    "doi:10.1002/msc.70298": {
+      "en": "Feasibility of a Flipped Learning-Based Low Back Training Programme in Nurses to Support Ergonomic Knowledge, Performance, and Confidence.",
+      "vi": "Khả năng học tập bị lật ngược chương trình đào tạo phía sau thấp của y tá để hỗ trợ tri thức Ergonomic, trình diễn, và sự tự tin."
+    },
+    "doi:10.1002/msc.70270": {
+      "en": "Evolution of Outcome Assessment in Chronic Low Back Pain Clinical Trials Throughout the 20th and 21st Centuries: A Scoping Review.",
+      "vi": "Sự tiến hóa của hậu quả trong các thử thách về sức khỏe sau kinh niên trong suốt thế kỷ 20 và 21: Một bài ôn lại."
+    },
+    "doi:10.1002/msc.70297": {
+      "en": "Evaluating the Delivery of a Remote Osteoarthritis Peer Mentorship Programme for People Experiencing Socioeconomic Disadvantage.",
+      "vi": "Đánh giá sự chuyển giao của một chương trình cải tạo tình dục đồng đẳng từ xa cho nền kinh tế xã hội bất lợi."
+    },
+    "doi:10.1002/msc.70294": {
+      "en": "Evaluating Use and Informing Revision and Implementation of the Rheumatology Physiotherapy Capabilities Framework in the United Kingdom: A Mixed-Methods Study.",
+      "vi": "Đánh giá sử dụng và thông báo revision và tái tạo của cơ quan sinh lý học cơ học vật lý trị liệu cơ thể tại Vương Quốc Anh: một cuộc nghiên cứu hỗn hợp-Methods."
+    },
+    "doi:10.1002/msc.70284": {
+      "en": "Efficacy and Safety of Ushaq Capsule as Adjunctive Therapy in Patients With Lumbar Radiculopathy: A Double-Blind, Randomized, Placebo-Controlled Clinical Trial at Imam Khomeini Hospital, Tehran, Iran.",
+      "vi": "Sự an toàn và an toàn của Ushaq Capsule như Adjuncive Therapy trong bệnh nhân với bệnh nhân Lumbar Rabiculul: một bệnh nhân hai mang, ngẫu nhiên, Placebo - phòng khám đa khoa tại Bệnh viện Imam Khomeini, Tehran, Iran."
+    },
+    "doi:10.1097/bot.0000000000003267": {
+      "en": "Effect of Perioperative Tranexamic Acid on Blood Loss in Posterior Acetabular Fracture Fixation.",
+      "vi": "Tác động của chất gây tê màng ngoài tĩnh mạch lên máu mất máu trong quá trình giải quyết các vết nứt sau chấn thương mạch máu."
+    },
+    "doi:10.1002/micr.70319": {
+      "en": "Early US Experience Using the Symani for Robotic-Assisted Microvascular Surgery.",
+      "vi": "Kinh nghiệm đầu tiên của Mỹ sử dụng Symani cho phẫu thuật vi mạch hỗ trợ robot."
+    },
+    "doi:10.1002/msc.70274": {
+      "en": "Disability, Fatigue and Mental Health in Acute Versus Chronic Spinal Pain in the Gaza Strip: A Comparative Cross-Sectional Study.",
+      "vi": "Sự thất bại, bệnh béo phì và sức khỏe tâm thần trong một cơn đau cơ bắp cấp tính trong dải Gaza: một cuộc nghiên cứu đối chiếu chéo khoa học."
+    },
+    "doi:10.1002/msc.70301": {
+      "en": "Digital Follow-Up After Total Knee Arthroplasty: An Interview Study Among Orthopaedic Surgeons.",
+      "vi": "Cuộc phỏng vấn giữa các bác sĩ phẫu thuật chỉnh hình."
+    },
+    "doi:10.1002/msc.70296": {
+      "en": "Diagnostic Accuracy and Clinical Decision-Making Among Greek Physiotherapists in Direct Access Practice: A Cross-Sectional Clinical Vignette Study.",
+      "vi": "Chẩn đoán chính xác và quyết định lâm sàng trong số các nhà vật lý học Hy Lạp trong thực hành trực tiếp: một nghiên cứu vi sinh khoa học Vignette."
+    },
+    "doi:10.1097/bot.0000000000003276": {
+      "en": "Current Challenges and Future Directions for Patient-Reported Outcome Measures in Orthopaedic Research.",
+      "vi": "Những thử thách hiện tại và những chỉ dẫn tương lai cho bệnh nhân-được công bố ra ngoài đo lường trong nghiên cứu chỉnh hình."
+    },
+    "doi:10.1002/msc.70268": {
+      "en": "Culturally Embedded Participation Restrictions in Indian Adults With Knee Osteoarthritis: An ICF-Based Qualitative Study.",
+      "vi": "Sự tham gia văn hóa có giới hạn trong những người lớn Ấn Độ bị viêm màng não: một cuộc nghiên cứu điều độ ICF."
+    },
+    "doi:10.1002/micr.70314": {
+      "en": "Conservative Management of Presumptive Free Flap Pedicle Compromise on Postoperative Day 6: Report of Two Cases and Literature Review.",
+      "vi": "Quản lý bảo thủ của Presumave Free Flap Pedlecal Comment vào ngày thứ 6: Báo cáo về 2 vụ án và cuộc họp báo văn học."
+    },
+    "doi:10.1002/msc.70277": {
+      "en": "Comparison of the Effectiveness of Ultrasound-Guided Ozone and Platelet-Rich Plasma Injections in Chronic Plantar Fasciitis.",
+      "vi": "So sánh tính hiệu quả của siêu âm Ozone và Slull-Rich Plasma Incips in Ecic plantar Fascitis."
+    },
+    "doi:10.1002/msc.70282": {
+      "en": "Combined Effect of Hypnotic-Cognitive Therapy With Therapeutic Exercise on Quality of Life in Individuals With Fibromyalgia: A Randomized Controlled Trial Protocol.",
+      "vi": "Hiệu ứng hóa hypnotic-Cognitive Với phương pháp trị liệu về chất lượng cuộc sống của từng cá nhân với chứng bệnh Fibromyalgia: Một giao thức thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1002/msc.70272": {
+      "en": "Clinical, Patient Experience and Service Outcomes of a Leisure Centre-Based NHS Musculoskeletal Physiotherapy Service: A Service Evaluation.",
+      "vi": "Dịch vụ Y tế, kinh nghiệm bệnh nhân và dịch vụ xuất hiện ở trung tâm Leiure-Based NHS Musculoskeleleal Physiomat: một dịch vụ đánh giá công tác."
+    },
+    "doi:10.1002/msc.70291": {
+      "en": "Clinical Correlations Between Diagnostic Assessment Methods and Functional Outcomes in Musculoskeletal Rehabilitation: A Narrative Review.",
+      "vi": "Sự kết hợp lâm sàng giữa phương pháp phân tích chẩn đoán và kết quả hàm trong việc phục hồi chức năng của Musculoskeleal: Một cuộc ôn lại kinh nghiệm."
+    },
+    "doi:10.1002/msc.70310": {
+      "en": "Attitudes and Beliefs of Physiotherapists Towards Low Back Pain: A Systematic Review.",
+      "vi": "Thái độ và niềm tin của các nhà vật lý trị liệu đối với cơn đau lưng thấp: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1002/msc.70293": {
+      "en": "Associations Between Patients' Perceptions of Physiotherapist Communication and Psychological Responses in Frozen Shoulder: A Multicentre Cross-Sectional Study.",
+      "vi": "Các mối liên hệ giữa những nhận thức của nhà vật lý trị liệu vật lý và tâm lý học trong vai trò đóng băng: một cuộc nghiên cứu đa khoa học."
+    },
+    "doi:10.1097/bot.0000000000003275": {
+      "en": "Association of Resilience With Clinical and Patient-Reported Outcomes After Operative Fixation of Pilon Fractures.",
+      "vi": "Hiệp hội Bảo trợ y tế và bệnh nhân-được thông báo ra đời sau khi điều trị hoạt động của vi khuẩn Pilon."
+    },
+    "doi:10.1002/msc.70267": {
+      "en": "Accuracy, Quality and Readability of Knee Osteoarthritis Information on Social Media (Instagram e TikTok) and Search Platforms (Google e YouTube): A Cross-Sectional Study.",
+      "vi": "Độ chính xác, chất lượng và tính khả năng đọc của cơ quan thông tin viêm màng não Osteoarthrh về phương tiện truyền thông xã hội (Instagram e TikTok) và Search platforms (Google e YouTube): A Cross-Scistional Research."
+    },
+    "doi:10.1002/msc.70292": {
+      "en": "A Systematic Review and Meta-Analysis of Randomized Clinical Trials Comparing the Effectiveness of Corticosteroid Injection Versus Night Splints in Patients With Carpal Tunnel Syndrome.",
+      "vi": "Một bản tóm tắt hệ thống và phân tích gộp của các thử nghiệm lâm sàng ngẫu nhiên so sánh hiệu quả của Corticosteroid Inplies Night Splints trong bệnh nhân với hội chứng đường hầm Carpal."
+    },
+    "doi:10.1002/msc.70290": {
+      "en": "A Short Evidence-Based, Belief-Focused Educational Video Improves Back Pain Beliefs but Not Lifting Behaviour in Healthy Office Workers: An Exploratory Randomised Controlled Trial.",
+      "vi": "Một video giáo dục đầy niềm tin đã cải thiện niềm tin về sự đau đớn nhưng không nâng cao cách ứng xử trong các nhân viên văn phòng Y tế: một thử nghiệm ngẫu nhiên bị kiểm soát."
+    },
+    "doi:10.1002/msc.70266": {
+      "en": "'Prehabilitation Should Adapt to the Person, not the Other Way Around': A Qualitative Study Exploring Stakeholder Perceptions of Prehabilitation for Total Hip and Knee Arthroplasty.",
+      "vi": "Sự sinh tồn nên thích nghi với con người, chứ không phải con đường khác xung quanh: một cuộc nghiên cứu có tính cách học tìm kiếm những nhận thức về sự định cư của toàn bộ Hip và knees Artroplasy."
+    },
+    "doi:10.1002/msc.70286": {
+      "en": "'All Under One Roof': Health Professional Perspectives on Integrating Musculoskeletal Pain Management in a Proximity-Based Primary Healthcare Model.",
+      "vi": "'Tất cả dưới One Roof': các quan điểm chuyên nghiệp về quản lý giảm đau Musculoskeleleal trong một mô hình chăm sóc sức khỏe tiểu học Proximity-Based."
+    },
+    "doi:10.1308/rcsann.2026.0105": {
+      "en": "What are the current criteria for access to elective hip and knee arthroplasty in England? A review of integrated care system policies.",
+      "vi": "Các tiêu chuẩn hiện tại cho phép tiếp cận hông và đầu gối tự chọn ở Anh là gì? một bài phê bình các chính sách chăm sóc hệ thống chăm sóc tích hợp."
+    },
+    "doi:10.1016/j.transproceed.2026.11.011": {
+      "en": "Uncommon Anatomical Presentations of Avascular necrosis After Hematopoietic Stem Cell Transplantation: Two Case Reports.",
+      "vi": "Bài thuyết trình về chứng rối loạn vi khuẩn sau khi nhiễm khuẩn trực tràng tế bào: 2 bài báo cáo."
+    },
+    "doi:10.1016/j.jse.2026.11.055": {
+      "en": "The periprosthetic deadspace is not underdosed: Weight-adjusted cefuroxime provides prolonged target-site exposure in reverse total shoulder arthroplasty.",
+      "vi": "Không gian chết ở perprosthetic không bị bỏ qua: chúng tôi điều chỉnh cfuroxime cho phép tiếp xúc với mục tiêu lâu dài trong toàn bộ động mạch vai đảo ngược."
+    },
+    "doi:10.1016/j.jse.2026.11.060": {
+      "en": "Structure-Function Discordance in ASES Recovery After Arthroscopic Rotator Cuff Repair: A Latent Class Mixed Model Analysis.",
+      "vi": "Bộ xử lý chức năng trong bộ sưu tập lại sau bộ điều chỉnh Arthrcopic Cuff: một bộ phân tích mô hình lớp mới được trộn."
+    },
+    "doi:10.1007/s00264-026-07082-w": {
+      "en": "Solid surgical waste in robotic-assisted versus conventional reverse total shoulder arthroplasty: a prospective pilot study.",
+      "vi": "Chất thải phẫu thuật đặc trong việc hỗ trợ robot đối lập với toàn bộ đảo ngược cơ bắp: một nghiên cứu phi công tương lai."
+    },
+    "doi:10.1007/s11701-026-04259-8": {
+      "en": "Robot-assisted versus conventional pedicle screw fixation for lumbar degenerative disease in osteoporosis or low bone mass: a systematic review and meta-analysis of chinese clinical evidence.",
+      "vi": "Robot được hỗ trợ so với sự sửa chữa tạm thời cho bệnh thoái hóa tủy sống trong chứng thoái hóa xương hoặc khối lượng xương thấp: một bài kiểm tra có hệ thống và phân tích gộp của các chứng cứ lâm sàng Trung Quốc."
+    },
+    "doi:10.1016/j.bone.2026.118182": {
+      "en": "Proximal femoral biomechanics in adults with osteogenesis imperfecta.",
+      "vi": "Sinh học cơ khí ở người lớn có xương hô hấp nhân tạo."
+    },
+    "doi:10.1016/j.jse.2026.11.053": {
+      "en": "Prevalence and Characteristics of Asymptomatic Findings on Shoulder Magnetic Resonance Imaging (MRI): A Systematic Review.",
+      "vi": "Tính tự chủ và tính cách đặc trưng của cuộc tìm kiếm phản ứng cơ bản trên hệ thống kiểm soát từ tính Shoulder Ensonance ảnh chụp (MRI): Một bản tóm tắt hệ thống."
+    },
+    "doi:10.1177/21925682261510314": {
+      "en": "Postoperative Changes in Physical Activity and Self-Reported Disability in the First Year After Decompression Surgery in Patients With Symptomatic Lumbar Spinal Stenosis.",
+      "vi": "Hậu phẫu thuật thay đổi trong hoạt động thể chất và tự phê chuẩn sự bất khả thi trong năm đầu tiên sau khi giải phẫu giảm áp suất tại bệnh nhân với triệu chứng viêm phổi."
+    },
+    "doi:10.1097/bot.0000000000003322": {
+      "en": "Patient and Fracture Characteristics Associated with Non-Union After Nonoperative Humeral Shaft Management.",
+      "vi": "Bệnh nhân và các tính cách phức tạp kết hợp với không hợp tác sau khi quản lý không hợp tác."
+    },
+    "doi:10.1007/s11701-026-04247-y": {
+      "en": "Operative-time learning curve in robotic-assisted reverse shoulder arthroplasty: a component analysis of the first 50 cases in a single-surgeon series.",
+      "vi": "Đường cong học tập hoạt động theo thời gian trong kỹ thuật đảo ngược vai: một phân tích thành phần của 50 trường hợp đầu tiên trong một loạt các ca phẫu thuật đơn."
+    },
+    "doi:10.1016/j.bone.2026.118185": {
+      "en": "New-onset osteoporosis and cognitive trajectories in middle-aged and older adults: A longitudinal mixed effects analysis of two cohorts.",
+      "vi": "Phân tích hiệu ứng từ xa của hai đội quân."
+    },
+    "doi:10.1097/bot.0000000000003323": {
+      "en": "Nerve Injuries in Ballistic Humerus Fractures: A Multicenter Analysis.",
+      "vi": "Nhiễm trùng thần kinh trong các vết nứt đạn đạo: phân tích đa năng."
+    },
+    "doi:10.1177/10711007261508780": {
+      "en": "Ligament Degeneration Patterns in Progressive Collapsing Foot Deformity (PCFD): Comparing Magnetic Resonance Findings to PCFD Classes.",
+      "vi": "Chương trình này cho thấy sự khác biệt giữa các biểu tượng cộng hưởng từ (PCFD): so sánh các kết quả tìm kiếm từ trường với lớp PCFD."
+    },
+    "doi:10.1016/j.jbspin.2026.106170": {
+      "en": "Gout as a Driver of Premature Cardiovascular Disease Across Metabolic Comorbidity Profiles: A TriNetX Cohort Study.",
+      "vi": "Gout là một tài xế điều khiển của bệnh tim mạch trước khi sinh ra, bên kia là hồ sơ liên quan đến sự kết hợp mật thiết: một cuộc nghiên cứu của TriNetX Cohortt."
+    },
+    "doi:10.1097/bot.0000000000003321": {
+      "en": "Factors Affecting Infection Rates for Open Distal Radius Fractures: A Multicenter Study.",
+      "vi": "Các yếu tố ảnh hưởng đến tỷ lệ nhiễm trùng trong các cấu trúc bán kính mở: một cuộc nghiên cứu đa ngôn ngữ."
+    },
+    "doi:10.1177/10711007261506295": {
+      "en": "Complications after Operative Repair of Acute Insertional vs Mid-substance Achilles Tendon Ruptures: A Retrospective Cohort Study.",
+      "vi": "Các biến chứng sau khi sửa chữa Operative của Acut cupional vs Mid-substance Achilles Tendon Ruptures: một nghiên cứu tái thiết lập Cohort."
+    },
+    "doi:10.1177/10711007261507053": {
+      "en": "Clinical Outcomes of Combined Hindfoot Endoscopy and Ankle Arthroscopy in Patients With Bleeding Disorders.",
+      "vi": "Kết quả khám nghiệm của soi nội soi Hindfoot và Ankle Arthros scan trong bệnh nhân với chứng rối loạn máu chảy."
+    },
+    "doi:10.1016/j.jse.2026.11.058": {
+      "en": "Breaking the Opioid Cycle: Does Multimodal Pain Control Including Suzetrigine Decrease Narcotic Prescriptions and Post-operative Pain After Rotator Cuff Repair?",
+      "vi": "Phá vỡ vòng quay Opioid: Liệu kiểm soát cơn đau đa động bao gồm Suzetrigine giảm bớt các bản mẫu Narcotic và các cơn đau sau khi phẫu thuật sau khi sửa chữa Rotator Cuff?"
+    },
+    "doi:10.1177/19386400261504761": {
+      "en": "Associations Between GLP-1 Receptor Agonist Therapy Characteristics and Postoperative Complications Following Foot and Ankle Surgery.",
+      "vi": "Các mối liên hệ giữa bộ phận nhận dạng GLP-1 Agonist Theo chủ nghĩa đặc tính và sau khi phẫu thuật sau khi giải phẫu chân và Anle."
+    },
+    "doi:10.1177/10711007261508831": {
+      "en": "Ambulatory Aid Choice and Early Patient Satisfaction Following Foot and Ankle Surgery.",
+      "vi": "Sự lựa chọn cứu trợ và bệnh nhân đầu tiên được thỏa mãn sau Chân và Phẫu thuật Ankle."
+    },
+    "doi:10.1016/j.jse.2026.11.059": {
+      "en": "Revision Total Elbow Arthroplasty: Rate and Predictors of Re-operation at a Single Institution.",
+      "vi": "Xem lại toàn bộ giải phẫu Elbow: tỷ lệ và dự đoán tái hoạt động tại một cơ quan đơn."
+    },
+    "doi:10.1111/ans.71075": {
+      "en": "Periprosthetic Joint Infection Hospital Costs of Revision Total Hip Arthroplasty at a Tertiary Referral Centre by Curative Outcomes.",
+      "vi": "Bệnh viện liên hợp nhiễm trùng Perprosthetic Chi phí của Revision Full Hip Artroplasy tại Trung tâm tham khảo Tertiary bởi Curative Out resultss."
+    },
+    "doi:10.1016/j.jse.2026.11.057": {
+      "en": "Association of Preoperative Scapular Dyskinesis With Outcomes After Lower Trapezius Tendon Transfer for Irreparable Posterosuperior Rotator Cuff Tears.",
+      "vi": "Hiệp hội giải phẫu Scapular Dyskinesis With Out resultss After Lower Trapezius Tendon chuyển nhượng cho Inreparable Postero Cuff tearss."
+    },
+    "doi:10.1007/s11701-026-04246-z": {
+      "en": "Recognising the pelvic autonomic nerves during robotic and laparoscopic nerve-sparing gynecologic surgery: a narrative review of artificial intelligence evidence and a framework for validation.",
+      "vi": "Nhận ra các dây thần kinh tự động của xương chậu trong phẫu thuật nội soi dây thần kinh và nội soi thần kinh: một bài phê bình tường thuật về bằng chứng trí tuệ nhân tạo và một khuôn khổ cho sự hợp lệ hóa."
+    },
+    "doi:10.1007/s00256-026-05451-5": {
+      "en": "Posterolateral rotatory instability of the elbow: rethinking imaging through the smile concept.",
+      "vi": "Sự bất ổn ở khuỷu tay sau khi sinh: cân nhắc lại hình ảnh thông qua khái niệm cười."
+    },
+    "doi:10.1123/jsr.2026-0042": {
+      "en": "Pain Interference as a Potential Psychological Marker Related to Early Knee Osteoarthritis Symptoms Following ACL Reconstruction.",
+      "vi": "Cơn đau là dấu hiệu thần kinh tiềm năng liên quan đến viêm màng não cực tím sau quá trình tái cấu trúc ACL."
+    },
+    "doi:10.1186/s12891-026-10803-2": {
+      "en": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
+      "vi": "Tập luyện kiểm soát động cơ so với huấn luyện sức mạnh nói chung cho cơn đau lưng không cụ thể mãn tính: một bài kiểm tra có hệ thống và di căn của các tính chất thần kinh bôi trơn."
+    },
+    "doi:10.1016/j.jbiomech.2026.113705": {
+      "en": "Influence of EMG-derived muscle activation patterns on estimated knee contact force during walking in patients with knee osteoarthritis.",
+      "vi": "Ảnh hưởng của mô hình kích hoạt cơ EMG theo ước tính lực liên lạc đầu gối trong khi đi bộ trong bệnh nhân bị viêm khớp xương đầu gối."
+    },
+    "doi:10.1007/s00296-026-06349-0": {
+      "en": "Higher knowledge test scores after training health professionals to address sexual and intimacy issues in rheumatic and musculoskeletal diseases: a retrospective pilot pre-post study.",
+      "vi": "Sau khi huấn luyện các chuyên gia về sức khỏe để giải quyết các vấn đề về tình dục và thân mật trong các bệnh thấp khớp và musculoskeletle: một nghiên cứu tái tạo trước khi làm nhiệm vụ phi công."
     }
   }
 }
