@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-01T15:33:34+00:00",
+  "updated_at_utc": "2026-12-02T03:39:38+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -2751,8 +2751,8 @@
       "vi": "Càng ngày càng sử dụng biện pháp tái thiết chức quyền trước khi bị đóng đinh vào thập tự giá."
     },
     "doi:10.1016/j.joca.2026.11.010": {
-      "en": "Growth hormone signaling regulates sex-specific susceptibility to post-traumatic joint degenerat ion and pain.",
-      "vi": "Phát triển hóc môn điều chỉnh khả năng nhận thức đặc biệt về tình dục để giảm thiểu sự căng thẳng và đau đớn sau chấn thương."
+      "en": "Growth hormone signaling regulates sex-specific susceptibility to post-traumatic joint degeneration and pain.",
+      "vi": "Phát triển hóc môn điều chỉnh khả năng nhận thức đặc biệt về tình dục đối với sự thoái hóa sau chấn thương và đau đớn."
     },
     "doi:10.1111/os.70474": {
       "en": "Four-Screw Versus Two-Screw Zero-Profile Implants: Effects on Overloaded Vertebral Body Following Anterior Cervical Discectomy and Fusion.",
@@ -3989,6 +3989,206 @@
     "doi:10.1016/j.jbiomech.2026.113696": {
       "en": "Biomechanical effects of a propulsion-posture-derived 3D-printed orthosis on lower limb joint loading in normal-weight and overweight females with flexible flatfoot.",
       "vi": "Tác động cơ học của một loài động vật có kích thước 3D có khả năng tự động hóa ở khớp chân dưới, chất lên những con cái cân bình thường và thừa cân với đôi chân phẳng linh hoạt."
+    },
+    "doi:10.56126/77.4.50": {
+      "en": "When Pregnancy Breaks a Hip.",
+      "vi": "Khi Pregnancy phá vỡ một hip."
+    },
+    "doi:10.56126/77.4.43": {
+      "en": "The Impact of Aprotinin and Tranexamic Acid on ROTEM Analyses in Cardiac Surgery: a prospective, randomized, parallel-group trial.",
+      "vi": "Tác động của Aprotinin và Tranexamic axit RTEM Analys trong giải phẫu tim mạch: một thử nghiệm tương lai, ngẫu nhiên, song song."
+    },
+    "doi:10.56126/77.4.44": {
+      "en": "The Effect of Regional Anesthetic Techniques on Postoperative Analgesic Efficacy in Pediatric Patients undergoing Circumcision: A Systematic Review and Network Meta-analysis.",
+      "vi": "Tác động của các phương pháp kỹ thuật địa phương về hậu phẫu thuật Analgestic Efficacy trong bệnh nhân khoa nhi đang trải qua sự cắt bao quy đầu: Một Cuộc kiểm tra hệ thống và Cuộc điều tra mạng phân tích gộp."
+    },
+    "doi:10.56126/76.4.42": {
+      "en": "The Effect of Peri-Operative Mirtazapine on Acute and Chronic Post Mastectomy Pain - Randomized Trial.",
+      "vi": "Tác động của việc giải phẫu ngoại biên Mratazapine trên hệ thống cắt ống dẫn tinh và phẫu thuật cắt bỏ mẫu đau - Trial ngẫu nhiên."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0463.r1": {
+      "en": "Surgical management of periprosthetic distal femoral fractures.",
+      "vi": "Quản lý phẫu thuật xương đùi bị vỡ."
+    },
+    "doi:10.1177/03635465261491689": {
+      "en": "Short-term Patient-Reported Outcomes After Primary Anterior Cruciate Ligament Reconstruction With and Without Lateral Extra-articular Tenodesis: Response.",
+      "vi": "Bệnh nhân bị rút phép thông báo ngắn hạn sau khi chính phủ đóng đinh vào thập tự giá về việc tái cấu trúc Ligament với và không có sự hỗ trợ ngoại khóa phụ: phản ứng."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0136.r2": {
+      "en": "Randomized controlled trial comparing mechanical axis with anatomical axis alignment in total knee arthroplasty : a radiostereometric analysis study.",
+      "vi": "Thử nghiệm kiểm soát ngẫu nhiên so sánh trục cơ học với trục giải phẫu thẳng thẳng trong toàn bộ động mạch chủ đầu gối: một nghiên cứu phân tích hình học radioster."
+    },
+    "doi:10.1007/s00402-026-06580-1": {
+      "en": "Radiographic migration analysis of cementless stems using EBRA versus RSA in total hip arthroplasty: a systematic review and meta-analysis.",
+      "vi": "Phân tích hình ảnh di trú của thân cây không xi măng bằng cách sử dụng EBRA so với RSA trong toàn bộ môn nghệ thuật hông: một bài phê bình hệ thống và phân tích gộp."
+    },
+    "doi:10.1177/03635465261498198": {
+      "en": "Prevalence of Medial Meniscus Injury After Delayed ACL Reconstruction: Response.",
+      "vi": "Sự chuẩn bị của Medial Meniscus Injury Sau khi trì hoãn tái cấu trúc ACL: Trả lời."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2025-0295.r1": {
+      "en": "Predicting treatment success of debridement, antibiotics, and implant retention for periprosthetic joint infection: a piece of CAKE.",
+      "vi": "Dự đoán liệu pháp trị liệu thành công trong việc khử trùng, kháng sinh, và cấy ghép để chống nhiễm trùng khớp: một phần của hồ nước."
+    },
+    "doi:10.1007/s00402-026-06578-9": {
+      "en": "Postoperative outcomes after multiligament knee injury reconstruction with versus without PCL reconstruction: a multinational database analysis.",
+      "vi": "Kết quả sau khi chấn thương đầu gối đa trọng lực được tái tạo lại so với việc không tái tạo PCL: một phân tích cơ sở dữ liệu đa quốc gia."
+    },
+    "doi:10.1111/jep.70770": {
+      "en": "Patients Report Less Hip Pain and Dysfunction in the Clinic Compared to Remote Outcome Collection Through a Multi-Center Database: A Survey Study.",
+      "vi": "Bệnh nhân báo cáo giảm cơn đau hip và chứng rối loạn chức năng ở phòng khám so sánh với bộ sưu tập từ xa thông qua cơ sở dữ liệu đa trung tâm: Một cuộc khảo sát."
+    },
+    "doi:10.1177/03635465261498202": {
+      "en": "Patient-Reported Knee Function and Return-to-Sport Rates After Nonsurgical and Surgical Treatment of an Acute Anterior Cruciate Ligament Injury: Results From the NACOX Prospective Cohort Study: Response.",
+      "vi": "Kết quả từ cuộc nghiên cứu tương lai NACOX:"
+    },
+    "doi:10.56126/77.4.41": {
+      "en": "Patient receptivity to telemedicine-based preoperative anesthesiology consultation in an urban tertiary healthcare center: a cross-sectional survey.",
+      "vi": "Bệnh nhân có khả năng nhận thức dựa trên giải phẫu gây tê ở trung tâm chăm sóc sức khỏe thành thị: một cuộc khảo sát qua phẫu thuật."
+    },
+    "doi:10.1302/2046-3758.1512.bjr-2026-0019.r2": {
+      "en": "Objectively measured physical activity : an important functional outcome following knee arthroplasty.",
+      "vi": "Một cách khách quan đo đạc các hoạt động vật lý: một kết quả chức năng quan trọng sau khi đầu gối bị tê liệt."
+    },
+    "doi:10.1097/jom.0000000000003947": {
+      "en": "Musculoskeletal disorders in Wyoming miners as reflected in Wyoming Miner's Hospital insurance claims, 2016-2024.",
+      "vi": "Rối loạn rối loạn musculoskeleleal của các thợ mỏ ở Wyoming như được phản ánh trong bảo hiểm của bệnh viện Miner, năm 2016-2024."
+    },
+    "doi:10.56126/77.4.48": {
+      "en": "Mild Hypothermia vs. Normothermia in Pediatric Cardiac Surgery: A Systematic Review of Postoperative Outcomes.",
+      "vi": "Mild Hypothermia kiện Normothermia in Pediatric Cardiac: Một bản tóm tắt hệ thống về các kết quả sau khi giải phẫu."
+    },
+    "doi:10.56126/77.4.47": {
+      "en": "Mephenesin, the centrally-acting muscle relaxant: A vision from penicillin to tranquility.",
+      "vi": "Một thị giác từ penicillin đến trạng thái yên tĩnh."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0300.r1": {
+      "en": "Long-term implant survival and functional outcomes following combined acetabular fixation and total hip arthroplasty ('fix and replace') for complex acetabular fractures.",
+      "vi": "Sự sinh tồn lâu dài và kết quả chức năng sau đó kết hợp sự cố định hình mạch chủ và hoàn toàn co giật ('fix và thay thế') cho các xương gãy phức tạp."
+    },
+    "doi:10.1007/s00402-026-06581-0": {
+      "en": "Intraoperative conversion from planned medial unicompartmental knee arthroplasty to total knee arthroplasty: a descriptive cohort analysis of frequency and causes.",
+      "vi": "Sự chuyển đổi không hoạt động từ việc vận chuyển đầu gối đơn phần đầu gối đến toàn bộ đầu gối: một sự phân tích về tần số và nguyên nhân mô tả."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0367.r2": {
+      "en": "Increasing use, future projections, and 15-year survivorship of primary total ankle arthroplasty : data from a national joint registry.",
+      "vi": "Tăng sử dụng, dự đoán tương lai, và 15 năm sống sót hoàn toàn bằng động mạch chủ: dữ liệu từ một danh sách quốc gia."
+    },
+    "doi:10.56126/77.4.40": {
+      "en": "Effect of oral carbohydrate preloading on changes in core body temperature in elderly patients undergoing lower limb orthopaedic surgery under neuraxial anaesthesia: a randomized controlled trial.",
+      "vi": "Hiệu quả của việc nạp năng lượng dinh dưỡng vào các thay đổi trong nhiệt độ cơ thể cơ thể của các bệnh nhân lớn tuổi đang trải qua phẫu thuật chân tay dưới dưới dưới cơ thể thiếu máu: một thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.56126/77.4.45": {
+      "en": "Cricoid Pressure for Rapid Sequence Induction: Sense or Nonsense? A Narrative Review.",
+      "vi": "Áp lực biến dạng cho chuỗi hấp dẫn nhanh chóng: cảm giác hay vô nghĩa?"
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0237.r2": {
+      "en": "Cost-utility analysis of robotic and conventional total hip arthroplasty : a micro-costing study in a public sector institution.",
+      "vi": "Phân tích tốn kém của robot và cổ điển toàn bộ hông nghệ thuật: một nghiên cứu chi phí vi mô trong một cơ sở khu vực công cộng."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0503.r1": {
+      "en": "Conversion rate and long-term functional outcomes after nonoperative treatment for acute, high-grade acromioclavicular dislocations.",
+      "vi": "Tốc độ chuyển hóa và kết quả chức năng lâu dài sau khi điều trị không hoạt động cho sự phân tách giai cấp tính, cấp độ cao."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0639.r2": {
+      "en": "Clinical outcomes of diaphyseal bone reconstruction after oncological resection : bone union, complications, and revision in a French multicentre cohort.",
+      "vi": "Kết quả lâm sàng của việc tái tạo xương tái tạo sau khi phẫu thuật mổ: kết hợp xương, biến chứng và sửa đổi trong một đội ngũ đa khoa Pháp."
+    },
+    "doi:10.56126/77.4.46": {
+      "en": "Can a single dose of intrathecal morphine influence the incidence of chronic postoperative pain? A systematic review.",
+      "vi": "Một liều morphine có thể gây ảnh hưởng đến tỉ lệ đau sau phẫu thuật kinh niên?"
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2025-1741.r1": {
+      "en": "Augmented reality-integrated intraoperative navigation enhances the precision of glenoid guide-wire targeting in reverse total shoulder arthroplasty : impact on surgeons of varying experience levels.",
+      "vi": "Dự đoán sự định hướng thực tế tích hợp trong hoạt động tích hợp tăng cường độ chính xác của các hướng dẫn dây thần kinh glenoid nhắm vào hoàn toàn ngược lại: tác động lên các bác sĩ phẫu thuật ở mức độ kinh nghiệm khác nhau."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0220.r2": {
+      "en": "Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for hallux valgus at six months' follow-up: a randomized controlled trial.",
+      "vi": "Thêm vào đó, phẫu thuật cắt lớp não trong màng chevron sẽ cải thiện kết quả ngoại biên sau khi phẫu thuật cho buồng ngủ ở sáu tháng tiếp theo: một thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.56126/77.4.49": {
+      "en": "Acute oral poisoning with a household alkali-containing product with the risk of developing asphyxia.",
+      "vi": "Bị ngộ độc miệng cấp tính với một sản phẩm duy trì alkali với nguy cơ bị ngạt thở."
+    },
+    "doi:10.1302/0301-620x.108b12.bjj-2026-0697.r1": {
+      "en": "A modified Delphi consensus on pelvic sarcoma treatment : a report from the Birmingham Orthopaedic Oncology Meeting (BOOM).",
+      "vi": "Một sự nhất trí đã được thay đổi về điều trị pevic harcoma: một bản báo cáo từ cuộc họp khoa ung thư khoa học viện viện chỉnh hình."
+    },
+    "doi:10.1371/journal.pone.0363791": {
+      "en": "Toxic mechanisms of bisphenols in bone tumors: A network toxicology and molecular docking approach.",
+      "vi": "Cơ chế độc tố của bispheol trong khối u xương: một loại độc tố mạng lưới và phương pháp kết nối phân tử."
+    },
+    "doi:10.1007/s00464-026-13591-x": {
+      "en": "Robot-assisted versus laparoscopic surgery for pelvic malignancy: oncologic outcomes and the fragility of the survival signal. A systematic review and meta-analysis of 199 studies.",
+      "vi": "Robot được hỗ trợ so với phẫu thuật nội soi cho sự vu khống của xương chậu: trên cơ thể và sự mỏng manh của tín hiệu sống còn. một bài phê bình hệ thống và phân tích siêu vi của 199 nghiên cứu."
+    },
+    "doi:10.1177/21925682261514393": {
+      "en": "Outcome-Based Validation of the Alignment and Compensation (AC) Classification for Predicting Mechanical Complications After Surgery for High-Grade Spondylolisthesis: A Multicenter Cohort Study.",
+      "vi": "Kết quả kiểm tra khả năng ngăn chặn và tăng cường (AC) để dự đoán các ứng dụng cơ khí sau khi giải phẫu cao-Grade Spylolisthesis: một cuộc nghiên cứu đa trung tâm tiên đoán."
+    },
+    "doi:10.1007/s11657-026-01799-2": {
+      "en": "Morbidity and mortality following hip fracture in young adults.",
+      "vi": "Tỉ lệ tử vong và tử vong sau khi xương hông bị gãy ở những người trẻ."
+    },
+    "doi:10.1007/s00402-026-06576-x": {
+      "en": "Is medial tibial plateau morphology associated with discoid lateral meniscus? An MRI-based morphometric study.",
+      "vi": "Liệu ngành hình thái học cao cấp tibial có liên quan đến chứng rối loạn cơ thể? một nghiên cứu về hình thái cộng hưởng từ dựa trên chụp cộng hưởng từ."
+    },
+    "doi:10.1002/ars2.70174": {
+      "en": "Hip Arthroscopy in Patients Aged 50 to 60 Years Is Associated With a Higher 2-Year Reoperation Risk Compared With Primary Total Hip Arthroplasty.",
+      "vi": "Hip Arthroscope trong bệnh nhân tuổi 50 đến 60 được liên kết với một nguy cơ tái sử dụng cao hơn 2-Year so với nguyên tố chính của hip Artropopy."
+    },
+    "doi:10.1002/atn2.70401": {
+      "en": "Double-Bundle Posterior Cruciate Ligament Reconstruction Using Peroneus Longus Tendon Autograft.",
+      "vi": "Sự tái cấu trúc Ligament sử dụng Peroneus Longus Tendon Autograft."
+    },
+    "doi:10.1007/s11657-026-01814-6": {
+      "en": "Do statins influence healing outcomes in patients with medication-related osteonecrosis of the jaw? A retrospective cohort study.",
+      "vi": "Thống kê có ảnh hưởng đến việc chữa lành cho bệnh nhân với bệnh nhân có liên quan đến ung thư xương hàm không?"
+    },
+    "doi:10.1007/s00402-026-06577-w": {
+      "en": "Custom-Made Acetabular Reconstruction for Pelvic Discontinuity: ​Radiographic Fixation, Implant Survivorship and Complications in 73 Consecutive Patients.",
+      "vi": "Theo phong tục-Made Acetalar Recistation for Pelvic Discontinuity: Bộ phận sửa chữa phóng xạ, lập kế hoạch để tồn tại và kết hợp với 73 bệnh nhân bị cắt bỏ."
+    },
+    "doi:10.1371/journal.pone.0355954": {
+      "en": "CEBPA suppresses osteosarcoma progression by regulating neutrophil function and remodeling the tumor immune microenvironment.",
+      "vi": "CEBPA ngăn chặn u xương sọ bằng cách điều chỉnh chức năng thiếu cơ bắp và tái tạo lại vi tế bào miễn dịch của khối u."
+    },
+    "doi:10.1016/j.jse.2026.11.056": {
+      "en": "Association Between Humeral Head-Based MRI Measurement of Repaired Rotator Cuff Footprint Position and Postoperative Shoulder Motion After Arthroscopic Rotator Cuff Repair.",
+      "vi": "Hiệp hội giữa trung tâm cộng hưởng từ Humeral-Basted MRI đo lường vị trí của Rotator Cuff Footprint và sau khi giải phẫu hoạt động sau khi sửa chữa thiết bị gây cháy động mạch chủ."
+    },
+    "doi:10.1002/ccr3.73759": {
+      "en": "Peroneal Nerve Palsy Following Arthroscopic Lateral Meniscus Repair: A Case Report and Surgical Insights.",
+      "vi": "Peroneal Nerve Palsy đang theo dõi Arthrcopic Meniscus thợ sửa chữa: Một báo cáo về vụ án và giải phẫu Insights."
+    },
+    "doi:10.1002/ccr3.74055": {
+      "en": "Foot MRI of Cutaneous Myiasis: A Case Image.",
+      "vi": "Chụp cắt lớp Myisis: một hình ảnh."
+    },
+    "doi:10.70352/scrj.cr.26-0398": {
+      "en": "Ruptured Deep Femoral Artery Aneurysm with Pathological Features of Segmental Arterial Mediolysis.",
+      "vi": "Bị tra tấn bởi nghệ thuật chuyên môn về mặt đạo đức sâu sắc với các đặc điểm ngoại cảm của Seminal Mediolysis."
+    },
+    "doi:10.1016/j.jbiomech.2026.113706": {
+      "en": "Lower-limb joint-work estimates during overground walking and running with a consumer hip exoskeleton.",
+      "vi": "Ước tính làm việc cấp dưới khi đi bộ trên mặt đất và chạy với hông tiêu dùng."
+    },
+    "doi:10.1016/j.semarthrit.2026.153114": {
+      "en": "Association between wrist bone erosion burden assessed by high-resolution peripheral quantitative computed tomography and disability in patients with rheumatoid arthritis.",
+      "vi": "Sự kết hợp giữa sự xói mòn xương cổ tay đánh giá bằng việc tính toán độ phân giải cao và sự tàn tật của bệnh nhân với chứng viêm khớp dạng thấp khớp."
+    },
+    "doi:10.1186/s12891-026-10644-z": {
+      "en": "Scapular depression represents a grade-independent component of acute acromioclavicular joint instability.",
+      "vi": "Suy nhược cơ thể tượng trưng cho một thành phần phụ thuộc cấp tính của sự bất ổn kết hợp thần kinh."
+    },
+    "doi:10.3389/fsurg.2026.1836199": {
+      "en": "Diagnosis and treatment characteristic of concomitant ipsilateral radial head dislocation and distal radius fracture: a case report and literature review.",
+      "vi": "Chẩn đoán và điều trị đặc trưng của ipliteral iplital iplaial dition và bán kính vỡ ra: một báo cáo trường hợp và đánh giá văn học."
+    },
+    "doi:10.1186/s13018-026-07377-z": {
+      "en": "Increased walking speed and reduced knee adduction moment following open-wedge high tibial osteotomy: a systematic review and meta-analysis of post-surgery gait biomechanics.",
+      "vi": "Tăng tốc độ đi bộ và giảm thời điểm hút đầu gối theo giải phẫu xương hàm mở cao: một bài phê bình hệ thống và phân tích siêu tân tiến về sinh học sau phẫu thuật sinh học."
     }
   }
 }
