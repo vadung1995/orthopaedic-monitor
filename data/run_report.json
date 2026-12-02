@@ -1,33 +1,33 @@
 {
-  "checked_at_utc": "2026-12-01T02:28:55+00:00",
+  "checked_at_utc": "2026-12-02T02:49:43+00:00",
   "journals_requested": 255,
   "journals_succeeded": 255,
   "journals_failed": 0,
-  "total_articles_stored": 1003,
+  "total_articles_stored": 1053,
   "previous_articles_removed_by_filter": 0,
   "previous_articles_removed_by_type": 0,
   "type_counts": {
     "technique": 7,
-    "review": 170,
-    "original": 767,
-    "case": 46,
+    "review": 179,
+    "original": 804,
+    "case": 50,
     "other": 13
   },
   "search_date_range": [
-    "2026-11-10",
-    "2026-12-01"
+    "2026-11-11",
+    "2026-12-02"
   ],
   "per_journal": {
-    "Journal of Arthroplasty": {
-      "returned": 0,
-      "accepted": 0,
+    "Journal of Shoulder and Elbow Surgery": {
+      "returned": 27,
+      "accepted": 25,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "The Knee": {
-      "returned": 18,
-      "accepted": 16,
+    "Journal of Arthroplasty": {
+      "returned": 0,
+      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
@@ -39,8 +39,22 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Journal of Orthopaedics": {
-      "returned": 0,
+    "The Knee": {
+      "returned": 18,
+      "accepted": 16,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Injury": {
+      "returned": 27,
+      "accepted": 9,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Orthopaedic Science": {
+      "returned": 11,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -53,22 +67,8 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Journal of Shoulder and Elbow Surgery": {
-      "returned": 32,
-      "accepted": 30,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Injury": {
-      "returned": 30,
-      "accepted": 11,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Knee Surgery, Sports Traumatology, Arthroscopy": {
-      "returned": 25,
+    "Journal of Orthopaedics": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -81,26 +81,12 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Journal of Orthopaedic Science": {
-      "returned": 12,
+    "Knee Surgery, Sports Traumatology, Arthroscopy": {
+      "returned": 35,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
-    },
-    "Clinical Orthopaedics and Related Research": {
-      "returned": 23,
-      "accepted": 18,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "European Journal of Trauma and Emergency Surgery": {
-      "returned": 13,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
     },
     "Journal of Trauma and Acute Care Surgery": {
       "returned": 0,
@@ -109,35 +95,7 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Journal of Orthopaedic Research": {
-      "returned": 6,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
     "Journal of the American Academy of Orthopaedic Surgeons": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Indian Journal of Orthopaedics": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Revue de Chirurgie Orthopedique et Traumatologique": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Clinics in Orthopedic Surgery": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -151,6 +109,62 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
+    "Clinical Orthopaedics and Related Research": {
+      "returned": 17,
+      "accepted": 14,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Revue de Chirurgie Orthopedique et Traumatologique": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Indian Journal of Orthopaedics": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Orthopedics": {
+      "returned": 8,
+      "accepted": 8,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Clinics in Orthopedic Surgery": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "HSS Journal": {
+      "returned": 3,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "European Journal of Trauma and Emergency Surgery": {
+      "returned": 12,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Orthopaedic Research": {
+      "returned": 6,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
     "Journal of Orthopaedic Trauma": {
       "returned": 40,
       "accepted": 38,
@@ -158,8 +172,15 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "HSS Journal": {
-      "returned": 3,
+    "Current Reviews in Musculoskeletal Medicine": {
+      "returned": 5,
+      "accepted": 5,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "HIP International": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -172,27 +193,6 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Current Orthopaedic Practice": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Current Reviews in Musculoskeletal Medicine": {
-      "returned": 5,
-      "accepted": 5,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Orthopedics": {
-      "returned": 8,
-      "accepted": 8,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
     "Musculoskeletal Surgery": {
       "returned": 2,
       "accepted": 1,
@@ -200,7 +200,7 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "HIP International": {
+    "Journal of Orthopedic and Spine Trauma": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -214,28 +214,7 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Musculoskeletal Care": {
-      "returned": 45,
-      "accepted": 43,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Journal of Orthopedic and Spine Trauma": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Medicine & Science in Sports & Exercise": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Minerva Orthopedics": {
+    "Current Orthopaedic Practice": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -249,12 +228,40 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
+    "Musculoskeletal Care": {
+      "returned": 45,
+      "accepted": 43,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
     "Arthroscopy": {
-      "returned": 42,
+      "returned": 45,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
+    },
+    "Journal of Sports Sciences": {
+      "returned": 14,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Minerva Orthopedics": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Medicine & Science in Sports & Exercise": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
     },
     "Scandinavian Journal of Medicine & Science in Sports": {
       "returned": 0,
@@ -263,23 +270,16 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Physical Therapy in Sport": {
+    "Current Sports Medicine Reports": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Journal of Sports Sciences": {
-      "returned": 15,
+    "Journal de traumatologie du sport": {
+      "returned": 0,
       "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Sport Rehabilitation": {
-      "returned": 3,
-      "accepted": 2,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -298,58 +298,9 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Current Sports Medicine Reports": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal de traumatologie du sport": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
     "The Bone & Joint Journal": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "BONE": {
-      "returned": 21,
-      "accepted": 18,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Bulletin of the Hospital for Joint Diseases": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Osteopathic Medicine": {
-      "returned": 6,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Joint Bone Spine": {
-      "returned": 11,
-      "accepted": 6,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Skeletal Radiology": {
-      "returned": 24,
-      "accepted": 14,
+      "returned": 14,
+      "accepted": 11,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -361,14 +312,35 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Journal of Hand Surgery": {
-      "returned": 0,
-      "accepted": 0,
+    "Journal of Sport Rehabilitation": {
+      "returned": 3,
+      "accepted": 2,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Joint Bone Spine": {
+      "returned": 10,
+      "accepted": 6,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Seminars in Arthroplasty: JSES": {
+    "Physical Therapy in Sport": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Skeletal Radiology": {
+      "returned": 22,
+      "accepted": 12,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Hand Surgery": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -382,7 +354,14 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Shoulder and Elbow": {
+    "BONE": {
+      "returned": 18,
+      "accepted": 15,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Seminars in Arthroplasty: JSES": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -403,6 +382,20 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
+    "Foot and Ankle Surgery": {
+      "returned": 7,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Journal of Osteopathic Medicine": {
+      "returned": 6,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "Journal of Bodywork and Movement Therapies": {
       "returned": 0,
       "accepted": 0,
@@ -410,49 +403,14 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Journal of Hand and Microsurgery": {
-      "returned": 4,
-      "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Foot and Ankle Surgery": {
-      "returned": 8,
+    "Shoulder and Elbow": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
-    },
-    "Foot & Ankle Specialist": {
-      "returned": 11,
-      "accepted": 9,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
     },
     "Journal of Hand Surgery Asian-Pacific Volume": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Journal of Foot and Ankle Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Foot & Ankle International": {
-      "returned": 9,
-      "accepted": 6,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Musculoskeletal Science and Practice": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -466,14 +424,42 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
+    "Journal of Hand and Microsurgery": {
+      "returned": 4,
+      "accepted": 1,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Foot & Ankle International": {
+      "returned": 9,
+      "accepted": 6,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "Microsurgery": {
-      "returned": 39,
+      "returned": 40,
       "accepted": 4,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Orthopaedic Nursing": {
+    "Foot & Ankle Specialist": {
+      "returned": 11,
+      "accepted": 9,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Foot and Ankle Surgery": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Musculoskeletal Science and Practice": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -487,7 +473,21 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
+    "Bulletin of the Hospital for Joint Diseases": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "International Journal of Orthopaedic and Trauma Nursing": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Orthopaedic Nursing": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -501,44 +501,9 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Trauma Case Reports": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "BMC Musculoskeletal Disorders": {
-      "returned": 8,
-      "accepted": 7,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
     "Archives of Osteoporosis": {
-      "returned": 16,
-      "accepted": 16,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Archives of Orthopaedic and Trauma Surgery": {
-      "returned": 15,
-      "accepted": 14,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Journal of Orthopaedic Reports": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Orthopaedic Journal of Sports Medicine": {
-      "returned": 3,
-      "accepted": 2,
+      "returned": 18,
+      "accepted": 18,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
@@ -550,21 +515,84 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Life": {
-      "returned": 82,
+    "BMC Musculoskeletal Disorders": {
+      "returned": 7,
+      "accepted": 6,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Archives of Orthopaedic and Trauma Surgery": {
+      "returned": 21,
+      "accepted": 19,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Journal of Orthopaedic Reports": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Trauma Case Reports": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Orthopaedic Surgery": {
-      "returned": 14,
-      "accepted": 13,
+    "Orthopaedic Journal of Sports Medicine": {
+      "returned": 3,
+      "accepted": 2,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
+    "Orthopaedic Surgery": {
+      "returned": 13,
+      "accepted": 12,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Journal of Orthopaedic Surgery": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Sports": {
+      "returned": 23,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Life": {
+      "returned": 72,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "International Journal of Burns and Trauma": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Muscles, Ligaments and Tendons Journal": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Annali Italiani di Chirurgia": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -578,57 +606,8 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Muscles, Ligaments and Tendons Journal": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Sports": {
-      "returned": 26,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Arthroscopy, Sports Medicine, and Rehabilitation": {
-      "returned": 35,
-      "accepted": 34,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Journal of Orthopaedic Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Journal of Experimental Orthopaedics": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Annals of the Royal College of Surgeons of England": {
-      "returned": 9,
-      "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Annali Italiani di Chirurgia": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
     "BMC Sports Science, Medicine and Rehabilitation": {
-      "returned": 4,
+      "returned": 3,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -641,28 +620,21 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Knee Surgery & Related Research": {
-      "returned": 3,
-      "accepted": 2,
+    "Annals of the Royal College of Surgeons of England": {
+      "returned": 9,
+      "accepted": 1,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Arthroscopy, Sports Medicine, and Rehabilitation": {
+      "returned": 35,
+      "accepted": 34,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "World Journal of Orthopedics": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Geriatric Orthopaedic Surgery & Rehabilitation": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "Foot & Ankle Orthopaedics": {
+    "Journal of Experimental Orthopaedics": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -676,9 +648,16 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Acta Orthopaedica": {
-      "returned": 7,
-      "accepted": 7,
+    "Knee Surgery & Related Research": {
+      "returned": 3,
+      "accepted": 2,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Foot & Ankle Orthopaedics": {
+      "returned": 0,
+      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
@@ -690,9 +669,23 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Acta Orthopaedica Belgica": {
+    "Geriatric Orthopaedic Surgery & Rehabilitation": {
       "returned": 0,
       "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "World Journal of Orthopedics": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Acta Orthopaedica Belgica": {
+      "returned": 11,
+      "accepted": 11,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": true
@@ -705,8 +698,36 @@
       "automatic_full_journal": false
     },
     "Frontiers in Surgery": {
-      "returned": 12,
+      "returned": 18,
       "accepted": 5,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Trauma Surgery & Acute Care Open": {
+      "returned": 11,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Arthroplasty Today": {
+      "returned": 10,
+      "accepted": 10,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Acta Orthopaedica": {
+      "returned": 7,
+      "accepted": 7,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Annals of Joint": {
+      "returned": 0,
+      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -725,19 +746,12 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Trauma Surgery & Acute Care Open": {
-      "returned": 11,
+    "3D Printing and Additive Manufacturing": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
-    },
-    "Arthroplasty Today": {
-      "returned": 10,
-      "accepted": 10,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
     },
     "Acta Chirurgica Belgica": {
       "returned": 1,
@@ -753,21 +767,7 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Annals of Joint": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Alexandria Journal of Medicine": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "3D Printing and Additive Manufacturing": {
+    "American Journal of Case Reports": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -795,24 +795,24 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Annals of Oncology": {
-      "returned": 6,
+    "Alexandria Journal of Medicine": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
     "Annals of Surgery": {
-      "returned": 19,
+      "returned": 20,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "PLOS ONE": {
-      "returned": 778,
-      "accepted": 21,
-      "pages_checked": 8,
+    "American Journal of Emergency Medicine": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
@@ -823,15 +823,15 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "American Journal of Case Reports": {
-      "returned": 0,
-      "accepted": 0,
+    "ANZ Journal of Surgery": {
+      "returned": 28,
+      "accepted": 2,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "American Journal of Emergency Medicine": {
-      "returned": 0,
+    "Annals of Oncology": {
+      "returned": 6,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -845,44 +845,9 @@
       "automatic_full_journal": false
     },
     "Annals of Surgical Oncology": {
-      "returned": 149,
+      "returned": 154,
       "accepted": 0,
       "pages_checked": 2,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Bali Medical Journal": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "ANZ Journal of Surgery": {
-      "returned": 24,
-      "accepted": 2,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "BMC Geriatrics": {
-      "returned": 11,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "BMC Medical Imaging": {
-      "returned": 5,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "BioMed Research International": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
@@ -900,8 +865,15 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Bratislava Medical Journal": {
+    "Bali Medical Journal": {
       "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "BMC Geriatrics": {
+      "returned": 9,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -914,10 +886,38 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "BioMed Research International": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Bratislava Medical Journal": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "BMC Medical Imaging": {
+      "returned": 5,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "British Journal of Surgery": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "PLOS ONE": {
+      "returned": 793,
+      "accepted": 22,
+      "pages_checked": 8,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
@@ -928,30 +928,16 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Chirurgie": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
     "BMJ Case Reports": {
-      "returned": 149,
+      "returned": 153,
       "accepted": 6,
       "pages_checked": 2,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Clinical Oncology": {
+    "Chirurgie": {
       "returned": 0,
       "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Clinical Rheumatology": {
-      "returned": 33,
-      "accepted": 2,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -970,22 +956,22 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Clinics and Practice (MDPI)": {
+    "Clinical Oncology": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Clinical Case Reports": {
-      "returned": 134,
-      "accepted": 5,
-      "pages_checked": 2,
+    "Critical Reviews in Oncology/Hematology": {
+      "returned": 28,
+      "accepted": 1,
+      "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Critical Reviews in Oncology/Hematology": {
-      "returned": 29,
+    "Clinical Rheumatology": {
+      "returned": 33,
       "accepted": 1,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -998,21 +984,21 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Egyptian Journal of Radiology and Nuclear Medicine": {
+    "Current Surgery Reports": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Clinical Case Reports": {
+      "returned": 141,
+      "accepted": 6,
+      "pages_checked": 2,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
     "Current Problems in Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Current Surgery Reports": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1026,13 +1012,6 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "European Journal of Radiology": {
-      "returned": 12,
-      "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
     "European Journal of Cancer": {
       "returned": 6,
       "accepted": 0,
@@ -1040,7 +1019,7 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "European Surgery": {
+    "Clinics and Practice (MDPI)": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1054,15 +1033,29 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Folia Morphologica": {
+    "Egyptian Journal of Radiology and Nuclear Medicine": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "European Journal of Radiology": {
+      "returned": 12,
+      "accepted": 1,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "European Journal of Surgical Oncology": {
-      "returned": 28,
+      "returned": 26,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "IMAGING": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1075,22 +1068,8 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Geriatrics (MDPI)": {
+    "European Surgery": {
       "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "International Journal of Medical Robotics and Computer Assisted Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Infection": {
-      "returned": 12,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1103,7 +1082,7 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "IMAGING": {
+    "Folia Morphologica": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1117,6 +1096,13 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "Geriatrics (MDPI)": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "International Journal of Surgery": {
       "returned": 0,
       "accepted": 0,
@@ -1124,14 +1110,14 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Irish Journal of Medical Sciences": {
-      "returned": 0,
+    "Infection": {
+      "returned": 10,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Joint Commission Journal on Quality and Patient Safety": {
+    "International Journal of Medical Robotics and Computer Assisted Surgery": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1145,22 +1131,22 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Journal of Clinical and Translational Science": {
+    "Irish Journal of Medical Sciences": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Journal of Biomechanics": {
-      "returned": 20,
-      "accepted": 10,
+    "Japanese Journal of Radiology": {
+      "returned": 6,
+      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Japanese Journal of Radiology": {
-      "returned": 10,
+    "Joint Commission Journal on Quality and Patient Safety": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1173,8 +1159,71 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "Journal of Clinical and Translational Science": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "Journal of Healthcare Quality Research": {
-      "returned": 10,
+      "returned": 8,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Evaluation in Clinical Practice": {
+      "returned": 62,
+      "accepted": 2,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Imaging": {
+      "returned": 22,
+      "accepted": 1,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of International Medical Research": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Medical Case Reports": {
+      "returned": 14,
+      "accepted": 1,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Biomechanics": {
+      "returned": 22,
+      "accepted": 11,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Medical Imaging": {
+      "returned": 1,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Occupational and Environmental Medicine": {
+      "returned": 15,
+      "accepted": 2,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Patient-Reported Outcomes": {
+      "returned": 4,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1187,79 +1236,9 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Journal of Evaluation in Clinical Practice": {
-      "returned": 54,
-      "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Imaging": {
-      "returned": 25,
-      "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Infection and Chemotherapy": {
-      "returned": 14,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of International Medical Research": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Occupational and Environmental Medicine": {
-      "returned": 15,
-      "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Medical Case Reports": {
-      "returned": 16,
-      "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
     "Journal of Occupational Rehabilitation": {
-      "returned": 10,
+      "returned": 8,
       "accepted": 3,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Medical Imaging": {
-      "returned": 2,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Surgical Case Reports": {
-      "returned": 49,
-      "accepted": 6,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Surgical Education": {
-      "returned": 24,
-      "accepted": 4,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Patient-Reported Outcomes": {
-      "returned": 4,
-      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -1271,30 +1250,9 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Journal of Robotic Surgery": {
-      "returned": 83,
-      "accepted": 14,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of the American Medical Directors Association": {
-      "returned": 16,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of the Formosan Medical Association": {
-      "returned": 26,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Ultrasound in Medicine": {
-      "returned": 0,
-      "accepted": 0,
+    "Journal of Surgical Education": {
+      "returned": 22,
+      "accepted": 4,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -1306,8 +1264,36 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Medical Archives": {
-      "returned": 0,
+    "Journal of Robotic Surgery": {
+      "returned": 72,
+      "accepted": 11,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Infection and Chemotherapy": {
+      "returned": 13,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of the American Medical Directors Association": {
+      "returned": 18,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Surgical Case Reports": {
+      "returned": 52,
+      "accepted": 5,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "La Radiologia Medica": {
+      "returned": 13,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1320,8 +1306,8 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "La Radiologia Medica": {
-      "returned": 10,
+    "Journal of the Formosan Medical Association": {
+      "returned": 26,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1334,7 +1320,7 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Occupational Medicine": {
+    "Medical Archives": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1348,42 +1334,14 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "Journal of Ultrasound in Medicine": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "Minerva Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Pirogov Russian Journal of Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Plastic and Reconstructive Surgery": {
-      "returned": 23,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Quality Management in Healthcare": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Quality of Life Research": {
-      "returned": 24,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Quantitative Imaging in Medicine and Surgery": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1397,6 +1355,13 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "Occupational Medicine": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "Osteoporosis International": {
       "returned": 20,
       "accepted": 0,
@@ -1404,8 +1369,43 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "Quality Management in Healthcare": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "PeerJ": {
-      "returned": 62,
+      "returned": 54,
+      "accepted": 2,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Quality of Life Research": {
+      "returned": 24,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Radiología": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Pirogov Russian Journal of Surgery": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Rheumatology International": {
+      "returned": 14,
       "accepted": 3,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1418,7 +1418,14 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Radiología": {
+    "Plastic and Reconstructive Surgery": {
+      "returned": 22,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Quantitative Imaging in Medicine and Surgery": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1432,20 +1439,6 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Seminars in Arthritis and Rheumatism": {
-      "returned": 6,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Rheumatology International": {
-      "returned": 16,
-      "accepted": 3,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
     "SAGE Open Medicine": {
       "returned": 0,
       "accepted": 0,
@@ -1454,13 +1447,6 @@
       "automatic_full_journal": false
     },
     "Scandinavian Journal of Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Surgeries": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1488,21 +1474,21 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Surgical Case Reports": {
-      "returned": 18,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "SURGICAL CHRONICLES": {
+    "Surgery Open Science": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Surgery Open Science": {
+    "Seminars in Arthritis and Rheumatism": {
+      "returned": 8,
+      "accepted": 1,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Surgeries": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
@@ -1516,50 +1502,22 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Surgical and Radiologic Anatomy": {
-      "returned": 5,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Surgical Innovation": {
-      "returned": 2,
+    "SURGICAL CHRONICLES": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
     "Surgical Endoscopy": {
-      "returned": 35,
-      "accepted": 0,
+      "returned": 43,
+      "accepted": 1,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "The American Journal of Surgery": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "The Journal of Emergency Medicine": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "The Journal of Ambulatory Care Management": {
-      "returned": 3,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Surgical Oncology": {
-      "returned": 18,
+    "Surgical and Radiologic Anatomy": {
+      "returned": 5,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1572,6 +1530,27 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "Surgical Case Reports": {
+      "returned": 16,
+      "accepted": 1,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "The American Journal of Surgery": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "The Journal of Ambulatory Care Management": {
+      "returned": 4,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "The Journal of Medical Imaging and Radiation Sciences": {
       "returned": 0,
       "accepted": 0,
@@ -1579,29 +1558,43 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "The Surgeon": {
+      "returned": 7,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
     "Transplantation Proceedings": {
-      "returned": 9,
+      "returned": 11,
       "accepted": 1,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "The Surgeon": {
-      "returned": 8,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Turkish Journal of Plastic Surgery": {
+    "The Journal of Emergency Medicine": {
       "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Visual Journal of Emergency Medicine": {
-      "returned": 0,
+    "Surgical Innovation": {
+      "returned": 2,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Surgical Oncology": {
+      "returned": 17,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Updates in Surgery": {
+      "returned": 40,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1609,6 +1602,13 @@
     },
     "Turkish Journal of Surgery": {
       "returned": 6,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Turkish Journal of Plastic Surgery": {
+      "returned": 0,
       "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1622,7 +1622,7 @@
       "automatic_full_journal": false
     },
     "World Journal of Surgery": {
-      "returned": 41,
+      "returned": 35,
       "accepted": 1,
       "pages_checked": 1,
       "possibly_truncated": false,
@@ -1642,30 +1642,9 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Updates in Surgery": {
-      "returned": 41,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Sports Medicine - Open": {
-      "returned": 24,
-      "accepted": 2,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Orthopaedic & Sports Physical Therapy": {
+    "Visual Journal of Emergency Medicine": {
       "returned": 0,
       "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "The American Journal of Sports Medicine": {
-      "returned": 3,
-      "accepted": 2,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -1677,6 +1656,41 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
+    "Bone & Joint Research": {
+      "returned": 7,
+      "accepted": 7,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "The American Journal of Sports Medicine": {
+      "returned": 13,
+      "accepted": 4,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Osteoarthritis and Cartilage": {
+      "returned": 13,
+      "accepted": 13,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "The Spine Journal": {
+      "returned": 27,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Orthopaedic & Sports Physical Therapy": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
     "JBJS Open Access": {
       "returned": 0,
       "accepted": 0,
@@ -1684,37 +1698,9 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Osteoarthritis and Cartilage": {
-      "returned": 14,
-      "accepted": 14,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Bone & Joint Research": {
-      "returned": 6,
-      "accepted": 6,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "BMJ Open Sport & Exercise Medicine": {
-      "returned": 5,
+    "Sports Medicine - Open": {
+      "returned": 23,
       "accepted": 1,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Journal of Neurosurgery: Spine": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "The Spine Journal": {
-      "returned": 30,
-      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -1726,37 +1712,9 @@
       "possibly_truncated": false,
       "automatic_full_journal": true
     },
-    "Journal of Children's Orthopaedics": {
-      "returned": 10,
-      "accepted": 7,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": true
-    },
-    "European Spine Journal": {
-      "returned": 53,
+    "BMJ Open Sport & Exercise Medicine": {
+      "returned": 3,
       "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Radiology: Artificial Intelligence": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Radiology": {
-      "returned": 0,
-      "accepted": 0,
-      "pages_checked": 1,
-      "possibly_truncated": false,
-      "automatic_full_journal": false
-    },
-    "Global Spine Journal": {
-      "returned": 42,
-      "accepted": 19,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -1768,16 +1726,51 @@
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Insights into Imaging": {
-      "returned": 19,
-      "accepted": 3,
+    "European Spine Journal": {
+      "returned": 51,
+      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "Spine Surgery and Related Research": {
+    "Journal of Neurosurgery: Spine": {
       "returned": 0,
       "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Journal of Children's Orthopaedics": {
+      "returned": 10,
+      "accepted": 7,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": true
+    },
+    "Radiology: Artificial Intelligence": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Global Spine Journal": {
+      "returned": 45,
+      "accepted": 20,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "European Radiology": {
+      "returned": 62,
+      "accepted": 4,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Insights into Imaging": {
+      "returned": 19,
+      "accepted": 3,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
@@ -1790,15 +1783,22 @@
       "automatic_full_journal": false
     },
     "Academic Radiology": {
-      "returned": 43,
+      "returned": 39,
       "accepted": 2,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
     },
-    "European Radiology": {
-      "returned": 64,
-      "accepted": 4,
+    "Spine Surgery and Related Research": {
+      "returned": 0,
+      "accepted": 0,
+      "pages_checked": 1,
+      "possibly_truncated": false,
+      "automatic_full_journal": false
+    },
+    "Radiology": {
+      "returned": 0,
+      "accepted": 0,
       "pages_checked": 1,
       "possibly_truncated": false,
       "automatic_full_journal": false
