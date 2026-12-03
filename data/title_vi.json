@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-02T15:35:01+00:00",
+  "updated_at_utc": "2026-12-03T03:53:22+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -2771,8 +2771,8 @@
       "vi": "So sánh các thủ tục Bristow và Latarjet cho một cơ quan nội thất bất ổn trong các cầu thủ cạnh tranh thảm: một phân tích trong lâm sàng."
     },
     "doi:10.1016/j.joca.2026.11.011": {
-      "en": "Clinical Considerations With GLP-1 Therapies for Obesity and Knee Osteoarthritis: A Focus on Musculoskeletal Health and Nutritional Concerns.",
-      "vi": "Một cuộc thăm dò y tế với các phương pháp trị liệu GLP-1 cho bệnh béo phì và viêm màng não: Một tập trung vào sức khỏe Musculoskeleal và các mối quan tâm về chất dinh dưỡng."
+      "en": "Clinical considerations with GLP-1 therapies for obesity and knee osteoarthritis: A focus on musculoskeletal health and nutritional concerns.",
+      "vi": "Các liệu pháp trị liệu y tế cho bệnh béo phì và viêm khớp đầu gối: Tập trung vào sức khỏe của musculoskeletle và vấn đề dinh dưỡng."
     },
     "doi:10.1002/atn2.70344": {
       "en": "Arthroscopic Quadrupled Semitendinosus Autograft Anterior Cruciate Ligament Reconstruction With Suspensory Fixation.",
@@ -4189,6 +4189,122 @@
     "doi:10.1186/s13018-026-07377-z": {
       "en": "Increased walking speed and reduced knee adduction moment following open-wedge high tibial osteotomy: a systematic review and meta-analysis of post-surgery gait biomechanics.",
       "vi": "Tăng tốc độ đi bộ và giảm thời điểm hút đầu gối theo giải phẫu xương hàm mở cao: một bài phê bình hệ thống và phân tích siêu tân tiến về sinh học sau phẫu thuật sinh học."
+    },
+    "doi:10.1007/s11701-026-04275-8": {
+      "en": "Agreement between CT-based MAKO and supine full-length radiographic HKA measurements before and after prosthesis implantation in robotic-assisted TKA: lower agreement post-implantation.",
+      "vi": "Hợp đồng giữa MAKO dựa trên CT và dự án radio trọn thời gian trước và sau khi cấy ghép giả trong TKA: thỏa thuận thấp hơn sau khi lên kế hoạch."
+    },
+    "doi:10.1097/corr.0000000000004219": {
+      "en": "Mindset Mediates the Relationship of Social Health With Levels of Discomfort and Capability.",
+      "vi": "Tâm trí tạo nên mối quan hệ giữa sức khỏe xã hội với mức độ bất an và không thể chấp nhận được."
+    },
+    "doi:10.1016/j.knee.2026.104692": {
+      "en": "Midterm tibial polyethylene post failure in a second generation bicruciate stabilised knee arthroplasty.",
+      "vi": "Giai đoạn giữa của giai đoạn polyethlen sau thất bại trong một thế hệ thứ hai bị chấn động đầu gối."
+    },
+    "doi:10.1007/s00402-026-06568-x": {
+      "en": "Long-term outcomes of two-stage exchange arthroplasty for chronic hip and knee periprosthetic joint infection: treatment-strategy success and competing-risks recurrence after reimplantation.",
+      "vi": "Kết quả lâu dài của hai giai đoạn trao đổi nghệ thuật cho hông và đầu gối bị nhiễm trùng nội mạc tử cung: thành công trong điều trị và rủi ro cạnh tranh tái diễn sau khi tái tạo."
+    },
+    "doi:10.1007/s00296-026-06359-y": {
+      "en": "Large language models reproduce linear trends when forecasting musculoskeletal disorder incidence: a retrospective comparative study.",
+      "vi": "Các mô hình ngôn ngữ lớn tái tạo các xu hướng tuyến tính khi dự báo sự rối loạn musculoskelelelele: một nghiên cứu so sánh."
+    },
+    "doi:10.1016/j.jse.2026.11.054": {
+      "en": "Internal Fixation of Complex Coronal Shear Fractures of the Distal Humerus Using the Lateral Para-Olecranon Approach.",
+      "vi": "Bộ phận điều hòa nội bộ của các mối quan hệ phức tạp giữa những người thất nghiệp sử dụng cách tiếp cận của Para-Olecranon."
+    },
+    "doi:10.1186/s13018-026-07422-x": {
+      "en": "Incidence of traumatic brachial plexus injuries in Sweden 2016-2020, a nationwide retrospective cohort study.",
+      "vi": "Tình trạng thương tích do chấn thương cơ ngực gây ra ở Thụy Điển năm 2016-20, một cuộc nghiên cứu về quân đội toàn quốc."
+    },
+    "doi:10.1007/s00256-026-05426-6": {
+      "en": "Imaging of patellofemoral instability in athletes: diagnosis, risk stratification, and management.",
+      "vi": "Xem xét sự bất ổn về mặt đạo đức trong vận động viên: chẩn đoán, mưu tính rủi ro và quản lý."
+    },
+    "doi:10.1371/journal.pone.0363449": {
+      "en": "Health beliefs and safety behaviors for fracture prevention in lung cancer patients with bone metastases: An explanatory sequential mixed methods study.",
+      "vi": "Niềm tin sức khỏe và hành vi an toàn cho việc ngăn chặn sự gãy xương của bệnh nhân ung thư phổi với di căn xương: một cuộc nghiên cứu về các phương pháp pha trộn."
+    },
+    "doi:10.1007/s10067-026-08552-7": {
+      "en": "Guideline concordance in osteoarthritis care among Saudi physiotherapists.",
+      "vi": "Hệ thống dẫn đường trong khoa trị liệu vật lý của Saudi."
+    },
+    "doi:10.1016/j.jse.2026.11.062": {
+      "en": "Glenoid Orientation in Baseball Players With and Without a History of Throwing-Related Shoulder Injury: A 3D Magnetic Resonance Imaging Bone Model Study.",
+      "vi": "Định hướng Glenoid trong các đấu thủ bóng chày với và không có một lịch sử ném bóng-Related Shoulder Injury: một chương trình nghiên cứu Mô hình Công nghệ 3D Resonic."
+    },
+    "doi:10.1371/journal.pone.0362985": {
+      "en": "Examining the prevalence of musculoskeletal injury in the manufacturing sector: A systematic review protocol.",
+      "vi": "Kiểm tra sự lan tràn của chấn thương musculoskeleal trong lĩnh vực sản xuất: một giao thức duyệt hệ thống."
+    },
+    "doi:10.1016/j.bone.2026.118186": {
+      "en": "Endothelial cell-derived ephrin-A1 regulates bone mass in male mice.",
+      "vi": "Hệ tuần hoàn của tế bào ephrin-A1 điều chỉnh khối lượng xương trong chuột đực."
+    },
+    "doi:10.1097/corr.0000000000004218": {
+      "en": "Do Upper-limb Shortening Procedures That Preserve Hand Function in Patients With Large Upper-limb Sarcomas Improve Functional and Patient-reported Outcomes Compared With Amputation?",
+      "vi": "Liệu các thủ tục giảm giá có bảo tồn hàm tay của bệnh nhân với Sarcomas trên cao cải thiện hàm và kết quả bệnh nhân so sánh với Aputation?"
+    },
+    "doi:10.1371/journal.pone.0363371": {
+      "en": "Demographic disparities in musculoskeletal pain: Exploring trends and public health strategies for prevention and intervention.",
+      "vi": "Chứng minh sự bất bình đẳng trong cơn đau musculoskelelele: khai thác các xu hướng và chiến lược y tế cộng đồng để ngăn chặn và can thiệp."
+    },
+    "doi:10.1371/journal.pone.0362589": {
+      "en": "Cross-cohort evaluation of an exploratory five-gene transcriptomic panel prioritizes DDIT3 as a stress-related marker in osteoarthritis.",
+      "vi": "Đánh giá chéo của một bản ghi âm 5 nam sinh ưu tiên cho DDIT3 như một dấu hiệu căng thẳng liên quan đến viêm khớp xương."
+    },
+    "doi:10.1097/corr.0000000000004222": {
+      "en": "CORR Insights®: What Are the Long-term Outcomes of Periacetabular Osteotomy in a United States Cohort?",
+      "vi": "Kết quả lâu dài của sự tách biệt giữa Periacetabith Oste ở Hoa Kỳ là gì?"
+    },
+    "doi:10.1097/corr.0000000000004145": {
+      "en": "CORR Insights®: Statistics in Brief: A Surgeon's Guide to Creating and Interpreting Risk Calculator Tools.",
+      "vi": "Theo thống kê: Hướng dẫn của bác sĩ phẫu thuật để tạo và giải mã các công cụ máy tính rủi ro."
+    },
+    "doi:10.1097/corr.0000000000004216": {
+      "en": "CORR Insights®: Moral Dissonance Is Greater When Clinicians Act Contrary to Evidence, Experience, and Values Than When They Disappoint the Patient.",
+      "vi": "CORR Insights “Sự bất mãn về đạo đức ” là điều tuyệt vời hơn khi các bác sĩ lâm sàng hành động trái ngược với bằng chứng, kinh nghiệm và giá trị hơn khi họ làm suy yếu bệnh nhân."
+    },
+    "doi:10.1097/corr.0000000000004230": {
+      "en": "CORR Insights®: Clinician-level Variation Drives Planned Utilization of Discretionary Musculoskeletal Specialty Care.",
+      "vi": "CORR Insights: các ổ đa dạng ở cấp độ y tế đã lên kế hoạch cách ly các chuyên gia về kỷ luật Musculoskeleal Specialty."
+    },
+    "doi:10.1016/j.jse.2026.11.063": {
+      "en": "Arthroscopic Latarjet Using Cannulated Screw (DePuy, Mitek) Fixation Provides Durable Clinical Outcomes at a Mean 11-Year Follow-up: A Retrospective Case Series of 71 Patients.",
+      "vi": "Nghệ thuật cắt lớp Latarjet sử dụng vít có khả năng kích thích (DePuy, Mitek) Bộ sửa chữa cung cấp sự kéo dài của bệnh nhân tại một mức độ trung bình 11-Year theo sau: một hiệp hội tái thiết lập của 71 bệnh nhân."
+    },
+    "doi:10.1371/journal.pone.0363742": {
+      "en": "A novel patient-specific guide with radiopaque alignment for minimally invasive sacroiliac joint fusion without bone seating: A human cadaveric study.",
+      "vi": "Một hướng dẫn viên mới đặc biệt của bệnh nhân với sự thẳng hàng vô tuyến tối thiểu cho hợp hạch xương khớp mà không có chỗ ngồi xương: một nghiên cứu xác người."
+    },
+    "doi:10.1002/ccr3.72392": {
+      "en": "Undiagnosed Critical Limb Ischemia Following Surgery for Mid-Substance Achilles Tendinopathy: A Case Report.",
+      "vi": "Chưa được chẩn đoán là thiếu máu cục bộ nghiêm trọng sau khi phẫu thuật cho trung tâm điều trị bệnh Achilles Tendinic: một báo cáo về các vụ án."
+    },
+    "doi:10.1177/18632521261512918": {
+      "en": "Coxa magna is associated with poor outcome in developmental dysplasia of the hip before the appearance of proximal femoral growth disturbance - A long-term follow-up study.",
+      "vi": "Coxa magna được liên kết với kết quả kém trong sự phát triển của hông trước khi sự xuất hiện của sự rối loạn cơ bụng - một nghiên cứu lâu dài tiếp theo."
+    },
+    "doi:10.1002/ars2.70145": {
+      "en": "Arthroscopic Management for Mucoid Degeneration of the Anterior Cruciate Ligament Improves Functional Outcomes With Low Rates of Clinical Instability: A Systematic Review.",
+      "vi": "Sự quản lý hình ảnh cho sự thoái hóa Mucoid của Bộ Nội Vụ đã cải thiện các kết quả có hàm với tỷ lệ nhỏ của sự bất khả xâm phạm y tế: Một Cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1016/j.ijotn.2026.101343": {
+      "en": "Effect of abdominal massage on postoperative gastrointestinal function after orthopaedic surgery: a systematic review and meta-analysis.",
+      "vi": "Tác động của mát xa bụng sau phẫu thuật thẩm mỹ sau khi phẫu thuật thẩm mỹ sau khi phẫu thuật chỉnh hình: một bài kiểm tra hệ thống và phân tích dị ứng."
+    },
+    "doi:10.1016/j.injury.2026.113918": {
+      "en": "Postoperative pain outcomes after ultrasound-guided stellate ganglion versus interscalene brachial plexus block for upper-limb orthopaedic trauma surgery: An exploratory randomised trial.",
+      "vi": "Hậu quả của cơn đau sau khi siêu âm hóa hạch hạch thần kinh so với rối loạn rối loạn cơ nội mạc liên chi thể cho phẫu thuật chấn thương cấp độ cao: một thử nghiệm thăm dò ngẫu nhiên."
+    },
+    "doi:10.3389/fsurg.2026.1833786": {
+      "en": "Traditional Chinese medicine small splint fixation without manual reduction for an old pediatric distal radius epiphyseal fracture: a case report.",
+      "vi": "Thuốc men truyền thống của Trung Quốc có tác dụng điều trị nhỏ mà không cần dùng tay để cắt giảm bán kính bán kính giải phẫu tử cung cũ: một báo cáo trường hợp."
+    },
+    "doi:10.3389/fsurg.2026.1986470": {
+      "en": "Prediction models for periprosthetic joint infection after hip and knee arthroplasty: toward validation and clinical implementation.",
+      "vi": "Các mô hình dự đoán cho nhiễm trùng liên kết ngoại cảm sau hông và đầu gối: để xác nhận và thực hiện lâm sàng."
     }
   }
 }
