@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-03T15:51:11+00:00",
+  "updated_at_utc": "2026-12-04T03:10:38+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -4305,6 +4305,198 @@
     "doi:10.3389/fsurg.2026.1986470": {
       "en": "Prediction models for periprosthetic joint infection after hip and knee arthroplasty: toward validation and clinical implementation.",
       "vi": "Các mô hình dự đoán cho nhiễm trùng liên kết ngoại cảm sau hông và đầu gối: để xác nhận và thực hiện lâm sàng."
+    },
+    "PMC:PMC13824184": {
+      "en": "Total en bloc spondylectomy for a giant multisegmental lumbar chordoma with reconstruction using a 3D-printed prosthesis: a case report and systematic review",
+      "vi": "Tổng kết phẫu thuật cắt bỏ tủy sống trong ống nghiệm cho một khối u xoắn đa bào khổng lồ với việc tái tạo lại bằng cách sử dụng một giả thuyết 3D được in: một báo cáo trường hợp và xem xét hệ thống"
+    },
+    "doi:10.1007/s11701-026-04268-7": {
+      "en": "The learning curve in robotic arthroplasty: a systematic review of 107 studies.",
+      "vi": "Đường cong học tập trong nghệ thuật robot: một bài phê bình có hệ thống về 107 nghiên cứu."
+    },
+    "doi:10.1371/journal.pone.0362173": {
+      "en": "The effect of scapular stabilizing exercises on muscle strength and shoulder joint function in competitive archers.",
+      "vi": "Ảnh hưởng của việc ổn định cơ bắp và khớp vai trong các cung thủ cạnh tranh."
+    },
+    "doi:10.1308/rcsann.2026.0114": {
+      "en": "The cost of waste: an observational study of unused theatre items in hip and knee arthroplasty.",
+      "vi": "Chi phí của chất thải: một nghiên cứu quan sát các nhà hát không sử dụng ở hông và đầu gối."
+    },
+    "doi:10.1371/journal.pone.0364175": {
+      "en": "Tendon morphology in manual wheelchair users: A scoping review.",
+      "vi": "Hình thái 10don trong người dùng xe lăn thủ công: một bài phê bình đánh dấu."
+    },
+    "doi:10.1371/journal.pone.0363061": {
+      "en": "Shear wave elastography for establishing angle‑ and segment‑specific baseline values of medial collateral ligament stiffness and thickness in a cohort of healthy Chinese adults.",
+      "vi": "Chữ nhật sóng hình ảnh cho việc thiết lập góc góc độ và phân khúc các giá trị cơ bản cụ thể của độ cứng và độ dày của một nhóm người Trung Quốc khỏe mạnh."
+    },
+    "doi:10.1371/journal.pone.0363486": {
+      "en": "Phylogenetic analysis and structural evaluation of Staphylococcus aureus serine-aspartate repeat-containing protein D with a focus on periprosthetic joint infection.",
+      "vi": "Phân tích sinh lý học và đánh giá cấu trúc của Staphylococcus aureus serin-apartate reconinting protein D với tập trung vào sự nhiễm trùng liên kết."
+    },
+    "doi:10.1186/s41747-026-00854-4": {
+      "en": "Photon-counting detector CT for trabecular bone microstructure quantification: comparison with micro-CT in cadaveric femoral condyles.",
+      "vi": "Máy dò quang phổ chụp cắt lớp để định lượng cấu trúc cơ cấu vi mô xương: so sánh với vi cực ở các cơ cấu tử thi."
+    },
+    "doi:10.1177/19386400261507426": {
+      "en": "Perioperative Factors and Operative Efficiency in Open Achilles Tendon Repair.",
+      "vi": "Các yếu tố hoạt động và hiệu quả hoạt động trong việc sửa chữa Achilles Tendon."
+    },
+    "doi:10.1177/19386400261504756": {
+      "en": "Outpatient Parenteral Antimicrobial Therapy (OPAT) for Treatment of Diabetic Foot Osteomyelitis: A Systematized Review and Meta-Analysis.",
+      "vi": "Bệnh nhân ngoại khoa kháng vi sinh (OPAT) để điều trị viêm màng ngoài da: A Systematized Review and phân tích gộp."
+    },
+    "doi:10.1371/journal.pone.0362094": {
+      "en": "Monitoring musculoskeletal health in baseball pitchers: Injury epidemiology, functional outcomes, and screening protocol implementation during a summer league season.",
+      "vi": "Theo dõi sức khỏe musculoskeleal trong các bình bóng chày: Injury epidemiology, kết quả chức năng, và kiểm tra giao thức thực hiện trong mùa hè."
+    },
+    "doi:10.1007/s10926-026-10470-z": {
+      "en": "Exoskeletons for Secondary and Tertiary Prevention of Work-Related Musculoskeletal Disorders in Working-Age Individuals with Physical Impairments: Systematic Review with Meta-Analysis.",
+      "vi": "Giải phóng bệnh nhân cho phòng ngừa thứ hai và trung tâm bảo vệ nhân lực của Musculoskeleal Musculosleal trong các rối loạn nhân tố làm việc với những căn bệnh thiếu vệ sinh cơ thể: Hệ thống hội thảo với phân tích gộp."
+    },
+    "doi:10.1308/rcsann.2026.0135": {
+      "en": "Do early postoperative radiographs alter management after distal radius fracture fixation?",
+      "vi": "Liệu những hình ảnh vô tuyến sau khi giải phẫu có thay đổi quản lý sau khi tách ra khỏi bán kính bị gãy không?"
+    },
+    "PMC:PMC13824201": {
+      "en": "Distal humeral hemiarthroplasty with a 3D-printed prosthesis for elbow osteoarthritis with ankylosis: a case report",
+      "vi": "Viêm khớp xoắn ốc ba chiều với bệnh xơ cứng cổ 3 chiều cho bệnh viêm khớp khớp xương tay với chứng thiếu máu: một báo cáo trường hợp"
+    },
+    "PMC:PMC13824132": {
+      "en": "Case Report: A rare case of Scedosporium boydii prosthetic joint infection following unicompartmental knee arthroplasty: diagnostic and therapeutic challenges",
+      "vi": "Báo cáo: 1 trường hợp hiếm gặp của bệnh viêm khớp chân giả khi bị nhiễm trùng khớp đồng bộ do động mạch chủ đầu gối: chẩn đoán và chữa trị thử thách"
+    },
+    "doi:10.1007/s11701-026-04286-5": {
+      "en": "Accuracy, safety, and early clinical outcomes of the MISSO™ robotic system in total knee arthroplasty: a prospective, multicenter, single-arm study.",
+      "vi": "Độ chính xác, an toàn, và những kết quả lâm sàng đầu tiên của hệ thống rô-bốt tiểu dụng trong toàn bộ động cơ đầu gối: một nghiên cứu tương lai, đa năng, một động cơ."
+    },
+    "doi:10.1371/journal.pone.0362510": {
+      "en": "A musculoskeletal injury domain-specific capability to enable big data insights for the Military Health System.",
+      "vi": "Một khả năng gây tổn thương khu vực đặc biệt để tạo ra những dữ liệu lớn cho hệ thống y tế quân sự."
+    },
+    "doi:10.1007/s00402-026-06582-z": {
+      "en": "The influence of different preservation methods on the mechanical in vitro properties of porcine metatarsals in cyclic loading.",
+      "vi": "Ảnh hưởng của các phương pháp bảo tồn khác nhau trên cơ khí trong các tính chất vitro của các siêu vi porcine trong quá trình nạp chu kỳ."
+    },
+    "doi:10.1186/s40798-026-01161-3": {
+      "en": "Sport, Sex, and Ethnicity Patterns in Paediatric Anterior Cruciate Ligament (ACL) Injury: Baseline Findings from 400 Consecutive Enrolments in an Australian Prospective Registry.",
+      "vi": "Hình thức thể dục, tình dục và sắc tộc trong hình thức đóng đinh trên cây thập tự trước (AACL) Injury: Cơ sở tìm kiếm từ 400 cuộc xâm lược trong một sổ ghi chép triển vọng của Úc."
+    },
+    "doi:10.1371/journal.pone.0362591": {
+      "en": "Primary stability of cementless tibial implants under compression shear and torsional dynamic loading: A comparative study in human bone.",
+      "vi": "Sự ổn định chính của việc cấy ghép xương không xi măng dưới ống kéo nén và năng động nén: một nghiên cứu so sánh trong xương người."
+    },
+    "doi:10.2340/17453674.2026.47232": {
+      "en": "Perspective: Could you randomize this comparison? Consider comparability before you emulate a target trial.",
+      "vi": "Quan điểm: Bạn có thể ngẫu nhiên hóa sự so sánh này không? xem xét khả năng so sánh trước khi bạn mô phỏng một thử nghiệm mục tiêu."
+    },
+    "doi:10.1007/s11657-026-01798-3": {
+      "en": "Patient education in osteoporosis (PATOS): feasibility and effect of a digital patient education program-a pilot study.",
+      "vi": "Sự giáo dục bệnh nhân trong bệnh viện loãng xương (PATOS): khả năng và hiệu quả của một chương trình giáo dục kỹ thuật số-một nghiên cứu phi công."
+    },
+    "doi:10.1177/19417381261500340": {
+      "en": "Nonsurgical Anterior Cruciate Ligament Rehabilitation: A Scoping Review of Exercise Descriptors and Return-to-Sport Outcomes: Response.",
+      "vi": "Sự tái sinh không phải là phẫu thuật trước khi bị đóng đinh vào thập tự giá: một cuộc kiểm tra lại những người thi hành kỷ luật và trở lại với kết quả: phản ứng."
+    },
+    "doi:10.1007/s11657-026-01813-7": {
+      "en": "Multimodal radiomics on lateral lumbar spine radiographs for DXA-defined osteoporosis: A community-based derivation and hospital-based external testing study.",
+      "vi": "Các phóng xạ đa sắc thể trên các bức ảnh chụp X-quang tủy sống của cơ quan phát thanh DXA xác định được chứng thoái hóa xương chậu: một nghiên cứu bên ngoài dựa trên cộng đồng và nghiên cứu bên ngoài bệnh viện."
+    },
+    "doi:10.1016/j.bone.2026.118187": {
+      "en": "Machine learning for the classification of osteoporosis and low bone mineral density in adults: A systematic review and meta-analysis.",
+      "vi": "Máy học để phân loại chứng thoái hóa xương và mật độ khoáng sản thấp ở người lớn: một bài phê bình hệ thống và phân tích siêu vi."
+    },
+    "doi:10.1016/j.knee.2026.104707": {
+      "en": "Interactive effects of posterior tibial slope, tibial tubercle morphology, and patellar height on anterior cruciate ligament injury risk in male patients: a large case-control study.",
+      "vi": "Ảnh hưởng tương tác của độ dốc tibial, hình dạng hình ống tibial, và chiều cao patellar trên dây chằng trước có nguy cơ gây thương tích ở bệnh nhân nam: một nghiên cứu lớn kiểm soát trường hợp."
+    },
+    "doi:10.1177/21925682261513736": {
+      "en": "From Learning Curve to Curriculum: A Narrative Review of Approach-Stratified Evidence and Staged Training in Endoscopic Spine Surgery.",
+      "vi": "Từ học đường cong đến Curriclum: Một bản tóm tắt về việc tiếp cận bằng chứng đã được chứng minh và huấn luyện cấp bậc trong ngành phẫu thuật Spinepic Spine."
+    },
+    "doi:10.1186/s13018-026-07415-w": {
+      "en": "Diverging trends in cervical and thoracolumbar spinal cord injuries in Germany: projections to 2050.",
+      "vi": "Thay đổi xu hướng chấn thương tủy sống cổ và cột sống ở Đức: dự đoán đến năm 2050."
+    },
+    "doi:10.1371/journal.pone.0361723": {
+      "en": "Cross-boundary mal-seating in MAKO robotic THA: An intraoperative pitfall and the Cup Inferior Flip Test.",
+      "vi": "Một cú va chạm không hợp tác và cuộc kiểm tra lật ngược của Cup Inferior."
+    },
+    "doi:10.1016/j.jse.2026.11.061": {
+      "en": "Clinical Outcome of Intra-articular Platelet-Rich Plasma versus Corticosteroid Injections for Frozen Shoulder: A Blinded Randomized Controlled Clinical Trial.",
+      "vi": "Kết quả lâm sàng của plasma cao su Intra-artlet-Rich so với Corticosteroid Inpers for har đông lạnh Vaier: Một thử nghiệm phòng khám mù quáng."
+    },
+    "doi:10.1016/j.jse.2026.11.052": {
+      "en": "Case Survey of Surgical Management of Glenoid Bone Loss in Shoulder Arthroplasty: A Study of the ASES B2 Glenoid Multicenter Research Group.",
+      "vi": "Trường hợp khảo sát về sự quản lý phẫu thuật của Glenoid Bone Loss ở Vaier Artroplasy: Một cuộc nghiên cứu của Nhóm Nghiên cứu đa khoa ASES B2 Glencenter."
+    },
+    "doi:10.1007/s11657-026-01815-5": {
+      "en": "Association between history of breastfeeding duration and osteoporosis in Iranian postmenopausal women: IMOS-2021.",
+      "vi": "Sự kết hợp giữa lịch sử nuôi dưỡng vú và chứng thoái hóa xương chậu ở những phụ nữ hậu phẫu: IMOS--21."
+    },
+    "doi:10.1007/s00264-026-07073-x": {
+      "en": "A radiological analysis and classification of the anterior inferior glenohumeral ligament.",
+      "vi": "Phân tích phóng xạ và phân loại các dây chằng nội thất thấp kém hơn."
+    },
+    "doi:10.1002/msc.70317": {
+      "en": "How Patients Make Sense of the Total Knee Arthroplasty Journey: A Protocol for a Meta-Ethnography of Qualitative Studies.",
+      "vi": "Làm thế nào mà bệnh nhân có ý thức về cuộc hành trình tàn phá toàn bộ đầu gối: một giao thức cho một khảo sát siêu tân tiến về điều kiện nghiên cứu."
+    },
+    "doi:10.1002/msc.70315": {
+      "en": "Effects of Blood Flow Restriction Training on Core Musculature: A Systematic Review and Meta-Analysis.",
+      "vi": "Hiệu ứng của việc hạn chế lưu lượng máu trên lõi Musculature: Một cuộc kiểm tra hệ thống và phân tích gộp."
+    },
+    "doi:10.1111/1756-185x.70994": {
+      "en": "Early Pain-Radiographic Discordance Courses and Later Physical Function and Total Knee Replacement Occurrence Among Adults With or at Risk for Knee Osteoarthritis: An Osteoarthritis Initiative Study.",
+      "vi": "Đầu tiên là các khóa học về vũ khí hóa học và sau đó là hàm vật lý và toàn bộ đầu gối thay thế Occccccccrirement trong số người trưởng thành với hoặc nguy cơ bị viêm màng nãoʹoarthrus: một cuộc nghiên cứu về viêm màng não."
+    },
+    "doi:10.1016/j.ijotn.2026.101345": {
+      "en": "Development and expert validation of a supportive-educative nursing intervention for patients following lower extremity open reduction and internal fixation.",
+      "vi": "Phát triển và chuyên gia hợp lệ hóa sự can thiệp của y tá hỗ trợ cho các bệnh nhân sau khi giảm mức mở ở mức thấp hơn và sự sửa chữa nội bộ."
+    },
+    "doi:10.1016/j.injury.2026.113900": {
+      "en": "A simulation study for the secondary fracture on patients fractured vertebral column using CT-FEM.",
+      "vi": "Một nghiên cứu mô phỏng gãy xương sống thứ hai của bệnh nhân bằng chụp CT-FEM."
+    },
+    "doi:10.1016/j.artd.2026.102223": {
+      "en": "Comparative Evaluation of Large Language Models for Total Knee Arthroplasty Patient Education Across Four Languages.",
+      "vi": "Sự đánh giá tương đương giữa các mô hình ngôn ngữ lớn cho toàn bộ hệ thống đầu gối của bệnh nhân, bệnh nhân nghiên cứu qua bốn ngôn ngữ."
+    },
+    "PMC:PMC13825897": {
+      "en": "Comparative Evaluation of Large Language Models for Total Knee Arthroplasty Patient Education Across Four Languages",
+      "vi": "Sự đánh giá tương đối của các mô hình ngôn ngữ lớn cho toàn bộ đầu gối của bệnh nhân bệnh nhân cuối cùng trong suốt bốn ngôn ngữ"
+    },
+    "doi:10.1016/j.semarthrit.2026.153118": {
+      "en": "A location-independent MRI definition of structural progression in knee osteoarthritis.",
+      "vi": "Một định nghĩa phụ thuộc vào cộng hưởng từ vị trí của sự tiến triển cấu trúc trong viêm khớp xương đầu gối."
+    },
+    "doi:10.1177/23259671261487862": {
+      "en": "Current Trends in the Joint-Preserving Surgical Strategies for Massive Irreparable Rotator Cuff Tears in Korea: A Nationwide Survey of the Korean Arthroscopy Society.",
+      "vi": "Hiện tại Trends trong cuộc khảo sát toàn quốc của Hiệp hội phẫu thuật thẩm mỹ Hàn Quốc."
+    },
+    "doi:10.1177/23259671261481631": {
+      "en": "Representation of Diversity, Equity, and Inclusion on Orthopaedic Sports Medicine Fellowship Websites.",
+      "vi": "Sự khác biệt giữa sự đa dạng, sự công bằng, và sự phân bổ trên trang web của khoa học thể thao Orthopaedic."
+    },
+    "doi:10.1177/1759720x261506733": {
+      "en": "Factors associated with the occurrence, resolution, and recurrence of tender psoriatic dactylitis: Results from a longitudinal cohort study.",
+      "vi": "Các yếu tố liên quan đến sự xuất hiện, độ phân giải, và sự tái diễn của viêm cơ bắp mềm: kết quả từ một cuộc nghiên cứu dài."
+    },
+    "doi:10.3389/fsurg.2026.1909804": {
+      "en": "Total en bloc spondylectomy for a giant multisegmental lumbar chordoma with reconstruction using a 3D-printed prosthesis: a case report and systematic review.",
+      "vi": "Toàn bộ phẫu thuật cắt bỏ tủy sống sau ống nghiệm cho một khối u xoắn đa bào khổng lồ với việc tái tạo lại bằng cách sử dụng một giả thuyết 3D được in: một báo cáo trường hợp và xem xét hệ thống."
+    },
+    "doi:10.3389/fsurg.2026.1977083": {
+      "en": "Distal humeral hemiarthroplasty with a 3D-printed prosthesis for elbow osteoarthritis with ankylosis: a case report.",
+      "vi": "Viêm khớp xoắn ốc ba chiều với bệnh xơ cứng cổ 3 chiều cho bệnh viêm khớp khớp khớp tay với chứng xơ cứng teo xương: một báo cáo trường hợp."
+    },
+    "doi:10.3389/fsurg.2026.1979802": {
+      "en": "Case Report: A rare case of Scedosporium boydii prosthetic joint infection following unicompartmental knee arthroplasty: diagnostic and therapeutic challenges.",
+      "vi": "Báo cáo: Một trường hợp hiếm gặp của bệnh viêm khớp chân giả khi bị nhiễm trùng khớp đồng bộ do động mạch đầu gối: chẩn đoán và trị liệu."
+    },
+    "doi:10.1016/j.jcot.2026.103647": {
+      "en": "A narrative review of the use of instrumentation in the setting of primary pyogenic spinal infections.",
+      "vi": "Một bài bình luận tường thuật về việc sử dụng dụng dụng cụ trong việc thiết lập các loại nhiễm trùng cột sống chính gây chết người."
     }
   }
 }
