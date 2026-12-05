@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-04T14:37:58+00:00",
+  "updated_at_utc": "2026-12-05T02:38:17+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -4497,6 +4497,18 @@
     "doi:10.1016/j.jcot.2026.103647": {
       "en": "A narrative review of the use of instrumentation in the setting of primary pyogenic spinal infections.",
       "vi": "Một bài bình luận tường thuật về việc sử dụng dụng dụng cụ trong việc thiết lập các loại nhiễm trùng cột sống chính gây chết người."
+    },
+    "PMC:PMC13830260": {
+      "en": "Interpretable imaging morphometrics predict access difficulty and fluoroscopy use in transforaminal endoscopic lumbar surgery: a retrospective cohort study",
+      "vi": "Khám phá quang học hình ảnh có thể giải thích được dự đoán khó khăn truy cập và siêu âm sử dụng trong phẫu thuật nội soi tuyến nội soi nội soi: một nghiên cứu tổng thể hồi tưởng"
+    },
+    "PMC:PMC13833246": {
+      "en": "Establishing a Normative Value for the Achilles Tendon Resting Angle in Hong Kong Chinese Adults",
+      "vi": "Thiết lập một giá trị định hướng cho các đấu trường Achilles Tendon ở Hồng Kông người trưởng thành Trung Quốc"
+    },
+    "PMC:PMC13831518": {
+      "en": "All‐Inside Posterior Cruciate Ligament Reconstruction Without Posterior Portal Using a Customized Radiofrequency Probe Contour",
+      "vi": "Tất cả các khu vực phía sau đóng đinh sự tái thiết Ligament mà không có cửa sau sử dụng một dự luật vô tuyến được phong phú"
     }
   }
 }
