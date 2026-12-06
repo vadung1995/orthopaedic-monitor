@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-05T14:23:12+00:00",
+  "updated_at_utc": "2026-12-06T02:26:07+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -4509,6 +4509,122 @@
     "PMC:PMC13831518": {
       "en": "All‐Inside Posterior Cruciate Ligament Reconstruction Without Posterior Portal Using a Customized Radiofrequency Probe Contour",
       "vi": "Tất cả các khu vực phía sau đóng đinh sự tái thiết Ligament mà không có cửa sau sử dụng một dự luật vô tuyến được phong phú"
+    },
+    "doi:10.1007/s00256-026-05439-1": {
+      "en": "Double popliteus tendon sign variant: magnetic resonance imaging marker of displaced lateral meniscus posterior root tear in multiligamentous knee injury.",
+      "vi": "Gấp đôi các dấu hiệu biến thể: dấu hiệu ảnh cộng hưởng từ của vết thương sau lưng bị chuyển dịch ở phía sau gốc của bệnh nhân bị thương ở đầu gối đaligamentous."
+    },
+    "doi:10.1111/os.70480": {
+      "en": "Preoperative Neutrophil-To-Lymphocyte Ratio Predicts Long-Term Recurrence of Gouty Arthritis of the Knee After Arthroscopic Debridement: A Retrospective Cohort Study With up to 10-Year Follow-Up.",
+      "vi": "Dự đoán tỷ lệ tử vong dài-Term Recurrece của bệnh viêm khớp nghệ thuật Gouty của đầu gối sau cuộc tranh luận Arthrconpic: một cuộc nghiên cứu tái thiết Cohort với mức 10-Year theo sau."
+    },
+    "doi:10.1007/s00264-026-07085-7": {
+      "en": "Plaster of Paris: a history of the cast, from the embalmer's bandage to the functional brace.",
+      "vi": "Trung đoàn Paris: một lịch sử của đúc, từ băng của người ướp xác cho đến các thanh chắn chức năng."
+    },
+    "doi:10.1016/j.joca.2026.11.014": {
+      "en": "Osteoarthritis Year In Review 2026: Rehabilitation and outcomes.",
+      "vi": "Năm lục địa Osteoarthrhrd In Review 2026: tái sinh và kết quả."
+    },
+    "doi:10.1371/journal.pone.0363474": {
+      "en": "Longitudinal changes in the spinal instability neoplastic score in patients with spinal metastases.",
+      "vi": "Sự thay đổi về chức năng của cột sống bất ổn định ở các bệnh nhân với di căn cột sống."
+    },
+    "doi:10.1186/s43019-026-00360-2": {
+      "en": "Hyaluronic acid injection into the infrapatellar fat pad is associated with neurovascular and matrix-related changes in a rat model of patellar tendinopathy.",
+      "vi": "Chất axit Hyaluronic được tiêm vào miếng đệm chất béo chứa chất béo có liên quan đến các mạch thần kinh và các thay đổi liên quan đến ma trận trong mô hình chuột của bệnh xơ cứng củ."
+    },
+    "doi:10.1016/j.jse.2026.11.045": {
+      "en": "How Reliable is the Peer-Review Process? An Inter-Rater Agreement Analysis of the JSES Family of Journals.",
+      "vi": "Một sự phân tích của Hiệp định Liên Hiệp Quốc về gia đình JSES của các nhật báo."
+    },
+    "doi:10.1177/19417381261508295": {
+      "en": "Functional Hop Testing Overestimates Knee Extension Strength Symmetry Compared With Isokinetic Assessment at 6 Months After ACL Reconstruction.",
+      "vi": "Thử nghiệm hàm số Hop đánh giá quá cao sức mạnh mở rộng đầu gối so sánh với sự hỗ trợ năng lượng da ở 6 tháng sau quá trình tái cấu trúc ACL."
+    },
+    "doi:10.1007/s11701-026-04256-x": {
+      "en": "From robotic precision to surgical intelligence: the AI transformation in orthopaedic surgery.",
+      "vi": "Từ độ chính xác robot đến trí thông minh phẫu thuật: sự biến đổi AI trong phẫu thuật chỉnh hình."
+    },
+    "doi:10.1371/journal.pone.0356154": {
+      "en": "Effects of hip-rotating manipulation on sacro-knee offset distance and lower limb alignment in patients with unilateral knee osteoarthritis: A prospective before-and-after study with contralateral internal control.",
+      "vi": "Ảnh hưởng của thao tác chống co giật trên sapo-knee bù đắp khoảng cách và đường thẳng chi thấp hơn trong bệnh nhân với viêm khớp đầu gối đơn phương: một tương lai trước và sau đó nghiên cứu với sự điều khiển nội bộ ngược nhau."
+    },
+    "doi:10.1177/19417381261505036": {
+      "en": "Dermatological Illness and Musculoskeletal Injury Incidence Among US National Team Greco-Roman and Freestyle Wrestlers.",
+      "vi": "Bệnh tâm thần học và bệnh xơ cứng teo một bên trong nhóm quốc gia Hy Lạp Hy Lạp-Roman và Wrestlers theo phong cách tự do."
+    },
+    "doi:10.1177/21925682261515663": {
+      "en": "Convex-Dominant Neuromuscular Control and Enhanced Common Synaptic Input During Sustained Contraction in Adolescents With Thoracolumbar or Lumbar Idiopathic Scoliosis.",
+      "vi": "Trung tâm điều khiển thần kinh convex-Dominant và tăng cường kết nhập Synaptic phổ thông trong quá trình chấp nhận hợp đồng ở trẻ vị thành niên với Thoracolumbar hoặc Lumbar Imutic Scaliosis."
+    },
+    "doi:10.1007/s11701-026-04282-9": {
+      "en": "Cardiovascular-kidney-metabolic syndrome stages and in-hospital outcomes in robotic-assisted total knee arthroplasty: a retrospective National Inpatient Sample study with a nonrobotic comparison.",
+      "vi": "Hội chứng tim mạch-kidney giai đoạn và kết quả trong việc hỗ trợ hoàn toàn đầu gối robot: một mô hình mô phỏng tái tạo quốc gia với sự so sánh không có chất gây nghiện."
+    },
+    "doi:10.1111/os.70473": {
+      "en": "Association Between Femoral Prosthesis Flexion Angle and Early Knee Function After Robot-Assisted Total Knee Arthroplasty.",
+      "vi": "Liên kết giữa Fesict Prosthesis Flexion vap and Early knee jaws Sau khi Robot-Airisted tổng động vật xương đầu gối."
+    },
+    "doi:10.1097/bot.0000000000003324": {
+      "en": "The association between radiation therapy for heterotopic ossification prophylaxis and surgical site infection after acetabular surgery.",
+      "vi": "Sự kết hợp giữa liệu pháp phóng xạ cho việc thẩm vấn cơ thể trái phép và nhiễm trùng vị trí phẫu thuật sau phẫu thuật."
+    },
+    "doi:10.1016/j.jbspin.2026.106179": {
+      "en": "Sleep disorders as an issue in rheumatic diseases.",
+      "vi": "Rối loạn giấc ngủ là một vấn đề về bệnh thấp khớp."
+    },
+    "doi:10.1016/j.knee.2026.104710": {
+      "en": "Patellar stabilization incorporating medial patellofemoral ligament reconstruction after total knee arthroplasty improves patient-reported outcomes and radiographic patellar tracking in selected patients, but evidence is limited: a systematic review.",
+      "vi": "Sự kết hợp giữa Patellar kết hợp với truyền thông truyền thống Patellofeciment tái tạo sau khi hoàn toàn nghệ thuật đầu gối cải thiện kết quả của bệnh nhân và thiết bị đánh giá sóng radio theo dõi bệnh nhân được chọn, nhưng bằng chứng có giới hạn: một bài kiểm tra hệ thống."
+    },
+    "doi:10.1007/s00256-026-05454-2": {
+      "en": "HLA-B27-negative ankylosing spondylitis coexisting with hereditary multiple exostoses: a rare case with delayed diagnosis.",
+      "vi": "Viêm tủy sống có âm tính khớp với nhiều da di truyền: một ca hiếm gặp với chẩn đoán chậm trễ."
+    },
+    "doi:10.1111/os.70483": {
+      "en": "Establishing a Normative Value for the Achilles Tendon Resting Angle in Hong Kong Chinese Adults.",
+      "vi": "Thiết lập một giá trị quy định cho trường phái Achilles Tendon ở Hồng Kông người trưởng thành."
+    },
+    "doi:10.1002/atn2.70419": {
+      "en": "All-Inside Posterior Cruciate Ligament Reconstruction Without Posterior Portal Using a Customized Radiofrequency Probe Contour.",
+      "vi": "Tất cả bên trong Posside đóng đinh vào sự tái cấu trúc Ligament mà không cần sự hỗ trợ bên trong sử dụng một dự luật vô tuyến theo ý kiến."
+    },
+    "doi:10.1002/msc.70319": {
+      "en": "Occupational Therapy Management of Hand Osteoarthritis in Irish Primary Care Services: Current Practice and Future Perspectives.",
+      "vi": "Quản lý phương pháp trị liệu của Hand Osteoarthrtis trong dịch vụ chăm sóc sức khỏe chính của Ireland: Hiện tại thực hành và tương lai phối hợp."
+    },
+    "doi:10.1002/msc.70314": {
+      "en": "Functional Performance, Sensorimotor Function, and Thoracic Spine Range of Motion in Individuals With Chronic Low Back Pain With and Without Lumbar Instability: A Cross-Sectional Study.",
+      "vi": "Hàm thụ cảm, và Vũ trụ Thoracic Spine chuyển động trong các cá nhân với cơn đau ngược kinh niên với và không có sự khả thi của Lumbar: một cuộc nghiên cứu xuyên lục địa."
+    },
+    "doi:10.1002/msc.70311": {
+      "en": "External Feedback From a Trunk Harness During Lumbar Stabilisation Self-Exercise in Patients With Low Back Pain and Movement Control Disorder: A Randomised Controlled Trial.",
+      "vi": "Phản hồi từ bên ngoài từ một trung tâm cải tạo Trunnness trong suốt quá trình tự ổn định trong bệnh nhân với cơn đau thấp và rối loạn kiểm soát vận động: một cuộc xét xử ngẫu nhiên."
+    },
+    "doi:10.1002/msc.70320": {
+      "en": "Educational and Experiential Determinants of Physiotherapy Students' Attitudes Towards Mental Illness: Implications for Biopsychosocial Rehabilitation Practice.",
+      "vi": "Những người có giáo dục và chuyên môn về các thái độ của sinh viên vật lý trị liệu đối với bệnh tâm thần: những phép nhân cho việc cải tạo sinh học xã hội."
+    },
+    "doi:10.1016/j.injury.2026.113944": {
+      "en": "Association between sensory recovery and foot function following reconstruction of foot and ankle soft-tissue defects using sensate anterolateral thigh flaps.",
+      "vi": "Sự kết hợp giữa phục hồi cảm giác và chức năng chân sau khi tái tạo chân và mắt cá chân với các khuyết tật mềm sử dụng làm tăng kích thước cánh hông sau khi sinh."
+    },
+    "doi:10.1016/j.jot.2026.101236": {
+      "en": "Local intramuscular administration of all-trans retinoic acid enhances skeletal muscle repair and promotes myogenic differentiation through LGR6-β-catenin signaling.",
+      "vi": "Sự quản lý nội soi toàn bộ axit retinic tăng cường phục hồi cơ xương và phát triển sự khác biệt gây tính gây đột biến thông qua tín hiệu LGR6."
+    },
+    "doi:10.1016/j.ijotn.2026.101344": {
+      "en": "Functional status of patients with knee osteoarthritis attending in a tertiary hospital: A cross-sectional study.",
+      "vi": "Tình trạng của bệnh nhân có chức năng bị viêm xương đầu gối tham dự tại một bệnh viện cấp cứu: một nghiên cứu phẫu thuật cắt ngang."
+    },
+    "doi:10.3389/fsurg.2026.1867845": {
+      "en": "Interpretable imaging morphometrics predict access difficulty and fluoroscopy use in transforaminal endoscopic lumbar surgery: a retrospective cohort study.",
+      "vi": "Các hình ảnh có thể giải thích được dự đoán khó khăn truy cập và siêu âm sử dụng trong phẫu thuật nội soi tuyến nội soi tuyến nội soi: một nghiên cứu hồi tưởng của quân đội."
+    },
+    "doi:10.3389/fsurg.2026.2038686": {
+      "en": "Case Report: Revision surgery following a missed Essex-Lopresti injury and management of an acute injury.",
+      "vi": "Báo cáo ca phẫu thuật tái khám nghiệm theo sau một vết thương ở Essex-Lopresti và quản lý của một chấn thương cấp tính."
     }
   }
 }
