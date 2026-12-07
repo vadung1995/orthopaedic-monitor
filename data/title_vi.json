@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-06T14:18:04+00:00",
+  "updated_at_utc": "2026-12-07T02:31:09+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -3167,8 +3167,8 @@
       "vi": "Lợi ích cấu trúc, lựa chọn hàm số: Hai-Row tương đương với một-Row Arthrcoator Cuff - một tu sửa chữa hệ thống dự trữ nước mắt và phân tích gộp."
     },
     "doi:10.1016/j.joca.2026.11.012": {
-      "en": "Prevalence and Characteristics of Co-existing Greater Trochanteric Pain Syndrome in People with Hip Osteoarthritis.",
-      "vi": "Sự phong cách và tính cách đặc trưng của hội chứng Đau Thợ Cơ Khí Lớn ở những người bị viêm khớp Hip Osteoarthr."
+      "en": "Prevalence and characteristics of Co-existing greater trochanteric pain syndrome in people with hip osteoarthritis.",
+      "vi": "Sự phong cách và đặc điểm của hội chứng đau cơ khí lớn hơn ở người bị viêm hông."
     },
     "doi:10.1002/ars2.70169": {
       "en": "Posterior Medial Meniscus Root Tears Are Associated With an Increase in Medial Posterior Tibial Slope.",
@@ -4625,6 +4625,126 @@
     "doi:10.3389/fsurg.2026.2038686": {
       "en": "Case Report: Revision surgery following a missed Essex-Lopresti injury and management of an acute injury.",
       "vi": "Báo cáo ca phẫu thuật tái khám nghiệm theo sau một vết thương ở Essex-Lopresti và quản lý của một chấn thương cấp tính."
+    },
+    "doi:10.1016/j.knee.2026.104709": {
+      "en": "Proximal fibular osteotomy for medial compartment knee osteoarthritis: 2-Year functional and biomechanical outcomes.",
+      "vi": "Rối loạn rối loạn rối loạn rối loạn thần kinh tuyến thần kinh trung ương gây viêm khớp xương đầu gối: chức năng 2-Year và kết quả cơ học sinh học."
+    },
+    "doi:10.1177/10711007261503536": {
+      "en": "Prospective Outcomes of Tibiotalocalcaneal Fusion Using a Carbon Fibre Hindfoot Nail: A Preliminary Study.",
+      "vi": "Những kết quả có triển vọng của vụ kiện tụng Tibiotalocacacacion dùng một cái móng bằng carbon Fibre Hindfoot: Một cuộc nghiên cứu sơ bộ."
+    },
+    "doi:10.1016/j.jse.2026.12.002": {
+      "en": "Preoperative deltoid fatty infiltration is associated with patient-reported outcomes after total shoulder arthroplasty.",
+      "vi": "Việc lọc mỡ trước khi giải phẫu sẽ liên quan đến kết quả được thông báo của bệnh nhân sau khi hoàn toàn bị nhồi máu vai."
+    },
+    "doi:10.1016/j.knee.2026.104701": {
+      "en": "Number of admissions and days spent in hospital increase after subsequent revision following revision total knee arthroplasty: a Danish nationwide register-based cohort study.",
+      "vi": "Số lần nhập viện và nhiều ngày dành cho bệnh viện tăng lên sau khi chỉnh sửa toàn bộ động mạch đầu gối: một nghiên cứu quân đội Đan Mạch đăng ký trên toàn quốc."
+    },
+    "doi:10.1007/s00402-026-06585-w": {
+      "en": "More than a spinal injury: the clinical significance of sternal fractures in thoracic spine trauma - a retrospective analysis of 4th column fractures of the spine.",
+      "vi": "Hơn là một chấn thương cột sống: ý nghĩa lâm sàng của những chấn thương cột sống ở cột xương sống - một phân tích hồi tưởng của cột thứ tư gãy xương sống."
+    },
+    "doi:10.1016/j.jse.2026.12.001": {
+      "en": "Medial cuff failure after patch-augmented rotator cuff repair: Can we expect the effect of a biologic tuberoplasty?",
+      "vi": "Chúng ta có thể mong đợi hiệu ứng của ống dẫn sinh học không?"
+    },
+    "doi:10.1007/s00402-026-06586-9": {
+      "en": "Computer-assisted navigation in reverse total shoulder arthroplasty: comparison of two techniques for positioning glenoid trackers in Equinoxe reverse shoulder arthroplasty (Advita Inc., Gainesville, FL, USA).",
+      "vi": "Hệ thống định vị được máy tính hỗ trợ trong việc đảo ngược toàn bộ động tác vai: so sánh với hai kỹ thuật để định vị các thiết bị theo dõi glenoid ở Evioxe ngược lại nghệ thuật vai (Advita Inc., Gainesville, FL, USA)."
+    },
+    "doi:10.1016/j.knee.2026.104711": {
+      "en": "Almost two-thirds of systematic reviews and meta-analyses on combined high tibial osteotomy with concomitant procedures demonstrate spin in the abstract.",
+      "vi": "Gần 2/3 các quá trình xem xét hệ thống và các phân tích siêu vi kết hợp chặt chẽ với nhau với các thủ tục liên kết với nhau cho thấy sự quay trong trừu tượng."
+    },
+    "doi:10.1007/s00264-026-07086-6": {
+      "en": "Achilles' heel: a brief history of the ruptured tendo Achillis, from the Styx to the randomised trial.",
+      "vi": "Gót chân Achilles: một lịch sử ngắn ngủi về những vụ nổ tendo Achlils, từ Styx đến vụ thử nghiệm ngẫu nhiên."
+    },
+    "doi:10.1177/19386400261510777": {
+      "en": "Achilles Tendon Repair With Bioinductive Biocomposite Scaffold Augmentation: A Case Report With 3 Years of Follow-Up.",
+      "vi": "Phiếu sửa chữa Achilles Tendon với kết quả sinh học là Scaffold Scagmentation: một bài báo cáo về vụ án với 3 năm theo dõi."
+    },
+    "doi:10.1177/18632521261512940": {
+      "en": "Risk factors for recurrent postoperative hip instability after surgical treatment in patients with Down syndrome.",
+      "vi": "Những yếu tố nguy hiểm gây ra chứng rối loạn hông sau phẫu thuật sau khi phẫu thuật tại bệnh nhân mắc hội chứng Down."
+    },
+    "doi:10.1093/jscr/rjag1099": {
+      "en": "Rapid femoral head destruction after mild radiographic hip osteoarthritis: a case report.",
+      "vi": "Bệnh viêm hông phát thanh cấp tính cấp tính nhanh chóng bị phá hủy: một bản báo cáo."
+    },
+    "doi:10.1016/j.injury.2026.113956": {
+      "en": "Timing and risk factors in staged management of open intercondylar femur fractures: A treatment strategy and decision-making analysis.",
+      "vi": "Thời gian và những yếu tố rủi ro trong việc quản lý dàn dựng các vết nứt giữa các vùng xương đùi mở: một chiến lược điều trị và phân tích quyết định."
+    },
+    "doi:10.1016/j.injury.2026.113948": {
+      "en": "Epidemiological, clinical, and psychosocial characteristics of traumatic flexor tendon injuries: A retrospective series of 473 patients in Turkey.",
+      "vi": "Các đặc điểm về dịch bệnh, lâm sàng và tâm thần của các vết thương ở gân vùng chấn thương tâm lý: Một chuỗi hình ảnh phản chiếu của 473 bệnh nhân ở Thổ Nhĩ Kỳ."
+    },
+    "doi:10.1002/msc.70321": {
+      "en": "Performance of Lower Limb Scale: Development and Rasch Analysis of an Objective Measure to Assess Unilateral Lower Limb Physical Function.",
+      "vi": "Hiệu suất của thang đo dưới Limb: Phát triển và phân tích Rasch về một vật thể có tính chất đặc trưng cho Asses Unliteral Lower Limb hàm."
+    },
+    "doi:10.1002/msc.70313": {
+      "en": "Injection Therapies for Achilles Tendinopathy and Related Achilles Tendon Disorders: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+      "vi": "Điều trị bệnh Achilles và rối loạn Achilles Tendon: một cuộc kiểm tra hệ thống và phân tích gộp của thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1016/j.injury.2026.113938": {
+      "en": "Scooter-related trauma: Age differences, fracture patterns, and hospital payment burden.",
+      "vi": "chấn thương liên quan đến thương vong: sự khác biệt tuổi tác, những vết nứt và gánh nặng của bệnh viện."
+    },
+    "doi:10.1016/j.artd.2026.102209": {
+      "en": "When Culture-Negative Prosthetic Joint Infection is Not Aseptic Loosening: An Unusual Presentation of Tropheryma whipplei Infection.",
+      "vi": "Khi sự nhiễm trùng kết hợp chất prosthetic không phải là giải phóng Aseptic: một cách trình diễn khác thường về nhiễm trùng nhiệt đới."
+    },
+    "doi:10.1016/j.artd.2026.102224": {
+      "en": "Use of Custom-Made Monoarticulating Total Femur Spacer for Simultaneous Hip Periprosthetic Joint Infection and Ipsilateral Distal Femur Fracture-Related Infection.",
+      "vi": "Sử dụng hệ thống miễn dịch-Made Monoarticulation Tổng bộ phi thuyền Femur cho sự đồng hóa hip Periprosthetic Inpist và Iplial Distal Femur Framut - related."
+    },
+    "doi:10.1016/j.artd.2026.102201": {
+      "en": "Extensor Mechanism Reconstruction in Periprosthetic Knee Infection: Clinical and Functional Outcomes in a Salvage Setting.",
+      "vi": "Thuyết cơ khí mở rộng trong việc tái cấu trúc bệnh Perprosthetic knee: Bệnh viện và chức năng ra đời trong một thiết lập Salvage."
+    },
+    "doi:10.1177/23259671261451211": {
+      "en": "Anatomic Factors Associated With Patellar Osteochondral Allograft Matching.",
+      "vi": "Các nhà máy phân tích kết hợp với Patellar Osteolonral Allograft khớp."
+    },
+    "doi:10.1016/j.jot.2026.101259": {
+      "en": "The PIEZO1-FN1-CD44 axis mediates mechanical force-driven mechano-immune crosstalk and nucleus pulposus remodeling in lumbar disc herniation.",
+      "vi": "Thiết bị định vị P.T.S.O.1-FN1-CD44. Trung tâm điều khiển lực máy của mechano-imu-imu-imutath và phân hạt nhânosus tái tạo trong màng não."
+    },
+    "doi:10.1186/s13018-026-07379-x": {
+      "en": "Influence of the percutaneous myofasciotomy on the gait of patients with hereditary spastic paraplegia: a retrospective cohort study.",
+      "vi": "Ảnh hưởng của việc phẫu thuật tâm thần triệt để trên cơ thể của bệnh nhân với chứng liệt bẩm sinh: một cuộc nghiên cứu hồi tưởng về đoàn thể."
+    },
+    "doi:10.1177/23259671261497126": {
+      "en": "Healing of Ramp Lesions Repaired During Anterior Cruciate Ligament Reconstruction Is Associated With Reduced Degeneration of the Medial Meniscus Posterior Horn on T2 Mapping.",
+      "vi": "Chữa lành cho Ramp Lesions được sửa chữa trong thời kỳ tái xây dựng cột sống trước khi bị đóng đinh sẽ được kết hợp với việc giảm thiểu sự thoái hóa của cuộc cách mạng ở Medial Meniscus Posside Horn trên T2 Mapping."
+    },
+    "doi:10.1177/23259671261489974": {
+      "en": "Rethinking Little League Elbow: Are Radiographs Missing the Real Injury?",
+      "vi": "Nghĩ lại về Little League Elbow: có phải radiographs mất vị trí thực sự?"
+    },
+    "doi:10.1177/21514593261511657": {
+      "en": "Postoperative Delirium Associated With Increased Short- and Long-Term Mortality After Surgery in Older Patients With Hip Fractures.",
+      "vi": "Sau khi giải phẫu xong, Delirium hợp tác với trung gian ngắn và dài hơn sau khi giải phẫu trong bệnh nhân lớn tuổi hơn với cơ thể."
+    },
+    "doi:10.1177/23259671261480876": {
+      "en": "Comparative Risk of Heterotopic Ossification After Isolated MUCL Reconstruction Versus Combined MUCL and Arthroscopic Spur Resection Procedures.",
+      "vi": "Sự mạo hiểm so sánh giữa Heterotopic Osification Sau khi tách rời khỏi công trình tái xây dựng MUCL tương ứng với hệ thống tái thiết chức năng MUCL và Arthroscopic Spurp Repmentures."
+    },
+    "doi:10.1177/21514593261510863": {
+      "en": "Early SF-36 Scores and 5-Year Mortality After Hip Fracture in Older Adults: A Retrospective Cohort Study.",
+      "vi": "Đầu những điểm SF-36 và 5-Year Mortly After Hip Frauture in olds: một cuộc nghiên cứu về sự phục hưng."
+    },
+    "doi:10.1177/21514593261508318": {
+      "en": "Upper Extremity Injuries in Geriatric Patients: Epidemiology and Predictors of Hospital Length of Stay.",
+      "vi": "Các bệnh nhân mắc bệnh xơ gan và dự đoán về chiều dài của bệnh viện stay."
+    },
+    "doi:10.1177/21514593261505103": {
+      "en": "Delirium Following Hip Surgery in Cognitively Intact Population: Risk Factors and Impact on Mortality.",
+      "vi": "Deirium theo sau phòng phẫu thuật hip tại Cognitly dân số: các yếu tố rủi ro và tác động đến nhân quả."
     }
   }
 }
