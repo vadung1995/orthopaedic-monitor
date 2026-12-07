@@ -1,5 +1,137 @@
 [
   {
+    "id": "doi:10.1016/j.knee.2026.104709",
+    "title": "Proximal fibular osteotomy for medial compartment knee osteoarthritis: 2-Year functional and biomechanical outcomes.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Liang ZJ, Koh DTS, Soong J, Razak HRBA, Chang CCP, Lee KH.",
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.knee.2026.104709",
+    "pmid": "43142837",
+    "url": "https://doi.org/10.1016/j.knee.2026.104709",
+    "abstract": "Proximal fibular osteotomy (PFO) has emerged as a joint-preserving option for medial compartment knee osteoarthritis (OA), based on the principle of non-uniform settlement. While short-term outcomes have been described, data on sustained functional and biomechanical effects remain limited. The current study aims to evaluate 2-year postoperative biomechanical, functional, and quality-of-life outcomes following PFO in patients with medial compartment knee OA. A retrospective analysis was conducted on 148 consecutive knees undergoing PFO at a tertiary centre between 2018 and 2023. Inclusion required complete 2-year follow up data. Patients undergoing bilateral procedures, concurrent high tibial osteotomy, or with non-native knees were excluded. Biomechanical outcomes included range of motion, mediolateral translation, and quadriceps strength. Patient-reported outcome measures (PROMs) included Knee Society Score (KSS), Oxford Knee Score (OKS), and SF-36. Preoperative and 2-year postoperative outcomes were compared. The study was retrospective, single-centre, and there was loss to follow up that could introduce attrition bias. Sixty-three patients (22 males, 41 females; mean age 66.2 years) were included. Mediolateral translation increased indicating greater angular laxity. Quadriceps strength increased, with maximum strength improving from 16.4 to 20.2 kg (P < 0.001) and mean strength from 15.4 to 19.0 kg (P < 0.001). KSS demonstrated improvement in both knee and functional components. OKS improved from 31.1 to 24.4 (P < 0.001). SF-36 domains showed improvements in physical function, pain, and role-related activities. PFO is associated with improvements in biomechanical parameters, muscle strength, and patient-reported outcomes at 2 years. These findings support its role as a joint-preserving option in selected patients with medial compartment knee OA.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/10711007261503536",
+    "title": "Prospective Outcomes of Tibiotalocalcaneal Fusion Using a Carbon Fibre Hindfoot Nail: A Preliminary Study.",
+    "journal": "Foot & Ankle International",
+    "journal_list": "A",
+    "authors": "Kandil A, Sobhi S, Maor D.",
+    "published_date": "2026-12-05",
+    "doi": "10.1177/10711007261503536",
+    "pmid": "43142248",
+    "url": "https://doi.org/10.1177/10711007261503536",
+    "abstract": "Tibiotalocalcaneal (TTC) fusion is an established treatment for end-stage hindfoot pathology, including combined ankle and subtalar arthritis and severe deformity. Carbon fibre intramedullary nails have gained interest because of proposed biomechanical advantages over stainless steel and titanium implants, including modulus of elasticity closer to bone and improved radiolucency. However, clinical outcome data remain limited. We prospectively collected demographic, radiographic, and patient-reported outcome data for patients undergoing TTC fusion using a carbon fibre hindfoot nail (CarboFix Orthopedics Ltd) at a single centre. Primary outcomes included pre- and post-operative Foot and Ankle Outcome Score (FAOS)and 36-Item Short Form Health Survey (SF-36). Radiographs were assessed for union and time to union. Sixteen patients (mean age 61.3 years) underwent TTC fusion between February 2020 and May 2024. At minimum 12-month follow-up, the mean FAOS pain and quality of life subscale scores improved from 28.9 to 63.1 and from 14 to 45.6, respectively (P < .05). Patient-reported outcomes demonstrated clinically meaningful improvements in physical function and pain, with surrogate Minimal Clinically Important Difference (MCID) thresholds achieved by 66.7% (10/15) of patients for SF-36 physical component summary, 92.9% (13/14) for FAOS pain, and 85.7% (12/14) for FAOS quality of life. Non-responders were disproportionately from the revision cohort (n = 2), whereas high-impact physical (FAOS sport) and general mental health domains showed minimal responsiveness. Union rate was 75%, and mean time to union was 3 months. Five patients required revision surgery, including 1 periprosthetic fracture and 4 non-unions. This preliminary single-arm series found that TTC arthrodesis with a carbon fibre-reinforced hindfoot nail was associated with improved patient-reported outcomes among patients with at least 12 months of follow-up. Nevertheless, the relatively high incidence of non-union and revision procedures highlights the need for caution. Further large-scale comparative studies with comprehensive risk factor characterisation and standardised measures of union are required to establish the implant's safety and clinical efficacy. Level IV, case series.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jse.2026.12.002",
+    "title": "Preoperative deltoid fatty infiltration is associated with patient-reported outcomes after total shoulder arthroplasty.",
+    "journal": "Journal of Shoulder and Elbow Surgery",
+    "journal_list": "A",
+    "authors": "Sliepka JM, Adu-Kwarteng K, Edwards S, Ma CB, Lansdown DA, Feeley BT.",
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.jse.2026.12.002",
+    "pmid": "43143242",
+    "url": "https://doi.org/10.1016/j.jse.2026.12.002",
+    "abstract": "Patient-reported outcomes after anatomic total shoulder arthroplasty (aTSA) are variable and incompletely explained by structural disease severity. Preoperative magnetic resonance imaging (MRI) provides quantitative measures of muscle quality, including fatty infiltration (FI) of the deltoid and rotator cuff, and rotator cuff muscle volume. Whether these measures predict postoperative function remains uncertain. We hypothesized that preoperative MRI-based muscle quality would be associated with postoperative composite American Shoulder and Elbow Surgeons (ASES) scores at one year, two years, and final follow-up. We performed a retrospective cohort analysis of 84 patients undergoing aTSA at a single academic institution by multiple fellowship-trained shoulder surgeons. Preoperative MRI FI was graded by the Goutallier classification (0-4) for the deltoid and the rotator cuff muscles. Rotator cuff muscle volumes were quantified for the supraspinatus, infraspinatus, and teres minor. Patient-reported outcomes were collected serially using the ASES score from preoperative baseline through up to 6 years postoperatively. Univariable and multivariable linear regression models were used to relate preoperative MRI predictors to postoperative composite ASES scores. Sensitivity analyses examined dichotomized FI predictors (Goutallier ≥ 2 versus < 2) and adjustment for heterogeneous follow-up duration. Mean follow-up was 4.6 ± 2.9 years (range: 1-12). Composite ASES scores improved significantly from preoperative baseline at every postoperative timepoint (all P < 0.001). Preoperative deltoid fatty infiltration was significantly associated with worse composite ASES outcomes at 1 year (β = -8.7 per Goutallier point; P = 0.019), 2 years (β = -12.7; P = 0.001), and final follow-up (β = -8.7; P = 0.027). In the multivariable model adjusting for age, sex, body mass index, and follow-up duration, deltoid FI remained associated with final composite outcome (β = -11.7, 95% CI -20.4 to -3.0; P = 0.012). Summed rotator cuff FI and supraspinatus muscle volume were not associated with worse outcome in the multivariable models. Findings were robust to predictor dichotomization and to follow-up adjustment. Preoperative deltoid FI on MRI was significantly associated with postoperative composite ASES outcome after total shoulder arthroplasty in this cohort. Preoperative deltoid FI may provide additional prognostic information in patients selected for aTSA. Level III; Retrospective Cohort Comparison; Prognosis Study.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.knee.2026.104701",
+    "title": "Number of admissions and days spent in hospital increase after subsequent revision following revision total knee arthroplasty: a Danish nationwide register-based cohort study.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Bejning M, El-Galaly A, Odgaard A, Hald JT.",
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.knee.2026.104701",
+    "pmid": "43142835",
+    "url": "https://doi.org/10.1016/j.knee.2026.104701",
+    "abstract": "Revision total knee arthroplasty (rTKA) is associated with higher complication rates and greater healthcare utilization than primary total knee arthroplasty (TKA). However, population-level data on healthcare utilization following repeated revision procedures remain limited. This study investigated the number of hospital admissions and the days spent in hospital one year following multiple rTKAs. Using Danish nationwide healthcare registries, we identified all patients undergoing primary and revision TKA between 1998 and 2017. Revision procedures were categorized according to the number of prior revisions. Each revision procedure was matched with primary TKAs on sex, age, level of comorbidity and date of surgery. The primary outcomes were the number of hospital admissions and days spent in hospital within one year following surgery. Secondary outcomes included orthopedic and non-orthopedic admissions. Negative binomial regression was used to estimate incidence rate ratios of revision and matched primary procedures. A total of 107,085 primary TKAs and subsequent revision procedures were identified. Healthcare utilization increased with the number of revision procedures. Compared with matched primary TKAs, patients undergoing first revision TKA had 45% more hospital admissions within one year following revision (95% CI 1.37-1.54), increasing to 104% more admissions after a third revision (95% CI 1.62-2.59). Similarly, patients undergoing first revision TKA spent 93% more days in hospital than matched primary TKA patients (95% CI 1.76-2.12), increasing to 177% more days after a third revision (95% CI 1.91-4.14). A stepwise increase was also observed for both orthopedic and non-orthopedic hospital admissions. Healthcare utilization following rTKA increased progressively with the number of revision procedures. As the prevalence of multiply revised knee arthroplasties is expected to rise, these findings highlight the growing burden of rTKA on both patients and healthcare systems.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s00402-026-06585-w",
+    "title": "More than a spinal injury: the clinical significance of sternal fractures in thoracic spine trauma - a retrospective analysis of 4th column fractures of the spine.",
+    "journal": "Archives of Orthopaedic and Trauma Surgery",
+    "journal_list": "A",
+    "authors": "Straub J, Katzhammer F, Ardelt M, Reinhard J, Mesfin A, Arias H, Krueckel J, Walter N, Alt V, Popp D, Lang S.",
+    "published_date": "2026-12-05",
+    "doi": "10.1007/s00402-026-06585-w",
+    "pmid": "43142441",
+    "url": "https://doi.org/10.1007/s00402-026-06585-w",
+    "abstract": "The thoracic spine and sternum are pivotal for the thoracic stability. High-energy trauma can compromise both, resulting in complex injury patterns. The associated factors of concurrent thoracic spinal and sternal fractures (4th column fractures, 4CF) remain poorly defined. This study aimed to assess the prevalence, the associated factors and risk factors for increased mortality of 4CF. Patients admitted to our level 1 trauma centre between 2006 and 2022 with thoracic vertebral fractures were stratified into two cohorts based on the presence or absence of a concurrent sternal fracture. Among 366 patients, 55 exhibited a 4CF. Patients with 4CF required longer intubation (10.9 vs. 5.1 days; p = 0.002), while in-hospital mortality was comparable between groups (18.0% vs. 16.7%). Overall, mortality was strikingly high among patients older than 65 years, with 47.1% dying during hospitalization. In multivariable analysis, the presence of a sternal fracture was not independently associated with mortality (aOR 1.0; p = 0.967), which was instead primarily determined by advanced age (aOR 8.8; p < 0.001) and higher Injury Severity Score (aOR 1.1; p < 0.001). Conversely, sternal fracture independently increased the likelihood of surgical spinal stabilization (aOR 2.2; p = 0.028) and was linked to prolonged intubation in the presence of thoracoabdominal injury or advanced age. 4CF is a marker for high-energy mechanisms and associated with luxation fractures and longer intubation times. Frequent coexistence of thoracoabdominal injuries underscores the complexity, contributing to increased morbidity and mortality, particularly in elderly patients, highlighting the need for heightened clinical vigilance. III, cohort study.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jse.2026.12.001",
+    "title": "Medial cuff failure after patch-augmented rotator cuff repair: Can we expect the effect of a biologic tuberoplasty?",
+    "journal": "Journal of Shoulder and Elbow Surgery",
+    "journal_list": "A",
+    "authors": "Rhee SM, Cho SH, Jang SU, Rhee YG.",
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.jse.2026.12.001",
+    "pmid": "43143241",
+    "url": "https://doi.org/10.1016/j.jse.2026.12.001",
+    "abstract": "Structural failure after rotator cuff repair does not consistently correlate with clinical outcome. Patch augmentation has been introduced to improve healing in large and massive tears; however, postoperative retears remain common. The influence of retear morphology on clinical and radiographic outcomes after patch-augmented rotator cuff repair remains incompletely understood. This retrospective case series included 233 shoulders with large to massive posterosuperior rotator cuff tears that underwent arthroscopic rotator cuff repair with human dermal allograft patch augmentation and postoperative MRI evaluation. The mean age was 64 years, with 114 men and 119 women, and the mean follow-up duration was 30 months (range, 14-51 months). Retears were classified as type I (lateral/footprint failure) or type II (medial cuff failure). Outcomes were compared according to retear morphology. Repairs were intact in 188 shoulders, whereas 4 shoulders demonstrated type I retears and 41 demonstrated type II retears (overall retear rate, 19%). In the intact group, mean ASES score improved from 54 ± 8 to 83 ± 13, and in the type II group from 49 ± 13 to 76 ± 20. ASES MCID achievement was observed in 86% of intact repairs and 95% of type II retears. Constant MCID achievement was observed in 85% and 78%, respectively. Postoperative AHI was maintained in both intact and type II groups, whereas type I retears demonstrated lower AHI values. High patient satisfaction (UCLA score ≥4) was observed in 81% of intact repairs and 78% of type II retears. Four of 41 patients (10%) with type II retears underwent revision surgery. Retear morphology is strongly associated with postoperative outcomes after patch-augmented rotator cuff repair. Type II retears preserve acromiohumeral interval and yield clinically meaningful functional improvement despite structural failure on imaging, resembling a biologic tuberoplasty-like functional state. Recognition of this pattern may help guide postoperative counseling and avoid unnecessary revision surgery. Level IV; Case Series; Treatment Study.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1007/s00256-026-05439-1",
     "title": "Double popliteus tendon sign variant: magnetic resonance imaging marker of displaced lateral meniscus posterior root tear in multiligamentous knee injury.",
     "journal": "Skeletal Radiology",
@@ -12,7 +144,6 @@
     "abstract": "The double popliteus tendon sign variant is an uncommon knee magnetic resonance imaging (MRI) finding caused by displacement of a lateral meniscus fragment adjacent to the popliteus tendon. We describe three athletic male patients with acute knee trauma, complete anterior cruciate ligament tear, and associated medial-sided soft tissue disruption in whom MRI showed a low-signal-intensity band superior to, or at the level of, the popliteus tendon. In all cases, the abnormal band was more conspicuous on coronal and axial sequences compared to sagittal images. Arthroscopy confirmed a displaced posterior root tear of the lateral meniscus, with the displaced fragment either entrapped between the popliteus tendon and the fibular collateral ligament or displaced anteriorly, partially wrapping around the fibular collateral ligament. Reduction required meticulous debridement to avoid further damage to viable meniscus tissue. Repair was combined, when indicated, with anterior cruciate ligament, medial collateral ligament, or anterolateral ligament reconstruction. These cases expand the spectrum of the classic double popliteus tendon sign by highlighting a superior or joint line variant. Recognition of this sign is clinically important because it suggests a displaced lateral meniscus tear and may facilitate appropriate surgical referral and preoperative planning.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -22,6 +153,141 @@
     "matched_keywords": [
       "preoperative planning"
     ]
+  },
+  {
+    "id": "doi:10.1007/s00402-026-06586-9",
+    "title": "Computer-assisted navigation in reverse total shoulder arthroplasty: comparison of two techniques for positioning glenoid trackers in Equinoxe reverse shoulder arthroplasty (Advita Inc., Gainesville, FL, USA).",
+    "journal": "Archives of Orthopaedic and Trauma Surgery",
+    "journal_list": "A",
+    "authors": "Tarallo L, Morselli M, Seracchioli S, Canova C, Padovano F, Passarino V, Catani F.",
+    "published_date": "2026-12-05",
+    "doi": "10.1007/s00402-026-06586-9",
+    "pmid": "43142465",
+    "url": "https://doi.org/10.1007/s00402-026-06586-9",
+    "abstract": "The GPS navigation system developed by Advita Inc. (Gainesville, FL, USA) enables computer-navigated reverse total shoulder arthroplasty thanks to specific trackers and a monitor with a dedicated software. Currently, to enable intraoperative navigation, one of the trackers must be positioned at the level of the scapula's coracoid process. Although the results are generally satisfactory, landmark acquisition is sometimes suboptimal, and several limiting factors may be encountered. In this study, we present a valid alternative technique, consisting of positioning the tracker on the scapula by fixing it to the scapular spine. The purpose of the present study was to evaluate whether significant differences exist in acquisition accuracy with respect to the method of tracker positioning during prosthetic implantation of Equinoxe prosthesis implant (Advita Inc.). In our department, we routinely use computer-assisted navigation to achieve more accurate positioning of the metaglene component and to reproduce the preoperative plan. This process involves the use of compatible preoperative planning software and GPS-assisted glenoid positioning software. In our practise, the GPS navigation system developed by Advita Inc. (Gainesville, FL, USA) is used. Seventy-eight patients (36 males, 42 females) were enrolled between February 2023 and February 2026. Patient age at the time of surgery ranged from 62 to 89 years. In twenty-two cases, standard tracker positioning was used, whereas in fifty-six cases, the glenoid tracker was positioned on the scapular spine. Preoperative planning was performed using the Ortho-Blue planning application, developed by Advita Inc. (Gainesville, FL, USA). The same implant system was used in all patients, namely the Equinox reverse total shoulder arthroplasty system (Advita Inc., Gainesville, FL, USA). Using the database provided by the intraoperative navigation software, it was possible to determine whether differences in accuracy existed between metaglene implantation and the preoperative planning. The analysis showed that the accuracy of acquired anatomical landmarkers was higher when the glenoid tracker was positioned on the scapular spine. No cases of procedural failure were recorded, and no coracoid-related complications, including fractures, were observed. The surgical skin incision was smaller, soft tissues were better preserved, and overall surgical time was shorter. Finally, computer-assisted navigation remained feasible even in cases in which the coracoid process was no longer present. Potential differences in operative time, incision length, and soft tissue management were observed intraoperatively but were not systematically quantified. In our computer-assisted navigation technique using the Advita GPS navigation system for Equinoxe prosthetic system (Advita Inc.), the glenoid tracker is positioned on the scapular spine rather than on the coracoid process. In our experience, this approach represents an effective and reliable alternative to the traditional technique.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Digital Orthopaedics & Surgical Technology"
+    ],
+    "matched_keywords": [
+      "preoperative planning",
+      "intraoperative navigation"
+    ]
+  },
+  {
+    "id": "doi:10.1016/j.knee.2026.104711",
+    "title": "Almost two-thirds of systematic reviews and meta-analyses on combined high tibial osteotomy with concomitant procedures demonstrate spin in the abstract.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Durai N, Ge A, Duru DO, Zhang J, Ramesh A, Bidad S, Chahla J.",
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.knee.2026.104711",
+    "pmid": "43142836",
+    "url": "https://doi.org/10.1016/j.knee.2026.104711",
+    "abstract": "Concomitant cartilage, meniscal, and orthobiologic procedures are increasingly performed with high tibial osteotomy (HTO), but systematic review and meta-analysis (SRMA) abstracts may contain spin that overstates the strength or certainty of findings. This study evaluated spin bias in abstracts assessing concomitant procedures with HTO. MEDLINE, Embase, PubMed, and the Cochrane Database of Systematic Reviews were searched from inception to 2 September 2026. Eligible reviews evaluated procedures performed alongside HTO. Abstracts were assessed for 15 spin types described by Yavchitz and colleagues, and methodological quality using AMSTAR-2. Associations between review characteristics and overall spin and the most common spin types were evaluated using exact permutation Mann-Whitney tests. Twenty-seven reviews were included; 17 (63.0%) contained spin. The most common were Type 5 (benefit claims despite high risk of bias in primary studies; 18.5%), Type 6 (selective emphasis on harm outcomes favouring safety; 14.8%), and Type 11 (selective emphasis on statistically significant efficacy outcomes; 11.1%). An exploratory association was observed between Type 11 spin (n = 3) and lower citation density (p = 0.036). Methodological confidence was critically low in 15 reviews (55.6%), low in six (22.2%), and moderate in six (22.2%); none was high. Spin was present in nearly two-thirds of SRMA abstracts evaluating concomitant procedures with HTO. The most common types involved benefit claims despite high risk of bias and overemphasis of safety outcomes. Most reviews also had low or critically low methodological confidence. Abstract-level conclusions should therefore be interpreted cautiously. IV, Systematic Review.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1007/s00264-026-07086-6",
+    "title": "Achilles' heel: a brief history of the ruptured tendo Achillis, from the Styx to the randomised trial.",
+    "journal": "International Orthopaedics",
+    "journal_list": "A",
+    "authors": "Spiezia F, Maffulli N.",
+    "published_date": "2026-12-05",
+    "doi": "10.1007/s00264-026-07086-6",
+    "pmid": "43142383",
+    "url": "https://doi.org/10.1007/s00264-026-07086-6",
+    "abstract": "Rupture of the Achilles tendon is among the commonest tendon injuries in orthopaedic practice, and few have been argued over for so long or with such conviction. This article traces the history of the injury, from the myth that lent the tendon its name to the randomised trials of the present century. A narrative historical review of primary sources, including eighteenth- and nineteenth-century case reports and the first descriptions of diagnostic signs and operations, and of the secondary historical and clinical literature. The vulnerable heel is a Roman, not a Homeric, invention, and the eponym, conventionally credited to Verheyen (1693), was probably current before him. Paré described the injury in 1575. In the eighteenth century Alexander Monro primus, John Hunter and John Rodbard each ruptured his own tendon and devised his own cure, and Hunter's experiments upon dogs prepared the ground for the subcutaneous tenotomy of Delpech and Stromeyer. Operative repair was advocated from 1888; the Scandinavian school of the 1950 s recast rupture as the failure of a degenerate, poorly vascularised tendon; and the twentieth century supplied the calf squeeze test, ultrasound and magnetic resonance imaging, the percutaneous suture and a protracted contest between the knife and plaster. Randomised trials have since shown that early functional rehabilitation narrows, and may abolish, the difference between them. The debate has passed from whether to operate to whom to operate upon, and the oldest principle in the story, protected early movement, has proved the most durable.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/19386400261510777",
+    "title": "Achilles Tendon Repair With Bioinductive Biocomposite Scaffold Augmentation: A Case Report With 3 Years of Follow-Up.",
+    "journal": "Foot & Ankle Specialist",
+    "journal_list": "A",
+    "authors": "Nash G, Arras C, Mueller MM, DiFelice GS.",
+    "published_date": "2026-12-05",
+    "doi": "10.1177/19386400261510777",
+    "pmid": "43142246",
+    "url": "https://doi.org/10.1177/19386400261510777",
+    "abstract": "BackgroundAcute Achilles tendon ruptures with compromised tissue quality present a significant reconstructive challenge, particularly in older patients with comorbidities that may further impair tissue integrity and healing. Biocomposite scaffold augmentation has emerged as a potential adjunct to primary repair, combining immediate mechanical reinforcement with a framework for biologic tissue incorporation. However, published clinical evidence supporting its use in Achilles tendon repair remains limited.Case PresentationA 71-year-old male with rheumatoid arthritis, coronary artery disease, and hypertension presented with a complete right Achilles tendon rupture with a 4.2-cm gap sustained during recreational activity. Surgical repair augmented with a reinforced bioinductive biocomposite scaffold (BioBrace, CONMED Corporation, Largo, FL, USA) was performedResultsThe patient progressed through a structured rehabilitation protocol, achieving full weight-bearing by 12 weeks and full range of motion by 6 months. Patient-reported outcome measures at 3-year follow-up included an Achilles Tendon Total Rupture Score (ATRS) of 94, Single Assessment Numeric Evaluation (SANE) score of 90, and Visual Analog Scale (VAS) pain score of 0. Serial MRI demonstrated decreasing signal hyperintensity and interval tendon thickening, which may indicate maturation and incorporation of the repair construct into the native tendon.ConclusionThis case demonstrates that the use of bioinductive biocomposite scaffold augmentation may represent a useful adjunct in the management of Achilles tendon ruptures when native tendon quality is insufficient for reliable primary repair. Favorable clinical outcomes and serial MRI findings demonstrating maintained tendon continuity and progressive tissue maturation were observed through 3 years of follow-up.Level of Evidence:Case report, Level 5.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/18632521261512940",
+    "title": "Risk factors for recurrent postoperative hip instability after surgical treatment in patients with Down syndrome.",
+    "journal": "Journal of Children's Orthopaedics",
+    "journal_list": "A",
+    "authors": "Kolac UC, Ramazanov R, Saglam Y, Bekmez S, Inan M, Bayhan AI, Ciftci S, Yilmaz G, Kocyigit IA, Bilgili F, Evren AT, Sariekiz E, Seluk S, Senaran H, Avci H, Yazici M.",
+    "published_date": "2026-12-04",
+    "doi": "10.1177/18632521261512940",
+    "pmid": "43143793",
+    "url": "https://doi.org/10.1177/18632521261512940",
+    "abstract": "This study aimed to identify risk factors for recurrent postoperative instability after surgical treatment of hip instability in patients with Down syndrome. This multicenter retrospective study included patients with Down syndrome who underwent hip reconstruction. Hips were classified as stable, habitual dislocation, or radiologic dislocation. Demographic, surgical, clinical, and radiographic variables, including postoperative reduction quality parameters, were compared between groups. Clinical outcomes were assessed using the McKay classification, CHOHES, and PODCI. Firth penalized logistic regression was used to identify independent risk factors. A total of 33 patients with 48 operated hips were evaluated. During follow-up, 8 hips (16.7%) developed recurrent postoperative instability, including 4 habitual dislocations and 4 radiologic dislocations, while 40 hips (83.3%) remained stable. Preoperative dislocation was more frequent among hips with recurrent instability than among stable hips [6/8 (75.0%) vs 9/40 (22.5%), p=0.008]. Radiologic dislocation was associated with higher postoperative medial joint space compared with stable hips (p=0.014). Stable hips had higher CHOHES than hips with recurrent instability [70 (59-83) vs 55 (47-65), p=0.034]. In Firth regression, preoperative dislocation was the only independent risk factor (OR 14.28, 95% CI 1.18-685.10; p=0.037). Preoperative dislocation was the main independent risk factor for recurrent postoperative instability. Postoperative reduction quality may also be clinically relevant. Habitual dislocation may occur despite maintained radiographic reduction but did not appear to adversely affect clinical outcomes. This study supports separate evaluation of habitual and radiologic dislocation after hip reconstruction in patients with Down syndrome.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1093/jscr/rjag1099",
+    "title": "Rapid femoral head destruction after mild radiographic hip osteoarthritis: a case report.",
+    "journal": "Journal of Surgical Case Reports",
+    "journal_list": "B",
+    "authors": "Gioitta Iachino S, Festini Capello MP, Schaller S, Schaller C.",
+    "published_date": "2026-12-04",
+    "doi": "10.1093/jscr/rjag1099",
+    "pmid": "43140653",
+    "url": "https://doi.org/10.1093/jscr/rjag1099",
+    "abstract": "Rapid femoral head destruction may result from osteonecrosis, rapidly progressive osteoarthritis, or subchondral insufficiency fracture (SIF), and early disease can be underestimated on plain radiographs. We report a 68-year-old man with disabling hip pain initially attributed to mild-to-moderate osteoarthritis. Symptoms persisted while radiographs remained minimally changed, and total hip arthroplasty was postponed because coronary artery bypass surgery became necessary. Eight months after the initial assessment, the patient developed abrupt inability to bear weight with marked femoral head and joint destruction. Arthroplasty revealed grossly necrotic-appearing, friable tissue, but neither preoperative MRI nor histopathology was available. A focused literature synthesis highlights the superior diagnostic performance of magnetic resonance imaging (MRI) and the overlap between osteonecrosis, SIF, and rapidly progressive osteoarthritis in older adults. Persistent symptoms disproportionate to radiographic osteoarthritis should prompt diagnostic reassessment and timely MRI.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
   },
   {
     "id": "doi:10.1111/os.70480",
@@ -54,10 +320,9 @@
     "doi": "10.1007/s00264-026-07085-7",
     "pmid": "43137648",
     "url": "https://doi.org/10.1007/s00264-026-07085-7",
-    "abstract": "For more than a century the plaster cast was the definitive treatment of most fractures. This article traces the history of external immobilisation from antiquity to the functional brace, and asks what the modern surgeon may still learn from it at a time when casting skills are declining. Narrative historical review of primary sources, including the English translation of Mathijsen's description of 1852, and of the secondary historical and clinical literature. Splints were used in ancient Egypt, and Hippocrates wrapped injured limbs in bandages soaked in wax and resin. Plaster was poured around limbs in the Arab world and, in the early nineteenth century, in Europe. Napoleonic, Belgian and Italian surgeons stiffened bandages with egg white, starch and gum. In 1851 the Dutch army surgeon Antonius Mathijsen developed the plaster bandage that set within minutes, and Pirogov used plaster in the Crimean War. Winnett Orr and Josep Trueta made the closed plaster the treatment of open war fractures, Böhler rationalised fracture care around it, Charnley gave it a theoretical foundation, and Sarmiento introduced functional casting and bracing. Synthetic materials followed in the 1970s. Plaster has given way to internal fixation for many fractures, yet recent randomised trials have confirmed the value of the cast. Its history shows that closed treatment rests on principles rather than on a material, and those principles remain worth teaching.",
+    "abstract": "Purpose For more than a century the plaster cast was the definitive treatment of most fractures. This article traces the history of external immobilisation from antiquity to the functional brace, and asks what the modern surgeon may still learn from it at a time when casting skills are declining. Methods Narrative historical review of primary sources, including the English translation of Mathijsen's description of 1852, and of the secondary historical and clinical literature. Results Splints were used in ancient Egypt, and Hippocrates wrapped injured limbs in bandages soaked in wax and resin. Plaster was poured around limbs in the Arab world and, in the early nineteenth century, in Europe. Napoleonic, Belgian and Italian surgeons stiffened bandages with egg white, starch and gum. In 1851 the Dutch army surgeon Antonius Mathijsen developed the plaster bandage that set within minutes, and Pirogov used plaster in the Crimean War. Winnett Orr and Josep Trueta made the closed plaster the treatment of open war fractures, Böhler rationalised fracture care around it, Charnley gave it a theoretical foundation, and Sarmiento introduced functional casting and bracing. Synthetic materials followed in the 1970s. Conclusion Plaster has given way to internal fixation for many fractures, yet recent randomised trials have confirmed the value of the cast. Its history shows that closed treatment rests on principles rather than on a material, and those principles remain worth teaching.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -76,10 +341,9 @@
     "doi": "10.1016/j.joca.2026.11.014",
     "pmid": "43139199",
     "url": "https://doi.org/10.1016/j.joca.2026.11.014",
-    "abstract": "This Year in Review summarizes recent research on non-pharmacological and non-surgical rehabilitation interventions for osteoarthritis (OA) affecting any joint. We searched three databases (MEDLINE, EMBASE, and CINAHL) between 1 March 2025 and 12 March 2026. Full-text screening identified 234 eligible studies. Of these, 54 studies were included for thematic analysis and 24 were selected for focused narrative synthesis. Findings were organized into four themes: core interventions, multimodal care, digital therapeutics, and adjunct treatments. Studies of core interventions showed improvements in OA-related symptoms with exercise, without consistent evidence that a particular dose, modality, or delivery approach produced better pain or function outcomes. In three randomized controlled trials of multimodal care, adding resource-intensive components to simpler rehabilitation models did not consistently improve clinical outcomes. Remote programs expand access and improve patient knowledge, but sustaining long-term engagement and physical activity remains challenging. Among adjunct treatments, knee bracing showed modest benefits, whereas supportive footwear offered no clear advantage over flat footwear. The reviewed evidence continued to support exercise, education, self-management, and weight management as core components of OA rehabilitation. Variations in exercise parameters appeared to have limited effects on outcomes. Some lower-intensity or alternative delivery models achieved outcomes comparable to more intensive care. Furthermore, evidence for newer adjuncts remained preliminary.",
+    "abstract": "Objective This Year in Review summarizes recent research on non-pharmacological and non-surgical rehabilitation interventions for osteoarthritis (OA) affecting any joint. Methods We searched three databases (MEDLINE, EMBASE, and CINAHL) between 1 March 2025 and 12 March 2026. Full-text screening identified 234 eligible studies. Of these, 54 studies were included for thematic analysis and 24 were selected for focused narrative synthesis. Results Findings were organized into four themes: core interventions, multimodal care, digital therapeutics, and adjunct treatments. Studies of core interventions showed improvements in OA-related symptoms with exercise, without consistent evidence that a particular dose, modality, or delivery approach produced better pain or function outcomes. In three randomized controlled trials of multimodal care, adding resource-intensive components to simpler rehabilitation models did not consistently improve clinical outcomes. Remote programs expand access and improve patient knowledge, but sustaining long-term engagement and physical activity remains challenging. Among adjunct treatments, knee bracing showed modest benefits, whereas supportive footwear offered no clear advantage over flat footwear. Conclusions The reviewed evidence continued to support exercise, education, self-management, and weight management as core components of OA rehabilitation. Variations in exercise parameters appeared to have limited effects on outcomes. Some lower-intensity or alternative delivery models achieved outcomes comparable to more intensive care. Furthermore, evidence for newer adjuncts remained preliminary.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "review",
@@ -98,10 +362,9 @@
     "doi": "10.1371/journal.pone.0363474",
     "pmid": "43138234",
     "url": "https://doi.org/10.1371/journal.pone.0363474",
-    "abstract": "The Spinal Instability Neoplastic Score (SINS) is widely used to assess spinal instability in patients with spinal metastases. However, little is known regarding longitudinal changes in SINS during the course of oncological treatment. This study aimed to investigate temporal changes in SINS and identify factors associated with SINS progression. This retrospective study included 62 patients with spinal metastases who survived for at least 6 months and underwent computed tomography (CT) evaluations at baseline, 3 months, and 6 months. SINS, individual SINS components, Eastern Cooperative Oncology Group Performance Status (ECOG PS), and Frankel grade were assessed longitudinally. Patients were stratified according to baseline SINS category (Stable, Potentially unstable, and Unstable). No significant longitudinal change in total SINS was observed in the overall cohort. However, patients classified as Stable at baseline demonstrated a significant increase in SINS over time, whereas no significant changes were observed in the Potentially unstable or Unstable groups; 10 of 26 Stable patients (38.5%) transitioned to the Potentially Unstable category by 6 months. Among individual SINS components, posterolateral involvement exhibited the most significant deterioration in the Stable group. Patients who received bone-modifying agents (BMA) had numerically lower posterolateral involvement scores at 6 months than those who did not (P = 0.049); however, this difference was not significant when comparing the change in score from baseline or after adjustment for baseline severity. SINS progression occurred predominantly in patients initially classified as Stable, with posterolateral involvement representing the principal contributor to instability progression; a substantial proportion of these patients progressed to a category warranting surgical consultation within 6 months. A possible protective association between BMA administration and posterolateral involvement was observed in an unadjusted comparison but was attenuated after adjustment for baseline severity and should be considered hypothesis-generating. These findings support periodic CT surveillance in patients with initially Stable spinal metastases, given the clinically meaningful rate of instability progression within a short interval.",
+    "abstract": "Introduction The Spinal Instability Neoplastic Score (SINS) is widely used to assess spinal instability in patients with spinal metastases. However, little is known regarding longitudinal changes in SINS during the course of oncological treatment. This study aimed to investigate temporal changes in SINS and identify factors associated with SINS progression. Methods This retrospective study included 62 patients with spinal metastases who survived for at least 6 months and underwent computed tomography (CT) evaluations at baseline, 3 months, and 6 months. SINS, individual SINS components, Eastern Cooperative Oncology Group Performance Status (ECOG PS), and Frankel grade were assessed longitudinally. Patients were stratified according to baseline SINS category (Stable, Potentially unstable, and Unstable). Results No significant longitudinal change in total SINS was observed in the overall cohort. However, patients classified as Stable at baseline demonstrated a significant increase in SINS over time, whereas no significant changes were observed in the Potentially unstable or Unstable groups; 10 of 26 Stable patients (38.5%) transitioned to the Potentially Unstable category by 6 months. Among individual SINS components, posterolateral involvement exhibited the most significant deterioration in the Stable group. Patients who received bone-modifying agents (BMA) had numerically lower posterolateral involvement scores at 6 months than those who did not (P = 0.049); however, this difference was not significant when comparing the change in score from baseline or after adjustment for baseline severity. Conclusions SINS progression occurred predominantly in patients initially classified as Stable, with posterolateral involvement representing the principal contributor to instability progression; a substantial proportion of these patients progressed to a category warranting surgical consultation within 6 months. A possible protective association between BMA administration and posterolateral involvement was observed in an unadjusted comparison but was attenuated after adjustment for baseline severity and should be considered hypothesis-generating. These findings support periodic CT surveillance in patients with initially Stable spinal metastases, given the clinically meaningful rate of instability progression within a short interval.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -142,7 +405,7 @@
     "doi": "10.1186/s43019-026-00360-2",
     "pmid": "43140152",
     "url": "https://doi.org/10.1186/s43019-026-00360-2",
-    "abstract": "Patellar tendinopathy is characterized by neovascularization and nerve ingrowth arising from the peritendinous tissues, specifically the infrapatellar fat pad (IPFP). High-molecular-weight hyaluronic acid (HMW-HA) exhibits anti-angiogenic and anti-inflammatory properties. In this study, we investigated whether peritendinous administration of HMW-HA was associated with changes in pathological neurovascular markers and matrix-related outcomes in a rat model. A patellar tendinopathy model was established in 32 rats via collagenase injection. One week later, rats received a single injection of HMW-HA or phosphate-buffered saline into the IPFP posterior to the patellar tendon. Evaluation at 4 and 12 weeks included histology, semiquantitative IPFP scoring, CGRP immunohistochemistry, triple immunofluorescence (CD31, α-SMA, CGRP), and quantitative real-time polymerase chain reaction (PCR). Histological examination showed fewer vascular profiles and a more organized appearance of collagen fibers in the HA group; these observations were qualitative. Exact Mann-Whitney U testing of the ordinal IPFP scores identified lower cellularity, vascularity, and total scores in the HA group at 12 weeks (all p = 0.029), whereas no score differed significantly at 4 weeks. The number of CGRP-positive cells was lower in the HA group at both time points (p < 0.05). Triple immunofluorescence demonstrated lower percentages of CD31-, alpha-SMA-, and CGRP-positive cells in the HA group at 12 weeks. Transcriptional analysis showed lower Col1a1 and Tnc expression at 4 weeks and higher expression at 12 weeks in the HA group; the tissue-level significance of these time-specific between-group differences remains uncertain. In this exploratory rat study, a single HMW-HA injection into the IPFP was associated with reduced histological markers of angiogenesis and sensory nerve ingrowth, together with differences in matrix-related gene expression at the 4- and 12-week assessments. These hypothesis-generating findings support further investigation of the biological and functional relevance of IPFP-directed HMW-HA administration.",
+    "abstract": "Introduction Patellar tendinopathy is characterized by neovascularization and nerve ingrowth arising from the peritendinous tissues, specifically the infrapatellar fat pad (IPFP). High-molecular-weight hyaluronic acid (HMW-HA) exhibits anti-angiogenic and anti-inflammatory properties. In this study, we investigated whether peritendinous administration of HMW-HA was associated with changes in pathological neurovascular markers and matrix-related outcomes in a rat model. Methods A patellar tendinopathy model was established in 32 rats via collagenase injection. One week later, rats received a single injection of HMW-HA or phosphate-buffered saline into the IPFP posterior to the patellar tendon. Evaluation at 4 and 12 weeks included histology, semiquantitative IPFP scoring, CGRP immunohistochemistry, triple immunofluorescence (CD31, α-SMA, CGRP), and quantitative real-time polymerase chain reaction (PCR). Results Histological examination showed fewer vascular profiles and a more organized appearance of collagen fibers in the HA group; these observations were qualitative. Exact Mann-Whitney U testing of the ordinal IPFP scores identified lower cellularity, vascularity, and total scores in the HA group at 12 weeks (all p = 0.029), whereas no score differed significantly at 4 weeks. The number of CGRP-positive cells was lower in the HA group at both time points (p Conclusions In this exploratory rat study, a single HMW-HA injection into the IPFP was associated with reduced histological markers of angiogenesis and sensory nerve ingrowth, together with differences in matrix-related gene expression at the 4- and 12-week assessments. These hypothesis-generating findings support further investigation of the biological and functional relevance of IPFP-directed HMW-HA administration.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -163,10 +426,9 @@
     "doi": "10.1016/j.jse.2026.11.045",
     "pmid": "43139198",
     "url": "https://doi.org/10.1016/j.jse.2026.11.045",
-    "abstract": "The peer review process serves as the primary gateway control mechanism for scientific publication and dictates how innovations and discoveries are disseminated. During this process, blinded peer reviewers provide publication and editorial recommendations to editors. Understanding the reliability of this process is critical to maintaining journal integrity. The purpose of this study was to determine the reliability of the peer review process within the Journal of Shoulder and Elbow Surgery Family of Journals. This was a retrospective analysis of peer review data from the Journal of Shoulder and Elbow Surgery (JSES) Family of Journals. The study included all submitted manuscripts that underwent peer review by exactly two reviewers. We collected reviewer recommendation (Accept, Revise, Reject), the reviewer rating (0-100 scale as assigned by the editor), and the final editorial disposition decision (Accept, Reject, or Transfer). As most \"revise\" recommendations lead to eventual article acceptance, we analyzed agreement both as a two collapsed category (Reject and Revise/Accept) and as three-categories (Reject, Revise, and Accept). Reviewer ratings were stratified by whether reviewers met the JSES Reviewer Guidelines threshold of 80/100 to qualify for Continuing Medical Education (CME) credit. Overall percent agreement and Cohen's kappa (κ) were calculated to assess reliability. The final analysis included 7,919 manuscripts and 15,838 individual reviewer recommendations. The most common individual recommendation was Revise (n = 7,689, 48.5%) and the most common final editorial disposition was Reject (n = 3,443, 43.5%). Under two-category classification (Reject vs Revise/Accept), reviewers agreed in 57.7% of manuscripts. Agreement decreased to (46.8%) under three category classification. Manuscripts with two reviewers with mean ratings ≥ 80.0 demonstrated greater agreement (50.3%) compared to manuscripts with one reviewer < 80.0 (39.7%, p < 0.001) and both reviewers < 80.0 (40.5%, p = 0.001). In instances where Reject was recommended by only one reviewer, the rejection rate was 54%. This increased to 79.2% when both reviewers recommended Reject, with 18.8% resulting in a Transfer. This retrospective study demonstrates the integrity and overall conservativeness of the peer review process for the JSES Family of Journals. Agreement was more common than disagreement. While disagreement was more common if one reviewer was below the CME threshold, 25% of disagreement appeared to arise from below-threshold review quality, i.e. 75% of disagreement arises from the expected differences of opinion. In the setting of disagreement, rejection was the most common outcome.",
+    "abstract": "Introduction The peer review process serves as the primary gateway control mechanism for scientific publication and dictates how innovations and discoveries are disseminated. During this process, blinded peer reviewers provide publication and editorial recommendations to editors. Understanding the reliability of this process is critical to maintaining journal integrity. The purpose of this study was to determine the reliability of the peer review process within the Journal of Shoulder and Elbow Surgery Family of Journals. Methods This was a retrospective analysis of peer review data from the Journal of Shoulder and Elbow Surgery (JSES) Family of Journals. The study included all submitted manuscripts that underwent peer review by exactly two reviewers. We collected reviewer recommendation (Accept, Revise, Reject), the reviewer rating (0-100 scale as assigned by the editor), and the final editorial disposition decision (Accept, Reject, or Transfer). As most \"revise\" recommendations lead to eventual article acceptance, we analyzed agreement both as a two collapsed category (Reject and Revise/Accept) and as three-categories (Reject, Revise, and Accept). Reviewer ratings were stratified by whether reviewers met the JSES Reviewer Guidelines threshold of 80/100 to qualify for Continuing Medical Education (CME) credit. Overall percent agreement and Cohen's kappa (κ) were calculated to assess reliability. Results The final analysis included 7,919 manuscripts and 15,838 individual reviewer recommendations. The most common individual recommendation was Revise (n = 7,689, 48.5%) and the most common final editorial disposition was Reject (n = 3,443, 43.5%). Under two-category classification (Reject vs Revise/Accept), reviewers agreed in 57.7% of manuscripts. Agreement decreased to (46.8%) under three category classification. Manuscripts with two reviewers with mean ratings ≥ 80.0 demonstrated greater agreement (50.3%) compared to manuscripts with one reviewer Conclusion This retrospective study demonstrates the integrity and overall conservativeness of the peer review process for the JSES Family of Journals. Agreement was more common than disagreement. While disagreement was more common if one reviewer was below the CME threshold, 25% of disagreement appeared to arise from below-threshold review quality, i.e. 75% of disagreement arises from the expected differences of opinion. In the setting of disagreement, rejection was the most common outcome.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "review",
@@ -209,7 +471,6 @@
     "abstract": "Intelligent autonomy of artificial intelligence (AI) is becoming the key factor that changes the future of orthopaedic surgery, moving robotic systems from precision-guided tools to intelligent, self-learning and potentially autonomous surgical assistants. The purpose of this narrative review is to examine how AI, robotics, computer vision, digital twins, augmented reality, smart implants and intelligent rehabilitation can be used to enhance different aspects of orthopaedic care, including arthroplasty, spine, foot and ankle surgery. The novelty of the review is to combine ideas about the importance of surgical intelligence with critical discussion of the existing gap between innovations and clinical practice. Innovative applications have shown significant potential to improve pre-operative planning, optimisation of implant positioning, intraoperative decision making and personalised rehabilitation. The use of digital twins, foundation models and interconnected orthopaedic devices opens the way to predictive and adaptive medicine. However, more technological precision does not mean less complications, better functional results or better cost-effectiveness. There are still some issues regarding interoperability, generalisability, cybersecurity, costs and medical professionalism. Transition to intelligent autonomy requires extensive clinical validation, multicenter trials, standardised outcomes, clear algorithms and surgeon involvement in the process. The key challenge for the future is to prove the long-term effectiveness and economic value of intelligent autonomy. In general, intelligent autonomy becomes the next horizon for the development of orthopaedic surgery.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Review",
       "Journal Article"
     ],
@@ -232,10 +493,9 @@
     "doi": "10.1371/journal.pone.0356154",
     "pmid": "43138210",
     "url": "https://doi.org/10.1371/journal.pone.0356154",
-    "abstract": "This prospective before-and-after study with the contralateral limb as an internal control was designed to quantify the association between hip-rotating manipulation and changes in sacro-knee offset distance (S-KOD) and lower limb alignment parameters in patients with unilateral knee osteoarthritis (KOA). We further compared differences in mechanical and clinical responses between KOA patients with varus and neutral lower limb alignment. A total of 139 patients with unilateral KOA (28 males and 111 females; mean age: 62.6 ± 8.4 years) were enrolled. All patients received standardized hip-rotating manipulation twice a week for 2 weeks, with a total of 6 treatment sessions. The primary outcome indicator was S-KOD. Secondary outcomes included lower limb length (LLL), hip-knee-ankle (HKA) angle, mechanical axis deviation (MAD), lateral proximal femoral angle (LPFA), mechanical lateral distal femoral angle (mLDFA), Visual Analogue Scale (VAS) score, and Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) score. According to pre-treatment HKA values, patients were stratified into the varus alignment group (n = 72) and neutral alignment group (n = 62). The five patients with valgus deformity were not included in the statistical analysis. Statistical analyses were performed using the Wilcoxon signed-rank test with Bonferroni correction (adjusted α = 0.0125). In the overall cohort analysis, the affected-side S-KOD was significantly increased after treatment [35.40 (25.60, 49.60) mm vs. 38.60 (28.20, 49.40) mm; P = 0.004], while the affected-side LLL was significantly shortened [72.30 (69.90, 74.90) cm vs. 71.90 (69.30, 74.70) cm; P = 0.003]. No significant changes were observed in contralateral S-KOD or LLL. Both VAS pain scores [7 (6, 8) vs.4 (3, 5); P 0.05). Subgroup analysis revealed that only affected-side LLL was significantly shortened in the varus group [72.00 (69.27,74.25) cm vs. 71.80 (68.72, 74.10) cm; P = 0.007], whereas only affected-side S-KOD was significantly elevated in the neutral group [35.80 (25.50, 49.70) mm vs. 39.20 (28.50, 49.50) mm; P = 0.010]. Baseline characteristics were well-balanced and comparable between the two subgroups, and no statistically significant difference in the magnitude of clinical symptom improvement was detected between groups (P > 0.05). Hip-rotating manipulation is associated with improved clinical symptoms and altered functional alignment of the pelvic-lower limb chain in patients with unilateral KOA. The short-term therapeutic improvements are observed without significant alterations in bony alignment, indicating that the manipulation exerts its effects primarily through functional mechanical adjustment rather than structural bony correction. The increased S-KOD and shortened LLL on the affected side may reflect a postural transition from pathological compensatory posture to physiological natural posture. This manipulation technique is effective for KOA patients with both varus and neutral alignment, providing quantitative evidence for the holistic clinical concept of \"treating hip disorders to relieve knee pain\".",
+    "abstract": "Objective This prospective before-and-after study with the contralateral limb as an internal control was designed to quantify the association between hip-rotating manipulation and changes in sacro-knee offset distance (S-KOD) and lower limb alignment parameters in patients with unilateral knee osteoarthritis (KOA). We further compared differences in mechanical and clinical responses between KOA patients with varus and neutral lower limb alignment. Methods A total of 139 patients with unilateral KOA (28 males and 111 females; mean age: 62.6 ± 8.4 years) were enrolled. All patients received standardized hip-rotating manipulation twice a week for 2 weeks, with a total of 6 treatment sessions. The primary outcome indicator was S-KOD. Secondary outcomes included lower limb length (LLL), hip-knee-ankle (HKA) angle, mechanical axis deviation (MAD), lateral proximal femoral angle (LPFA), mechanical lateral distal femoral angle (mLDFA), Visual Analogue Scale (VAS) score, and Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) score. According to pre-treatment HKA values, patients were stratified into the varus alignment group (n = 72) and neutral alignment group (n = 62). The five patients with valgus deformity were not included in the statistical analysis. Statistical analyses were performed using the Wilcoxon signed-rank test with Bonferroni correction (adjusted α = 0.0125). Results In the overall cohort analysis, the affected-side S-KOD was significantly increased after treatment [35.40 (25.60, 49.60) mm vs. 38.60 (28.20, 49.40) mm; P = 0.004], while the affected-side LLL was significantly shortened [72.30 (69.90, 74.90) cm vs. 71.90 (69.30, 74.70) cm; P = 0.003]. No significant changes were observed in contralateral S-KOD or LLL. Both VAS pain scores [7 (6, 8) vs.4 (3, 5); P 0.05). Subgroup analysis revealed that only affected-side LLL was significantly shortened in the varus group [72.00 (69.27,74.25) cm vs. 71.80 (68.72, 74.10) cm; P = 0.007], whereas only affected-side S-KOD was significantly elevated in the neutral group [35.80 (25.50, 49.70) mm vs. 39.20 (28.50, 49.50) mm; P = 0.010]. Baseline characteristics were well-balanced and comparable between the two subgroups, and no statistically significant difference in the magnitude of clinical symptom improvement was detected between groups (P > 0.05). Conclusion Hip-rotating manipulation is associated with improved clinical symptoms and altered functional alignment of the pelvic-lower limb chain in patients with unilateral KOA. The short-term therapeutic improvements are observed without significant alterations in bony alignment, indicating that the manipulation exerts its effects primarily through functional mechanical adjustment rather than structural bony correction. The increased S-KOD and shortened LLL on the affected side may reflect a postural transition from pathological compensatory posture to physiological natural posture. This manipulation technique is effective for KOA patients with both varus and neutral alignment, providing quantitative evidence for the holistic clinical concept of \"treating hip disorders to relieve knee pain\".",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -254,10 +514,9 @@
     "doi": "10.1177/19417381261505036",
     "pmid": "43140061",
     "url": "https://doi.org/10.1177/19417381261505036",
-    "abstract": "The primary purpose of this study was to compare the incidence of dermatological illness, and the secondary purpose was to determine the most common anatomic locations for musculoskeletal injury among United States (US) National Team Greco-Roman and Freestyle wrestlers. Dermatological illness incidence would be higher in Greco-Roman than Men's Freestyle wrestlers, and higher in Men's versus Women's Freestyle wrestlers. Musculoskeletal injury locations would differ by wrestling discipline. Mixed-methods design, using epidemiological methods and expert elicitation. Level 3. A total of 113 athletes were observed across 4688 days of training using the US Olympic and Paralympic Committee Injury and Illness Surveillance system. The Sheffield Elicitation Framework (SHELF) determined expert-informed priors and Poisson models with an offset for athlete days (AD). Overall, 10.6% of all wrestlers developed dermatological illnesses (76.4% were recurrent), and 82% resulted in time loss. Greco-Roman and Women's Freestyle wrestlers had higher incidence of dermatological infections compared with Men's Freestyle (3.8 [95% CI: 1.7, 7.6] and 4.2 [1.9, 7.9] illnesses per 1000 AD versus 0.0), 58.8% of which were viral. Using SHELF-informed Bayesian Poisson models, the posterior mean incidence rate ratio for Greco-Roman versus Men's Freestyle was 1.29 (95% credible interval: 0.64-2.35; posterior probability incidence rate ratio >1 = 72.2%), indicating weak-to-moderate evidence of higher skin illness incidence in Greco-Roman wrestlers. A total of 27 athletes reported 52 injuries. Injury rates in Greco-Roman wrestlers were highest in the upper extremity (5.3 per 1000 AD), whereas injury rates for Freestyle wrestlers were greatest for the head/spine/trunk and lower extremity (3.8 and 3.1 per 1000 AD, respectively). Dermatological illness incidence and musculoskeletal injury patterns differed by wrestling discipline and sex. Interventions could include prophylactic use of antiviral, antifungal, and antibacterial agents before training or competition. These findings can inform hygiene protocols that serve to mitigate outbreaks and last-minute withdrawals that can cost medals or team rankings. More broadly, these findings will contribute to safety guidelines and screening protocol refinements and protect athletes across all levels.",
+    "abstract": "Background The primary purpose of this study was to compare the incidence of dermatological illness, and the secondary purpose was to determine the most common anatomic locations for musculoskeletal injury among United States (US) National Team Greco-Roman and Freestyle wrestlers. Hypotheses Dermatological illness incidence would be higher in Greco-Roman than Men's Freestyle wrestlers, and higher in Men's versus Women's Freestyle wrestlers. Musculoskeletal injury locations would differ by wrestling discipline. Study design Mixed-methods design, using epidemiological methods and expert elicitation. Level of evidence Level 3. Methods A total of 113 athletes were observed across 4688 days of training using the US Olympic and Paralympic Committee Injury and Illness Surveillance system. The Sheffield Elicitation Framework (SHELF) determined expert-informed priors and Poisson models with an offset for athlete days (AD). Results Overall, 10.6% of all wrestlers developed dermatological illnesses (76.4% were recurrent), and 82% resulted in time loss. Greco-Roman and Women's Freestyle wrestlers had higher incidence of dermatological infections compared with Men's Freestyle (3.8 [95% CI: 1.7, 7.6] and 4.2 [1.9, 7.9] illnesses per 1000 AD versus 0.0), 58.8% of which were viral. Using SHELF-informed Bayesian Poisson models, the posterior mean incidence rate ratio for Greco-Roman versus Men's Freestyle was 1.29 (95% credible interval: 0.64-2.35; posterior probability incidence rate ratio >1 = 72.2%), indicating weak-to-moderate evidence of higher skin illness incidence in Greco-Roman wrestlers. A total of 27 athletes reported 52 injuries. Injury rates in Greco-Roman wrestlers were highest in the upper extremity (5.3 per 1000 AD), whereas injury rates for Freestyle wrestlers were greatest for the head/spine/trunk and lower extremity (3.8 and 3.1 per 1000 AD, respectively). Conclusion Dermatological illness incidence and musculoskeletal injury patterns differed by wrestling discipline and sex. Interventions could include prophylactic use of antiviral, antifungal, and antibacterial agents before training or competition. Clinical relevance These findings can inform hygiene protocols that serve to mitigate outbreaks and last-minute withdrawals that can cost medals or team rankings. More broadly, these findings will contribute to safety guidelines and screening protocol refinements and protect athletes across all levels.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -356,6 +615,28 @@
     ]
   },
   {
+    "id": "doi:10.1016/j.injury.2026.113956",
+    "title": "Timing and risk factors in staged management of open intercondylar femur fractures: A treatment strategy and decision-making analysis.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Jiang W, Liu H, Zhou F, Wang J, Chen H, Cai L.",
+    "published_date": "2026-12-03",
+    "doi": "10.1016/j.injury.2026.113956",
+    "pmid": "43142939",
+    "url": "https://doi.org/10.1016/j.injury.2026.113956",
+    "abstract": "The management of open intercondylar femur fractures (OIFFs), especially high-energy Gustilo type II/III injuries, demands a nuanced, multi-stage strategy balancing infection risk and functional recovery. This study aims to present a single-center treatment algorithm and analyze critical decision points, particularly the timing and preconditions for converting external fixation (EF) to internal fixation (IF). A retrospective analysis of 100 OIFF patients (2016-2023) was conducted. Patients were managed according to a severity-based pathway: Primary IF for low-energy injuries (Group A, n = 15), staged EF-to-IF conversion for high-energy injuries (Early: ≤2 weeks, Group B, n = 45; Delayed: 3-6 months, Group C, n = 30), and definitive EF for selected patients in whom conversion to internal fixation was considered unsuitable because of injury severity, local soft-tissue conditions, or overall clinical status (Group D, n = 10). We describe outcomes (infection, union, HSS score) along this pathway and, within the staged cohort (Groups B&C, n = 75), analyzed factors associated with post-conversion infection. The overall deep infection rate was 22% (22/100). The distribution highlighted the pathway logic: the primary IF group (A), comprised mainly of Gustilo I fractures (80%), had a low infection rate (7%). Among staged high-energy fractures (B&C), delayed conversion (Group C) was associated with a lower infection rate (17%) compared to early conversion (36%). Functional outcomes were best in Groups A (100% excellent/good HSS) and C (83%). In the staged cohort, a restricted multivariable model showed that unhealed pin tracts (adjusted OR 6.948, 95% CI 1.499-32.194; p = 0.013) and higher log-transformed CRP (adjusted OR 4.642, 95% CI 1.232-17.489; p = 0.023) were associated with increased odds of post-conversion infection, whereas diabetes was not statistically significant after adjustment. Successful management of OIFFs requires a patient-tailored, stepwise approach. For high-energy Gustilo II/III fractures, a staged protocol with deliberate delay before conversion is prudent. The decision to convert should be guided not by a fixed timeline but may be informed by objective indicators of biological readiness, such as normalized systemic inflammation (CRP) and fully healed pin tracts. This framework prioritizes infection control as the cornerstone of functional reconstruction.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1007/s11701-026-04268-7",
     "title": "The learning curve in robotic arthroplasty: a systematic review of 107 studies.",
     "journal": "Journal of Robotic Surgery",
@@ -434,10 +715,9 @@
     "doi": "10.1097/bot.0000000000003324",
     "pmid": "43138551",
     "url": "https://doi.org/10.1097/bot.0000000000003324",
-    "abstract": "To determine whether radiation therapy (XRT) compared to no XRT for heterotopic ossification (HO) prophylaxis was associated with different rates of superficial or deep surgical site infection (SSI) and with reoperation for any reason. Design: A retrospective secondary analysis of the Pragmatic Randomized Trial Evaluating Pre-Operative Alcohol Skin Solutions in Fractured Extremities (PREPARE) trial. Twenty-one Level I and II trauma centers across North America. Adult patients (18+) who underwent acetabular fracture (OTA/AO 62-A/B/C) fixation via a posterior, combined anterior and posterior, or extensile surgical approach were included. Patients were excluded if an isolated anterior approach was utilized, or if acute total hip arthroplasty (THA) was performed at the time of index surgery. The primary outcome was SSI, which included both superficial SSIs within 30 days and deep SSIs within 90 days of surgery. The secondary outcome was unplanned reoperation within 12 months for any reason. Case report forms were reviewed to determine the type of HO prophylaxis administered. Logistic regression controlling for confounders thought to be associated with XRT and the outcomes was performed to assess the association between outcomes measures and type of HO prophylaxis. A total of 100 patients received XRT for HO prophylaxis (36.0%) and 178 patients did not receive XRT (64.0%). Patients receiving XRT had a mean age of 40.4 years (range 19-75 years), with 31 (31.0%) females. Patients who did not receive XRT had a mean age of 40.5 years (range 18-82 years), with 63 (35.4%) females. Baseline demographic characteristics were comparable between the two patient groups. There was no difference in the adjusted models in deep/organ space SSI between patients who received XRT (2.0%) and those who did not (1.1%; p=0.6) or superficial SSI (both 0.0%) within 90 days after surgery. In the XRT group, 3 (3.0%) experienced an unplanned fracture-related reoperation within 12 months after surgery compared to 5 (2.8%) in the group that did not receive XRT (OR 1.1, 95% CI 0.2-5.5; p=0.9). The use of radiation therapy as heterotopic ossification (HO) prophylaxis after acetabular surgery was not significantly associated with increased rates of superficial or deep surgical site infection or reoperation within 90 days or 12 months of surgery. These prospectively collected outcomes may help guide surgeon and patient decision making when considering HO prophylaxis options. III.",
+    "abstract": "Objectives To determine whether radiation therapy (XRT) compared to no XRT for heterotopic ossification (HO) prophylaxis was associated with different rates of superficial or deep surgical site infection (SSI) and with reoperation for any reason. Methods Design: A retrospective secondary analysis of the Pragmatic Randomized Trial Evaluating Pre-Operative Alcohol Skin Solutions in Fractured Extremities (PREPARE) trial. Setting Twenty-one Level I and II trauma centers across North America. Patient selection criteria Adult patients (18+) who underwent acetabular fracture (OTA/AO 62-A/B/C) fixation via a posterior, combined anterior and posterior, or extensile surgical approach were included. Patients were excluded if an isolated anterior approach was utilized, or if acute total hip arthroplasty (THA) was performed at the time of index surgery. Outcome measure and comparisons The primary outcome was SSI, which included both superficial SSIs within 30 days and deep SSIs within 90 days of surgery. The secondary outcome was unplanned reoperation within 12 months for any reason. Case report forms were reviewed to determine the type of HO prophylaxis administered. Logistic regression controlling for confounders thought to be associated with XRT and the outcomes was performed to assess the association between outcomes measures and type of HO prophylaxis. Results A total of 100 patients received XRT for HO prophylaxis (36.0%) and 178 patients did not receive XRT (64.0%). Patients receiving XRT had a mean age of 40.4 years (range 19-75 years), with 31 (31.0%) females. Patients who did not receive XRT had a mean age of 40.5 years (range 18-82 years), with 63 (35.4%) females. Baseline demographic characteristics were comparable between the two patient groups. There was no difference in the adjusted models in deep/organ space SSI between patients who received XRT (2.0%) and those who did not (1.1%; p=0.6) or superficial SSI (both 0.0%) within 90 days after surgery. In the XRT group, 3 (3.0%) experienced an unplanned fracture-related reoperation within 12 months after surgery compared to 5 (2.8%) in the group that did not receive XRT (OR 1.1, 95% CI 0.2-5.5; p=0.9). Conclusion The use of radiation therapy as heterotopic ossification (HO) prophylaxis after acetabular surgery was not significantly associated with increased rates of superficial or deep surgical site infection or reoperation within 90 days or 12 months of surgery. These prospectively collected outcomes may help guide surgeon and patient decision making when considering HO prophylaxis options. Level of evidence III.",
     "open_access": false,
     "publication_types": [
-      "IM",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -719,6 +999,28 @@
     "open_access": true,
     "publication_types": [
       "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.injury.2026.113948",
+    "title": "Epidemiological, clinical, and psychosocial characteristics of traumatic flexor tendon injuries: A retrospective series of 473 patients in Turkey.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Bilgin MN, Baykal T, Bilgin M.",
+    "published_date": "2026-12-03",
+    "doi": "10.1016/j.injury.2026.113948",
+    "pmid": "43142940",
+    "url": "https://doi.org/10.1016/j.injury.2026.113948",
+    "abstract": "Traumatic flexor tendon injuries result not only in functional impairment but also in psychological consequences such as depression, anxiety, and compromised self-esteem. This study aimed to evaluate the epidemiological, clinical, and psychosocial aspects of flexor tendon injuries in a large patient series. A total of 473 patients who presented to the hand rehabilitation outpatient clinic following flexor tendon repair between 2014 and 2021 were retrospectively reviewed. Demographic data, injury mechanisms, zone distribution, concomitant injuries, injury severity (Modified Hand Injury Severity Score [MHISS]), complications, and psychosocial parameters - including the Beck Depression Inventory (BDI), Beck Anxiety Inventory (BAI), Social Appearance Anxiety Scale (SAAS), and Rosenberg Self-Esteem Scale (RSES) - were recorded. The majority of patients were male (79.7%), with a mean age of 37.4 ± 15.1 years. Injuries were most commonly caused by sharp objects (71.2%) and predominantly involved the dominant hand (52.6%). Zone II (34.2%) and Zone V (28.7%) were the most frequently affected regions. Digital nerve injury was the most common concomitant lesion (24.5%). The mean MHISS was 55.6 ± 42.2. Table 1 presents the demographic and injury characteristics of patients. Complications included adhesion formation (11.4%), tendon rupture (6.1%), and complex regional pain syndrome (CRPS) (3.0%). Higher MHISS scores were significantly and positively correlated with depression (r = 0.34), anxiety (r = 0.29), and social appearance anxiety (r = 0.27) (p < 0.05). Flexor tendon injuries are serious traumatic events affecting predominantly young, working-age individuals, and are associated with considerable psychosocial sequelae, including depression, anxiety, and social appearance anxiety, in addition to functional deficits. The findings of this study underscore the importance of recognizing the psychological burden in this patient population. Accordingly, the treatment approach should extend beyond surgical repair and rehabilitation to encompass comprehensive psychosocial assessment and support.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -2037,6 +2339,28 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1002/msc.70321",
+    "title": "Performance of Lower Limb Scale: Development and Rasch Analysis of an Objective Measure to Assess Unilateral Lower Limb Physical Function.",
+    "journal": "Musculoskeletal Care",
+    "journal_list": "A",
+    "authors": "Pierobon A, Taylor W, Siegert R, Bennell K, Allen K, Whittaker JL, Pearson J, Norton M, Clark J, Tay HA, Schiphof D, Darlow B.",
+    "published_date": "2026-12-01",
+    "doi": "10.1002/msc.70321",
+    "pmid": "43142265",
+    "url": "https://doi.org/10.1002/msc.70321",
+    "abstract": "Develop and evaluate the initial measurement properties of a multi-activity hierarchical performance-based outcome measure (PBOM) to assess unilateral lower limb physical function. Following COnsensus-based Standards for the selection of health Measurement INstruments (COSMIN) guidelines, the 24-item preliminary Performance Of Lower Limb Scale (POLLS) was developed from the results of a scoping review, end-user input, and a discrete choice experiment. The preliminary POLLS was tested in a cross-sectional study including people with diverse lower limb physical function. Rasch methodology was used to reduce items and assess structural validity (model fit and dimensionality), internal consistency (person separation index), item fit and item difficulty, and differential item functioning (DIF). A priori hypotheses assessed construct validity. The final POLLS was assessed for floor and ceiling effects. One hundred and one participants provided 201 lower limb assessments. Rasch modelling took three steps: the removal of eight items and creation of six subtests resulted in good model fit and unidimensionality. Internal consistency was excellent (0.92). DIF was observed for height in women. Construct validity was supported by confirmation of all hypotheses. No floor (4%) or ceiling effects (9%) were detected. The final POLLS comprises 16 pass/fail items, hierarchically ordered, and total score ranges from 0 (lowest function) to 16 (highest function). Preliminary evidence suggests that the POLLS is a valid and internally consistent PBOM for assessing unilateral lower limb physical function in clinical practice and research across a wide range of functional levels. Future studies should focus on assessing longitudinal measurement properties.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1002/micr.70349",
     "title": "Pedicled Radial Artery Perforator Flaps for Reconstruction of the Upper Limb: A Systematic Review and Meta-Analysis of Single-Arm Studies.",
     "journal": "Microsurgery",
@@ -2686,6 +3010,29 @@
       "Journal Article"
     ],
     "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1002/msc.70313",
+    "title": "Injection Therapies for Achilles Tendinopathy and Related Achilles Tendon Disorders: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+    "journal": "Musculoskeletal Care",
+    "journal_list": "A",
+    "authors": "Moftakhari-Hajimirzaei S, Najafi S, Rezasoltani Z, Ebrahimpour A, Hatam S, Bagherzadeh-Cham M.",
+    "published_date": "2026-12-01",
+    "doi": "10.1002/msc.70313",
+    "pmid": "43142266",
+    "url": "https://doi.org/10.1002/msc.70313",
+    "abstract": "Evidence on injection therapies for Achilles tendon disorders remains inconsistent. This systematic review evaluates and compares the efficacy of different injection therapies for Achilles tendon disorders. Randomised controlled trials of injection therapies in adults with Achilles tendinopathy, rupture, or paratenonitis were systematically reviewed. PubMed, Embase, Scopus, Web of Science, and the Cochrane Library were searched through November 10, 2025. We assessed the risk of bias using the RoB 2 tool. Random-effects meta-analyses were performed for short-term (≤ 1 month), mid-term (≤ 3 months), and long-term (> 3 months) outcomes. Thirty-two articles involving 1566 patients were included; 17 contributed to the meta-analyses. Most evaluated Achilles tendinopathy, whereas studies of rupture and paratenonitis were few and unsuitable for quantitative synthesis. For Achilles tendinopathy, therapeutic injections were associated with reduced pain versus placebo at mid-term follow-up (MD -1.06, 95% CI -2.01 to -0.10; p = 0.03; low certainty). PRP showed no significant differences in pain or function versus active or sham controls at any follow-up. At long-term follow-up, PRP was associated with reduced tendon thickness versus placebo, but not with active treatment. Polidocanol showed no significant reduction in pain (p = 0.13). Heterogeneity was substantial across meta-analyses (I2 > 80%), and the overall certainty of evidence ranged from low to very low. Therapeutic injections may reduce mid-term pain, but the responsible modality remains uncertain. PRP may reduce tendon thickness versus sham treatment at long-term follow-up; however, no significant benefits in pain or function were demonstrated. Given the low certainty and substantial heterogeneity, these findings should be interpreted cautiously.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
     "categories": [
       "Other / Unclassified"
     ],
@@ -5313,6 +5660,28 @@
     ]
   },
   {
+    "id": "doi:10.1016/j.injury.2026.113938",
+    "title": "Scooter-related trauma: Age differences, fracture patterns, and hospital payment burden.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Salman SG, Phadke RA, Anand KK, Dawson JR.",
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.injury.2026.113938",
+    "pmid": "43142941",
+    "url": "https://doi.org/10.1016/j.injury.2026.113938",
+    "abstract": "Scooter injuries span different age groups and mechanisms, but trauma-center burden varies by device. We assessed age, injury patterns, and estimated inpatient payments. This retrospective cohort used 2017-2024 National Trauma Data Bank (NTDB) records. External-cause codes identified kick-scooter rider falls, other-mechanism kick-scooter injuries, and standing electric-scooter or micro-mobility injuries; skateboards and longboards were not included. Age comparisons used 2021-2024, when all codes were available. Outcomes included fractures, traumatic brain injury (TBI), admission, and Medicare-allowed inpatient payments (the US federal insurer's allowed amount, not total cost) estimated in 2024 US dollars with a random principal diagnosis. Among 9369,420 NTDB admissions, 20,647 scooter-related encounters were identified; 11,058 (53.6%) involved the electric scooter or micro-mobility category. Patients in this category were older than those with kick-scooter rider falls (median 31 vs 11 years; Hodges-Lehmann difference, 15 years; 95% CI, 14-15; P < .001). Overall, 16,541 patients (80.1%) sustained fractures, 5703 (27.6%) sustained TBI, and 15,829 (76.7%) were admitted. Median age in other-mechanism kick-scooter injuries increased 2.80 years annually (95% CI, 1.90-3.71; Holm-adjusted P < .001). Upper-extremity fractures predominated in kick-scooter rider falls (48.0% of fracture cases) and electric scooter or micro-mobility injuries (36.0%). The median estimated Medicare-allowed payment was $14,518 per admitted encounter (interquartile range, $9340-18,298). Payments totaled $275.7 million ($255.3-287.7 million across the assumptions we tested), including $77.3 million in 2024. Recorded encounters rose from 655 (2017) to 5666 (2024); prespecified tests did not establish significant encounter-rate or payment trends after multiplicity correction. Scooter-related trauma spans predominantly pediatric kick-scooter rider falls and older micro-mobility patients, with substantial orthopedic and neurologic injury and illustrative inpatient payment burden. This category includes other conveyances. Age- and code-specific surveillance may inform prevention and trauma-service planning.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.70352/scrj.cr.26-0398",
     "title": "Ruptured Deep Femoral Artery Aneurysm with Pathological Features of Segmental Arterial Mediolysis.",
     "journal": "Surgical Case Reports",
@@ -5780,6 +6149,49 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.artd.2026.102209",
+    "title": "When Culture-Negative Prosthetic Joint Infection is Not Aseptic Loosening: An Unusual Presentation of Tropheryma whipplei Infection.",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Khalefa MA, Adkins J, Hearn P, Kent M, Gallagher K.",
+    "published_date": "2026-11-26",
+    "doi": "10.1016/j.artd.2026.102209",
+    "pmid": "43143750",
+    "url": "https://doi.org/10.1016/j.artd.2026.102209",
+    "abstract": "Whipple's disease, is a bacterial infection caused by Tropheryma whipplei, rarely presents as an isolated, culture-negative prosthetic joint infection (PJI), making diagnosis challenging and often delayed. We describe a 73-year-old man with a 12-month history of progressive left hip pain and unexplained weight loss following total hip replacement. Standard synovial fluid cultures were negative. Definitive diagnosis of PJI due to T. whipplei was achieved via 16S ribosomal ribonucleic acid polymerase chain reaction (rRNA PCR)testing of a preoperative hip aspirate. Systemic work-up showed no gastrointestinal or central nervous system involvement. The patient underwent successful single-stage revision total hip arthroplasty, followed by intravenous ceftriaxone and oral co-trimoxazole, with no recurrence to date. This case highlights the value of molecular diagnostics and multidisciplinary collaboration in diagnosing rare culture-negative PJI.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.artd.2026.102224",
+    "title": "Use of Custom-Made Monoarticulating Total Femur Spacer for Simultaneous Hip Periprosthetic Joint Infection and Ipsilateral Distal Femur Fracture-Related Infection.",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Vujacic M, Cucakovic F, Bogosavljevic N, Zekic B, Dimitrijevic M, Bascarevic Z, Stevanovic V.",
+    "published_date": "2026-11-26",
+    "doi": "10.1016/j.artd.2026.102224",
+    "pmid": "43143801",
+    "url": "https://doi.org/10.1016/j.artd.2026.102224",
+    "abstract": "Simultaneous hip periprosthetic joint infection and ipsilateral distal femur fracture-related infection is a rare and challenging limb-salvage problem, particularly when associated with severe bone loss, deformity, knee stiffness, and soft-tissue compromise. Because no commercially available premade spacer is designed for staged total femur reconstruction, spacer fabrication must be individualized. This article describes the rationale and operative technique for constructing an antibiotic-loaded monoarticulating total femur spacer using a cemented revision calcar stem, Küntscher nail endoskeleton, molded distal femoral spacer component, constrained acetabular liner, and tibial intramedullary anchorage. The construct is intended to maintain limb length, preserve soft-tissue tension, provide local antibiotic delivery, and achieve stable distal support when temporary knee articulation is unsafe.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "PMC:PMC13796356",
     "title": "Uni-portal non-coaxial spinal endoscopic surgery (UNSES) for resection of a schwannoma in the C1-C2 foraminal region: experience in endoscopic resection and a case report",
     "journal": "Frontiers in Surgery",
@@ -6126,6 +6538,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.artd.2026.102201",
+    "title": "Extensor Mechanism Reconstruction in Periprosthetic Knee Infection: Clinical and Functional Outcomes in a Salvage Setting.",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Di Gennaro D, Ascione T, Levita DM, Festa E, Rosito S, Marasco L, Balato G.",
+    "published_date": "2026-11-26",
+    "doi": "10.1016/j.artd.2026.102201",
+    "pmid": "43143692",
+    "url": "https://doi.org/10.1016/j.artd.2026.102201",
+    "abstract": "Periprosthetic joint infection (PJI) of the knee associated with extensor mechanism injury is a rare but severe condition that often leads to the use of static spacers or knee arthrodesis. Although extensor mechanism reconstruction during two-stage revision has been described, evidence regarding its feasibility during the first-stage procedure remains limited. This study aimed to assess the feasibility and safety of extensor mechanism reconstruction combined with articulating spacer implantation in patients with knee PJI and concomitant patellar tendon disruption, and to describe infection-related, mechanical, and functional outcomes. We conducted a retrospective case series of patients treated between January 2023 and January 2024 for chronic knee PJI associated with patellar tendon rupture. Seventeen patients underwent articulating spacer implantation combined with extensor mechanism reconstruction using a synthetic graft. Infection was diagnosed according to the 2018 ICM. We assessed outcomes using the KSS, WOMAC, EQ-5D-5L, VAS, and extensor lag. Infection eradication and mechanical failure were recorded. Infection recurrence occurred in five patients. Among the remaining twelve patients, seven retained the articulating spacer. No mechanical failures of the reconstruction were observed. Significant improvements were found in KSS, WOMAC, EQ-5D-5L and extensor lag. The number of previous surgical procedures was the only factor associated with treatment failure. Extensor mechanism reconstruction combined with articulating spacer implantation may represent a feasible salvage strategy in patients with knee PJI and patellar tendon rupture, allowing active knee extension and functional recovery. These findings should be interpreted as a feasibility analysis in a selected population. Larger multicenter studies are needed to confirm these findings and define prognostic factors.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.bone.2026.118180",
     "title": "Epithelial Gsα deficiency disrupts ameloblast differentiation and enamel formation.",
     "journal": "BONE",
@@ -6433,7 +6866,7 @@
   },
   {
     "id": "doi:10.1016/j.joca.2026.11.012",
-    "title": "Prevalence and Characteristics of Co-existing Greater Trochanteric Pain Syndrome in People with Hip Osteoarthritis.",
+    "title": "Prevalence and characteristics of Co-existing greater trochanteric pain syndrome in people with hip osteoarthritis.",
     "journal": "Osteoarthritis and Cartilage",
     "journal_list": "A",
     "authors": "Kinsella R, Semciw AI, Spelman T, Stoney J, Choong PFM, Dowsey MM.",
@@ -7059,6 +7492,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1177/23259671261451211",
+    "title": "Anatomic Factors Associated With Patellar Osteochondral Allograft Matching.",
+    "journal": "Orthopaedic Journal of Sports Medicine",
+    "journal_list": "A",
+    "authors": "Credille K, Huddleston H, Cregar W, Trasolini N, Inoue N, Cole BJ, Yanke AB.",
+    "published_date": "2026-11-25",
+    "doi": "10.1177/23259671261451211",
+    "pmid": "43140881",
+    "url": "https://doi.org/10.1177/23259671261451211",
+    "abstract": "Patellar osteochondral allograft transplantation (OCA) sizing is currently based on tibial width. To investigate how differences in recipient-donor anatomic variables influence patellar OCA articular surface incongruity and step-off. Descriptive laboratory study. In silico point-cloud models were generated from computed tomography images of 16 patellar specimens. Virtual donor allografts were implanted in virtual defects (diameter of 18 or 22.5 mm) on medial, central, and lateral articular surfaces. Articular surface incongruity and step-off of the virtual implants were calculated using previously validated computational methodology. The role of anatomic factors was assessed using stepwise linear regression. No anatomic variables significantly (coefficient >0.01; P < .05) altered articular surface incongruity for 18-mm defects. Articular surface incongruity for lateral 22.5 mm defects was affected by cartilage width, lateral facet width, and lateral facet width percent (defined as lateral facet width divided by patellar osseous width). For lateral 22.5-mm defects, differences in lateral facet width, cartilage width, lateral facet width percent, and tibial width were associated with step-off. For 22.5-mm medial defects, differences in medial facet width, cartilage width, and medial width facet percent (defined as medial facet width divided by patellar osseous width) were significantly associated with step-off. For 18-mm medial defects, differences in tibial width demonstrated a significant effect on step-off. For both 18 and 22.5-mm central defects, differences in tibial width were significantly correlated with step-off. In assessing anatomic variable relationships, there was no significant correlation between lateral facet width or percent width with tibial width. For larger noncentral defects, articular step-off was strongly influenced by size mismatch in the coronal plane and surrogates for facet morphology, including differences in medial/lateral facet width, cartilage width, and medial/lateral facet width percent. Tibial width, the current standard for allograft matching, only moderately influenced step-off for central, smaller medial, and larger lateral lesions. Direct measurements of coronal patellar size, such as cartilage width, should be incorporated into allograft matching. Medial and lateral facet width percentage should also be considered for larger medial and lateral lesions, respectively, as these measurements are associated with articular step-off. Furthermore, these measurements do not directly correlate with patellar size or tibial width and, therefore, may provide additional information, especially in the setting of patellar dysplasia.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1371/journal.pone.0363554",
     "title": "\"Mind or machine?\": Study protocol for a mixed-methods study evaluating the effectiveness and lived experience of active versus passive prophylaxis in older hip fracture patients.",
     "journal": "PLOS ONE",
@@ -7138,6 +7592,27 @@
     "open_access": true,
     "publication_types": [
       "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jot.2026.101259",
+    "title": "The PIEZO1-FN1-CD44 axis mediates mechanical force-driven mechano-immune crosstalk and nucleus pulposus remodeling in lumbar disc herniation.",
+    "journal": "Journal of Orthopaedic Translation",
+    "journal_list": "A",
+    "authors": "Chen F, Chen S, Peng F, Zhang H, Du Y, Li J, Cui Z, Gu G, Xu X, Li T, Xi Y.",
+    "published_date": "2026-11-24",
+    "doi": "10.1016/j.jot.2026.101259",
+    "pmid": "43141191",
+    "url": "https://doi.org/10.1016/j.jot.2026.101259",
+    "abstract": "Spontaneous resorption of herniated nucleus pulposus represents the core natural outcome underlying the benefits of conservative treatment for lumbar disc herniation (LDH), yet its molecular mechanism has long remained elusive. Traditional theories attribute NP resorption to passive physical degeneration and ignore the active crosstalk between mechanical signals and immune responses governing this process. This study aimed to investigate the mechanistic pathway linking pathological mechanical loading to macrophage-associated inflammatory remodeling of NP tissue and to delineate the regulatory mechanisms involved in NP remodeling during LDH. Human LDH disc specimens stratified by Pfirrmann grades II-V were subjected to single-cell RNA sequencing (scRNA-seq) and proteomic profiling for intercellular communication and differential molecule screening. Multiple in vivo rodent models, including mouse caudal compression, mouse annulus fibrosus puncture and their combination, together with a rat autologous NP transplantation model, were established and assessed via MRI, histological staining and western blot. A series of in vitro functional assays were performed, including NP cell compressive loading, PIEZO1 pharmacological/genetic intervention, dual-luciferase reporter assay, ChIP-qPCR, macrophage-NP cell co-culture, flow cytometry, immunofluorescence and cell adhesion tests. Bioinformatic analyses including transcription factor binding site prediction, KEGG/GO/GSEA enrichment and protein-protein interaction network construction were applied to map the signalling cascade. Single-cell RNA sequencing identified FN1-CD44 as a prominent ligand-receptor signaling axis mediating functional crosstalk between homeostatic NP cells and M1 macrophages. FN1-CD44 signaling was associated with enhanced macrophage inflammatory responses, including TNF-α and IL-1β expression, and with subsequent NPC apoptosis and extracellular matrix degradation. Silencing FN1 in NPCs or CD44 in macrophages markedly attenuated these effects. Compressive stress increased PIEZO1 and FN1 expression in NPCs. Mechanistically, PIEZO1 activation reduced YAP1 phosphorylation and promoted its nuclear localization, while YAP1 and TEAD1 cooperatively regulated FN1 transcription, as supported by loss-of-function experiments, dual-luciferase reporter assays, and ChIP-qPCR. Together, these findings support a PIEZO1-YAP1/TEAD1-FN1-CD44 mechano-immune regulatory axis linking mechanical stimulation to macrophage-associated inflammatory remodeling of NP tissue. Pathological mechanical loading activates the PIEZO1-YAP1/TEAD1-FN1-CD44 mechano-immune regulatory axis in nucleus pulposus cells, promoting FN1-CD44-dependent functional crosstalk with M1 macrophages and subsequent inflammatory NP tissue remodeling. This mechano-immune signaling axis links mechanical stimulation to macrophage-associated inflammatory responses and provides a potential molecular basis for NP remodeling during lumbar disc herniation. Current conservative treatments for lumbar disc herniation (LDH) primarily focus on symptom relief and inflammation control, while the mechanisms regulating endogenous NP tissue clearance remain poorly understood. Our study identifies the PIEZO1-FN1-CD44 mechano-immune axis as a potential regulatory pathway linking mechanical microenvironmental changes to macrophage-mediated NP remodeling during spontaneous resorption. This finding provides a new conceptual framework for understanding why some herniated discs undergo endogenous regression and highlights the therapeutic potential of targeting mechano-immune interactions to modulate endogenous NP tissue remodeling. The identification of this mechano-immune axis provides potential molecular targets for developing precision interventions, such as locally controlled pathway modulators, to modulate macrophage-associated NP remodeling while maintaining tissue homeostasis. Thus, our findings establish PIEZO1-FN1-CD44 as a potential therapeutic axis warranting further preclinical investigation for the treatment of selected LDH patients.",
+    "open_access": false,
+    "publication_types": [
       "Journal Article"
     ],
     "paper_type": "original",
@@ -7340,6 +7815,28 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1186/s13018-026-07379-x",
+    "title": "Influence of the percutaneous myofasciotomy on the gait of patients with hereditary spastic paraplegia: a retrospective cohort study.",
+    "journal": "Journal of Orthopaedic Surgery and Research",
+    "journal_list": "A",
+    "authors": "Zimmermann R, Herzig N, Bauer C, Poschmann M, Mall V, Jung NH.",
+    "published_date": "2026-11-24",
+    "doi": "10.1186/s13018-026-07379-x",
+    "pmid": "43143563",
+    "url": "https://doi.org/10.1186/s13018-026-07379-x",
+    "abstract": "Hereditary spastic paraplegia (HSP) is a genetically heterogeneous group of neurodegenerative disorders that lead to gait impairments, such as reduced foot lift or diminished range of motion, caused mainly by weakness and spasticity (uncontrolled, excessive muscle tension or stiffness) of the lower limbs. Percutaneous myofasciotomy (pMF) is a surgical intervention in which the shortened muscle fascia is lengthened to increase the range of motion of the respective joints. Studies in patients with cerebral palsy have demonstrated improvements in gait and passive range of motion after pMF. However, there is a lack of evidence about the efficacy of pMF in patients with HSP. This study aimed to assess the impact of pMF on gait in patients with HSP one year after surgery. Gait data from 12 patients (f: 6, m: 6) with HSP, with a mean age of 47.3 ± 12.2 years, were retrospectively evaluated. Gait analysis was performed before (T0) and one year after (T1) pMF. Differences in the Gait Profile Score (GPS), kinematic gait data and gait-related functions (muscle strength, passive range of motion, spasticity) were statistically analysed (pre versus post, no control group). The clinical examination after pMF showed a significantly better passive range of motion in the ankle, hamstrings, and hip adductors. The GPS did not change between T0 and T1 (13.07 ± 3.90° → 11.75 ± 1.68°, p-value: 0.172). Depending on the underlying clinical impairment and the muscles treated (calf or hamstring musculature), improvements were observed either in ankle or knee kinematics at initial ground contact and at the end of the stance phase. Muscle strength and spasticity did not change significantly. Our study provides initial evidence of the impact of pMF in patients with HSP. However, one year after surgery, pMF had no significant effect on the overall deviation of the gait pattern from normative patterns. Nevertheless, it could lead to functional improvements related to the specific underlying impairment, such as an ankle equinus gait or shortened hamstring muscles, thereby improving the gait pattern in patients with HSP.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1177/03635465261494245",
     "title": "Increased Lateral to Medial Posterior Tibial Slope Differential Is Associated With Increased Revision Risk After Acute ACL Reconstruction.",
     "journal": "The American Journal of Sports Medicine",
@@ -7374,6 +7871,27 @@
     "open_access": true,
     "publication_types": [
       "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/23259671261497126",
+    "title": "Healing of Ramp Lesions Repaired During Anterior Cruciate Ligament Reconstruction Is Associated With Reduced Degeneration of the Medial Meniscus Posterior Horn on T2 Mapping.",
+    "journal": "Orthopaedic Journal of Sports Medicine",
+    "journal_list": "A",
+    "authors": "Omae H, Yanagisawa S, Hagiwara K, Ohmori Y, Khaltar B, Kimura M, Chikuda H.",
+    "published_date": "2026-11-24",
+    "doi": "10.1177/23259671261497126",
+    "pmid": "43140831",
+    "url": "https://doi.org/10.1177/23259671261497126",
+    "abstract": "The effect of repairing ramp lesions accompanying anterior cruciate ligament (ACL) injury on the medial meniscus posterior horn (MMPH) remains unclear. To clarify the relationships among the presence of a ramp lesion, time elapsed since injury, healing status, and quality of MMPH. Cohort study; Level of evidence, 3. This study included patients who underwent ACL reconstruction performed by 3 board-certified orthopaedic surgeons between January 2022 and December 2023. Patients with concomitant ligament injuries other than grade 1 or 2 medial collateral ligament injuries, prior ligament reconstruction or meniscal surgery, and ACL reconstruction ≥6 months after injury were excluded. T2 relaxation time (T2RT) of MMPH was calculated using preoperative 1.5-T magnetic resonance imaging (MRI) T2 mapping. Side-to-side difference (SSD) in anterior tibial translation was assessed using a Telos stress device. Pivot-shift test, Lysholm score, Tegner activity scale, and International Knee Documentation Committee (IKDC) score were compared among the ramp group, MMPH tear group (other than ramp lesion), and no-MMPH tear group. Ramp lesions were identified through intraoperative transcondylar observation. In the ramp group, healed and unhealed subgroups were compared 2 years postoperatively. In total, 124 knees were classified into the ramp (n = 32), MMPH tear (n = 21), and no-MMPH tear groups (n = 71). No significant differences were detected in demographic and clinical variables and T2RT among the 3 groups. Both the healed (79.7 ± 46.8 to 41.2 ± 16.6 ms; P < .001) and unhealed (87.3 ± 33.9 to 65.6 ± 25.3 ms; P < .032) subgroups showed decreases in T2RT from pre- to postoperation, with a significantly shorter T2RT in the healed subgroup postsurgery (P = .016). The healed subgroup showed a significantly shorter duration from onset to surgery (8.3 ± 4.3 vs 13.0 ± 12.7 weeks; P = .042), smaller SSD (1.8 ± 1.6 vs 3.7 ± 3.9 mm; P < .001), lower residual pivot-shift test positivity (0 vs 33.3%; P = .030), and greater IKDC score (87.9 ± 6.5 vs 82.4 ± 10.7 points; P = .009) than the unhealed subgroup. Healing of ramp lesion after repair was associated with reduced MMPH degeneration, as reflected by a shorter postoperative T2RT and better clinical outcomes. Shorter interval between injury and surgery was associated with superior ramp lesion healing.",
+    "open_access": false,
+    "publication_types": [
       "Journal Article"
     ],
     "paper_type": "original",
@@ -7850,6 +8368,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1177/23259671261489974",
+    "title": "Rethinking Little League Elbow: Are Radiographs Missing the Real Injury?",
+    "journal": "Orthopaedic Journal of Sports Medicine",
+    "journal_list": "A",
+    "authors": "Lampe K, Van Pelt R, McGinley J, Wyatt C, Miller S, Ellis H, Wilson P, Jones J.",
+    "published_date": "2026-11-23",
+    "doi": "10.1177/23259671261489974",
+    "pmid": "43140874",
+    "url": "https://doi.org/10.1177/23259671261489974",
+    "abstract": "Medial elbow pain is a common complaint in youth baseball players. In the setting of normal radiographs, skeletally immature athletes are often diagnosed with medial epicondylar apophysitis (Little League Elbow). However, recent studies suggest that subapophyseal avulsions of the ulnar collateral ligament (UCL) may be frequently present in this population. Ultrasound, which can offer higher resolution than magnetic resonance imaging for small superficial structures, can visualize subapophyseal avulsions. To assess the diagnostic accuracy of radiographs compared with ultrasound for medial epicondylar subapophyseal avulsions in skeletally immature baseball players with medial elbow pain. Cohort study (Diagnosis); Level of evidence, 3. A diagnostic accuracy comparison study was performed on skeletally immature baseball players presenting with medial epicondylar elbow pain from December 1, 2020, to April 23, 2025, who received both radiographs (minimal anteroposterior/lateral views) and medial elbow ultrasound. Radiographs were interpreted by pediatric and/or musculoskeletal radiologists. Ultrasound scans were interpreted by a single physician fellowship trained in musculoskeletal ultrasound. Interpreters were blinded to one another's results. Athlete and injury-related characteristics were collected and analyzed against the presence of avulsion on ultrasound using chi-square test. Agreement between ultrasound and radiographs was found using Cohen kappa (k). Radiographic sensitivity, specificity, positive predictive value (PPV), and negative predictive value (NPV) for subapophyseal avulsions were calculated. A total of 50 male patients (aged 8-16 years) were included in the analysis. Patients presented at a mean age of 12.55 ± 1.57 with 78% Non-Hispanic/Latino and 92% White. Of the total, 39 (78%) patients had a subapophyseal osseocartilaginous, cartilaginous, or periosteal avulsion of UCL origin present on ultrasound, with 28 (72%) being radiographically normal. There was poor agreement between radiographs and ultrasound avulsion detection (k = 0.147; P = .046). The sensitivity of radiographic avulsion diagnosis was 28%, and the specificity was 100%, PPV was 100%, and NPV was 28%. Radiographs demonstrate poor sensitivity, NPV, and low agreement with ultrasound for the diagnosis of medial epicondylar subapophyseal avulsions of the UCL in skeletally immature baseball players. This information suggests that many athletes with Little League Elbow symptoms have radiographically silent subapophyseal avulsions. Providers should consider using ultrasound as a diagnostic tool for skeletally immature athletes with elbow pain.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jse.2026.11.051",
     "title": "Remplissage for All? A Cost-Threshold Analysis of Adjunctive Remplissage by Glenoid Track Status.",
     "journal": "Journal of Shoulder and Elbow Surgery",
@@ -7948,6 +8487,27 @@
     "pmid": "43072158",
     "url": "https://doi.org/10.1016/j.knee.2026.104688",
     "abstract": "Background In mechanically aligned total knee arthroplasty (MA-TKA), postoperative coronal laxity has been reported to correlate with the severity of preoperative varus deformity. Whether kinematically aligned TKA (KA-TKA) modifies this relationship remains unknown. This study aimed to compare postoperative coronal laxity between MA-TKA and KA-TKA using longitudinal stress radiography, and to determine whether the association between the preoperative hip-knee-ankle angle (HKA) and postoperative coronal laxity differs between the two alignment strategies. Methods Patients who underwent primary TKA for osteoarthritis were divided into an MA-TKA group, in which a bi-cruciate stabilized implant was used, and a KA-TKA group, in which a medial stabilized implant was used. Propensity score matching based on age, sex, body mass index, and preoperative HKA yielded 31 knees per group. Varus and valgus stress radiographs were obtained in full extension using a Telos device at 2 weeks, 3 months, 6 months, and 1 year postoperatively. Spearman's rank correlation coefficients (ρ) between the preoperative HKA and postoperative stress angles were calculated separately for each group, and radiographic alignment parameters were compared between groups. Results In the MA-TKA group, significant negative correlations were observed between the preoperative HKA and postoperative stress varus angles at all time points (ρ = -0.655 to -0.395, all p 0.05). The between-group differences in correlation coefficients were significant at 2 weeks, 3 months, and 6 months (Fisher's r-to-z transformation, all p Conclusion Preoperative alignment was associated with postoperative stress varus angles throughout the first postoperative year after MA-TKA, whereas no statistically significant association was detected after KA-TKA. Between-group differences in correlation coefficients were statistically significant at 2 weeks, 3 months, and 6 months, but not at 1 year. However, the independent contribution of alignment technique could not be determined because of confounding by surgeon, implant design, and intraoperative balancing targets. Level of evidence Level III, retrospective comparative study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/21514593261511657",
+    "title": "Postoperative Delirium Associated With Increased Short- and Long-Term Mortality After Surgery in Older Patients With Hip Fractures.",
+    "journal": "Geriatric Orthopaedic Surgery & Rehabilitation",
+    "journal_list": "A",
+    "authors": "Zhang K, Zhang P, Cai Y, Wang H, Lu W, Chen L.",
+    "published_date": "2026-11-23",
+    "doi": "10.1177/21514593261511657",
+    "pmid": "43140733",
+    "url": "https://doi.org/10.1177/21514593261511657",
+    "abstract": "To explore the association between postoperative delirium (POD) and mortality after surgery in older patients with hip fractures. The retrospective study was conducted among older patients with hip fractures from January 2018 to December 2023 in our hospital. The primary outcome was 1-year mortality after surgery, and the secondary outcomes were in-hospital mortality and 6-month mortality after surgery. The relationship between POD and short- and long-term mortality after surgery was assessed by multivariate Cox regression or logistic regression analysis and subgroup analysis. Survival curves were plotted using the Kaplan-Meier method. A total of 1720 older patients were included in the study. The incidence of POD in older patients with hip fractures was 19.7%. The mortality rates were: 0.9% during the postoperative hospital stay, 5.7% at 6 months, and 8.5% at one year after surgery in older patients with hip fractures. POD was associated not only with in-hospital mortality (odds ratio [OR] = 5.55, 95% confidence interval [CI] = 1.82-16.98) but also with mortality at 6 months (hazard ratio [HR] = 2.54, 95% CI = 1.66-3.86) and one year (HR = 2.00, 95% CI = 1.42-2.84) after surgery. In addition, survival curves also indicated that patients with POD had higher mortality at 6 months and one year after surgery than those without POD (all P < 0.0001). The incidence of postoperative delirium was 19.7%, and it was significantly associated with higher in-hospital, 6-month, and 1-year mortality after surgery in older patients with hip fractures. These findings highlight the importance of early identification and systematic prevention and management of POD in this vulnerable population, which may help improve both cognitive outcomes and survival.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -8273,6 +8833,27 @@
     "pmid": "43072562",
     "url": "https://doi.org/10.1016/j.bone.2026.118177",
     "abstract": "Hip fractures lead to considerable morbidity, mortality, and healthcare burden. Pharmacological therapy (Pharma: oral bisphosphonates, denosumab) takes months to reduce fracture risk and hip protectors (HP) depend on consistent compliance; injectable bioactive hydrogels, acting within weeks, are emerging as a rapid-onset alternative. This study used subject-specific biofidelic finite element (FE) models to compare hip fracture prevention strategies. CT-based FE models were generated from two cohorts: the contralateral femur of a post-fracture cohort (Emilia-Romagna) and the baseline femur of a prospectively followed, pre-fracture cohort (KURE), and simulated under probabilistic fall conditions. The effect of Ageing and Pharma was modelled over 36 months, whereas HP and three hydrogel augmentations of increasing apparent density (HYD 0.2 : +0.2 g/cm 3 ; HYD 0.2-ext : HYD 0.2 extended by an element layer; HYD 0.4 : +0.4 g/cm 3 ) provided rapid-onset protection. Relative risk (RR) was calculated relative to the simulated Ageing trajectory for Pharma and relative to the unaugmented baseline for HP and hydrogels. Thirty-nine subjects (21 Emilia-Romagna, 18 KURE; mean age 78.8 ± 5.3 years) were simulated. Ageing significantly increased RR to 1.12 [95% CI: 1.11-1.13]. All interventions reduced RR; applying real-world adherence rates (oral bisphosphonates: 49.4%; denosumab: 53.8%; HP: 50%), RR was 0.93, 0.91, and 0.82, respectively. Hydrogel augmentation required no compliance adjustment: HYD 0.2 0.81 [0.81-0.82], HYD 0.2-ext 0.76 [0.75-0.77], and HYD 0.4 0.73 [0.72-0.74]. All strategies demonstrated fracture-risk reduction; at real-world adherence rates, hydrogel augmentation achieved the greatest within-subject benefit among the rapid-onset comparators and remained sensitive to the magnitude of augmentation volume.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/23259671261480876",
+    "title": "Comparative Risk of Heterotopic Ossification After Isolated MUCL Reconstruction Versus Combined MUCL and Arthroscopic Spur Resection Procedures.",
+    "journal": "Orthopaedic Journal of Sports Medicine",
+    "journal_list": "A",
+    "authors": "Shim CH, Lee JH, Kim JW, Kim SJ, Park JY, Ha YC.",
+    "published_date": "2026-11-23",
+    "doi": "10.1177/23259671261480876",
+    "pmid": "43140816",
+    "url": "https://doi.org/10.1177/23259671261480876",
+    "abstract": "Heterotopic ossification (HO) is a known complication of elbow surgery, particularly procedures involving the medial ulnar collateral ligament (MUCL) and valgus extension overload syndrome (VEOS). Although it is commonly hypothesized that simultaneous arthroscopic spur resection for VEOS combined with MUCL reconstruction may increase the risk of HO because of greater surgical exposure and soft tissue trauma, direct comparative studies evaluating this risk remain limited. To compare the incidence of HO between patients undergoing isolated MUCL reconstruction and those undergoing concomitant MUCL reconstruction and arthroscopic VEOS surgery and to determine whether combined procedures are associated with an elevated risk of HO. Cohort study; Level of evidence, 3. This study included patients who underwent isolated MUCL reconstruction (M group) or combined MUCL reconstruction with arthroscopic VEOS surgery (MV group). Postoperative radiographs and clinical records were reviewed to assess HO. The primary outcome measure was the incidence of radiographically confirmed HO. Secondary analyses included perioperative variables potentially associated with HO development. A total of 264 patients were included in the study: 107 in the M group and 157 in the MV group. HO was identified in 4.67% and 8.28% of patients in the M and MV groups, respectively. No statistically significant difference was observed in the incidence of HO between the 2 groups (P = .37). Multivariate analysis controlling for confounding variables, such as surgical duration and prior elbow trauma, revealed no independent association between the combined procedures and an increased risk of HO. The addition of arthroscopic VEOS to MUCL reconstruction does not appear to increase the risk of HO.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -9185,6 +9766,27 @@
       "Journal Article"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/21514593261510863",
+    "title": "Early SF-36 Scores and 5-Year Mortality After Hip Fracture in Older Adults: A Retrospective Cohort Study.",
+    "journal": "Geriatric Orthopaedic Surgery & Rehabilitation",
+    "journal_list": "A",
+    "authors": "Tan NYP, Zhang EJX, Zhang K, Howe TS, Tay K, Woo YL, Koh JSB.",
+    "published_date": "2026-11-21",
+    "doi": "10.1177/21514593261510863",
+    "pmid": "43140778",
+    "url": "https://doi.org/10.1177/21514593261510863",
+    "abstract": "Patient-reported health may provide information about vulnerability and recovery after hip fracture. We examined associations between recalled premorbid and follow-up Short Form-36 (SF-36) domain scores and five-year mortality in older adults. This retrospective registry study included 1,082 patients aged ≥60 years who underwent hip fracture surgery during 2015-2018. Separate analyses used observed domain scores at recalled premorbid and nominal three- and six-month assessments. Logistic models estimated mortality odds ratios (ORs) per 10-point increase, adjusting for age, sex, fracture type, procedure type and actual assessment timing. Within five years of surgery, 379 patients died (35.0%). Physical-functioning analyses included 1,078, 833 and 790 patients at the respective assessments. Adjusted ORs per 10 points were 0.821 (95% CI 0.783-0.862), 0.803 (0.747-0.863) and 0.789 (0.738-0.845), with all multiplicity-adjusted p values <0.001. The three-month relationship showed evidence of nonlinearity, so its OR represents a linear summary. Physical-functioning associations persisted in sensitivity analyses. General health and vitality also showed consistent associations across assessments. Exploratory analyses identified associations between physical-functioning changes and subsequent mortality. Higher recorded SF-36 physical functioning scores were associated with lower mortality by five years after hip fracture surgery. Follow-up findings concern patients surviving to an observed assessment. Selection, recall and residual confounding limit interpretation; incremental predictive value and benefits of SF-36-guided intervention have not been established.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -12301,6 +12903,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1177/21514593261508318",
+    "title": "Upper Extremity Injuries in Geriatric Patients: Epidemiology and Predictors of Hospital Length of Stay.",
+    "journal": "Geriatric Orthopaedic Surgery & Rehabilitation",
+    "journal_list": "A",
+    "authors": "Er E, Yener C, Erol K.",
+    "published_date": "2026-11-16",
+    "doi": "10.1177/21514593261508318",
+    "pmid": "43141023",
+    "url": "https://doi.org/10.1177/21514593261508318",
+    "abstract": "Upper extremity injuries in older adults represent a growing surgical burden as the global population ages, yet comprehensive epidemiological data from specialist centres - including soft tissue and microsurgical pathology - remain limited. This study aimed to describe the epidemiology of operatively treated upper extremity injuries in geriatric patients and to identify predictors of hospital length of stay (LOS). A retrospective cohort study was conducted at a specialist hand and upper extremity surgery centre over a 10-year period (2015-2024). Patients aged ≥65 years who underwent operative treatment for traumatic upper extremity injuries were included. Injury mechanisms, fracture patterns, anatomical distribution, and surgical procedures were analysed. Multivariable negative binomial regression was used to identify independent predictors of LOS. A total of 712 patients (52.9% female; mean age 71.9 ± 6.1 years) were included. Ground-level falls (54.6%) and lacerations (36.2%) accounted for over 90% of injuries, revealing two distinct patterns: fall-related fragility fractures affecting the wrist and proximal upper extremity, and activity-related sharp instrument injuries involving the fingers and hand. Distal radius (33.3%) and phalangeal fractures (31.7%) predominated. Tool-related finger and hand injuries showed significant left-sided predominance (70.1%; p < 0.001), whereas fall-related injuries showed no laterality preference. In negative binomial regression, microvascular reconstruction was the strongest predictor of prolonged LOS, increasing hospital stay nearly eight-fold. Fracture location demonstrated a complete proximal-to-distal gradient, with humerus/shoulder fractures associated with the longest and hand/finger fractures with the shortest hospitalisation relative to the distal radius reference. Neither patient age nor sex was independently associated with LOS. In geriatric upper extremity trauma, hospital LOS is determined by procedural complexity and fracture location rather than patient demographics. These findings provide an epidemiological foundation for discharge planning and resource allocation in specialist centres managing geriatric upper extremity trauma.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1002/ars2.70157",
     "title": "Ultrasound-Guided Percutaneous Achilles Repair Improves Suture Placement Accuracy and Reduces the Rate of Conversion to Open Repair.",
     "journal": "Arthroscopy, Sports Medicine, and Rehabilitation",
@@ -12804,6 +13427,27 @@
       "case-report"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/21514593261505103",
+    "title": "Delirium Following Hip Surgery in Cognitively Intact Population: Risk Factors and Impact on Mortality.",
+    "journal": "Geriatric Orthopaedic Surgery & Rehabilitation",
+    "journal_list": "A",
+    "authors": "Eilon E, Haj Yahya M, Israeli Eilon N, Olshinka N, Fisher Negev T, Or O.",
+    "published_date": "2026-11-16",
+    "doi": "10.1177/21514593261505103",
+    "pmid": "43140687",
+    "url": "https://doi.org/10.1177/21514593261505103",
+    "abstract": "Postoperative delirium (POD) is a clinically significant complication following hip fracture, yet most studies include patients with baseline cognitive impairment, making it difficult to isolate risk factors for true incident delirium. This retrospective study aimed to identify independent factors associated with POD in older adults without documented preexisting cognitive impairment and to evaluate its impact on one-year mortality. A retrospective cohort study was conducted including 674 patients aged ≥60 years without documented preexisting cognitive impairment who underwent surgical treatment for hip fractures between 2020 and 2023. Clinical, biochemical, and perioperative variables were extracted from electronic medical records. Delirium events were identified via documented diagnoses, use of delirium-directed medications, or referral for outpatient delirium evaluation. Association factors of delirium were determined using multivariable logistic regression. One-year mortality was assessed with Kaplan Meier survival analysis and Cox proportional hazards modeling. Exclusion of patients with a documented preexisting cognitive impairment revealed potentially underrecognized factors associated with POD such as phosphate disturbance, specifically hypophosphatemia (OR 2.02, p = 0.026), and chronic corticosteroid use (OR 3.38, p = 0.007), while also confirming established factors such as age (OR 1.04 per year, p = 0.034) and postoperative pneumonia (OR 2.43, p = 0.043). Postoperative delirium following hip surgery was also associated with a significantly higher one-year mortality (HR 2.1, p = 0.006). Examining patients with no documented preexisting cognitive impairment revealed previously less recognized factors associated with postoperative delirium possibly masked by dementia, while also confirming risk factors already established in the general population. In addition, the mortality burden linked to postoperative delirium in this selected group mirrors that seen in the general hip fracture population, suggesting that the association between postoperative delirium and mortality is also present among patients without documented preexisting cognitive impairment.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
