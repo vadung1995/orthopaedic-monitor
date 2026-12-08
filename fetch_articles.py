@@ -8,7 +8,6 @@ items, and Technique Note categorisation. Existing stored articles are
 re-screened on every successful run so older excluded papers disappear.
 """
 from __future__ import annotations
-
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from html import unescape
@@ -26,7 +25,6 @@ LOOKBACK_DAYS = 21
 RETENTION_DAYS = 90
 PAGE_SIZE = 100
 MAX_PAGES_PER_JOURNAL = 12
-
 CORE_JOURNAL_TITLE = re.compile(
     r"orthop(?:a)?edic|arthroplast|arthroscop|\bthe knee\b|"
     r"\bknee surgery\b|\bhip international\b|\bfoot\s*(?:&|and)\s*ankle\b|"
@@ -37,8 +35,14 @@ CORE_JOURNAL_TITLE = re.compile(
     r"\bhip preservation\b|\bhss journal\b",
     re.IGNORECASE,
 )
-CORE_EXACT = {"bone", "acta orthopaedica"}
-
+CORE_EXACT = {
+    "bone",
+    "acta orthopaedica",
+    "hand",
+    "journal of joint surgery and research",
+    "bone joint open",
+    "the bone joint journal",
+}
 STRONG_ORTHO = [
     r"\borthop(?:a)?edic\b", r"\bmusculoskeletal\b",
     r"\barthroplast(?:y|ies)\b", r"\barthroscop(?:y|ic)\b",
@@ -97,7 +101,6 @@ COMPILED_ANATOMY = [re.compile(p, re.I) for p in ANATOMY]
 COMPILED_CONTEXT = [re.compile(p, re.I) for p in CONTEXT]
 COMPILED_OFFTOPIC = [re.compile(p, re.I) for p in OFF_TOPIC_TITLE]
 AMBIGUOUS_KEYWORDS = {"ar", "mr", "vr", "xr", "psi", "slm", "sls", "ebm", "fdm", "sla", "cad", "cam", "ai", "vsp", "tka", "tha", "uka"}
-
 # Metadata exclusion has precedence over every included article type. In
 # Europe PMC, pubTypeList.pubType can contain several labels. "Journal Article"
 # alone is not proof of original research; a record tagged both Journal Article
@@ -133,7 +136,6 @@ REVIEW_TYPE = re.compile(r"systematic review|meta.analysis|scoping review|umbrel
 CASE_TYPE = re.compile(r"case report|case series|case study", re.I)
 ORIGINAL_TYPE = re.compile(r"randomized|randomised|cohort study|cross.sectional|case.control|clinical trial|observational study|prospective study|retrospective study|original research|research article|journal article", re.I)
 
-
 def read_json(path: Path, fallback):
     if not path.exists():
         return fallback
@@ -148,7 +150,6 @@ def normalize(value: str) -> str:
 def clean_html(value: str) -> str:
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]*>", " ", value or ""))).strip()
 
-
 def contains_phrase(text: str, phrase: str) -> bool:
     phrase = normalize(phrase)
     if not phrase:
@@ -156,14 +157,12 @@ def contains_phrase(text: str, phrase: str) -> bool:
     pattern = r"(?<!\w)" + r"[\W_]+".join(map(re.escape, phrase.split())) + r"(?!\w)"
     return bool(re.search(pattern, text, re.I))
 
-
 def load_keywords() -> list[str]:
     path = ROOT / "keywords.txt"
     if not path.exists():
         raise FileNotFoundError("keywords.txt was not found")
     return list(dict.fromkeys(s.strip() for s in path.read_text(encoding="utf-8").splitlines()
                               if s.strip() and not s.lstrip().startswith("#")))
-
 
 def specialist_journal(journal: dict) -> bool:
     if journal.get("list") != "A":
@@ -174,7 +173,6 @@ def specialist_journal(journal: dict) -> bool:
 
 def count_matches(patterns, text: str) -> int:
     return sum(bool(p.search(text)) for p in patterns)
-
 
 def is_relevant(title: str, abstract: str) -> bool:
     title, abstract = clean_html(title), clean_html(abstract)
@@ -197,7 +195,6 @@ def is_relevant(title: str, abstract: str) -> bool:
         return True
     return False
 
-
 def as_type_strings(value):
     """Flatten various Europe PMC pubTypeList representations safely."""
     if value is None:
@@ -212,7 +209,6 @@ def as_type_strings(value):
                 return as_type_strings(value[key])
     return []
 
-
 def get_publication_types(raw: dict) -> list[str]:
     names = []
     for field in ("pubTypeList", "publicationTypes", "publication_types", "publication_type", "pub_type", "article_type", "paper_type"):
@@ -220,11 +216,9 @@ def get_publication_types(raw: dict) -> list[str]:
     # Preserve case for display, but deduplicate case insensitively.
     return list(dict((x.casefold(), x) for x in names).values())
 
-
 def is_excluded(title: str, publication_types) -> bool:
     return bool(BLOCKED_TITLE.search(clean_html(title)) or
                 BLOCKED_TYPE.search(" | ".join(as_type_strings(publication_types))))
-
 
 def classify_type(title: str, publication_types) -> str:
     """Always let specific technique/review/case metadata beat Journal Article."""
@@ -242,7 +236,6 @@ def classify_type(title: str, publication_types) -> str:
         return "original"
     return "other"
 
-
 def api_get(query: str, cursor: str) -> dict:
     params = urlencode({"query": query, "format": "json", "resultType": "core",
                         "pageSize": PAGE_SIZE, "cursorMark": cursor})
@@ -259,7 +252,6 @@ def api_get(query: str, cursor: str) -> dict:
                 time.sleep(2 ** attempt + .25)
     raise RuntimeError(f"Europe PMC request failed: {err}")
 
-
 def parse_date(raw: str) -> str:
     raw = (raw or "").strip()
     if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
@@ -274,7 +266,6 @@ def parse_date(raw: str) -> str:
 def title_matches_journal(actual: str, chosen: str) -> bool:
     a, b = normalize(actual), normalize(chosen)
     return a == b or a.removeprefix("the ") == b.removeprefix("the ")
-
 
 def article_from_record(raw: dict, chosen: dict, keywords: list[str]) -> dict | None:
     title = clean_html(raw.get("title", ""))
@@ -310,7 +301,6 @@ def article_from_record(raw: dict, chosen: dict, keywords: list[str]) -> dict | 
         "matched_keywords": matches,
     }
 
-
 def fetch_journal(journal: dict, keywords: list[str], from_date: str, through_date: str):
     name = journal["name"]
     query = (f'JOURNAL:"{name.replace(chr(34), "")}" AND '
@@ -334,7 +324,6 @@ def fetch_journal(journal: dict, keywords: list[str], from_date: str, through_da
         "possibly_truncated": total > pages * PAGE_SIZE,
         "automatic_full_journal": specialist_journal(journal),
     }
-
 
 def main():
     today = datetime.now(timezone.utc).date()
@@ -366,7 +355,6 @@ def main():
     existing = read_json(out / "articles.json", [])
     if not isinstance(existing, list):
         raise ValueError("data/articles.json must contain a JSON array")
-
     # Same 90-day retention and re-screening of old articles as prior version.
     by_id, removed_old, removed_type = {}, 0, 0
     for a in existing:
@@ -387,7 +375,6 @@ def main():
         a["matched_keywords"] = matches
         a["categories"] = ["Digital Orthopaedics & Surgical Technology"] if matches else ["Other / Unclassified"]
         by_id[a["id"]] = a
-
     errors, report, successes = {}, {}, 0
     with ThreadPoolExecutor(max_workers=4) as pool:
         futures = {pool.submit(fetch_journal, j, keywords, str(start), str(today)): j["name"] for j in journals}
@@ -419,7 +406,6 @@ def main():
         "important_note": "Rule-based screening can miss relevant publications and retain false positives. Europe PMC does not cover all journals or online-first articles.",
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Finished: {successes}/{len(journals)} journals; {len(result)} articles; {removed_old} off-topic and {removed_type} excluded old articles; {len(errors)} errors")
-
 
 if __name__ == "__main__":
     main()
