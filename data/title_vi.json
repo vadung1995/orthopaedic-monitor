@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-07T14:38:36+00:00",
+  "updated_at_utc": "2026-12-08T02:32:49+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -4745,6 +4745,94 @@
     "doi:10.1177/21514593261505103": {
       "en": "Delirium Following Hip Surgery in Cognitively Intact Population: Risk Factors and Impact on Mortality.",
       "vi": "Deirium theo sau phòng phẫu thuật hip tại Cognitly dân số: các yếu tố rủi ro và tác động đến nhân quả."
+    },
+    "doi:10.1111/ans.71110": {
+      "en": "Pre- and Post-Operative Pain Outcomes in Surgically Managed Adolescent Idiopathic Scoliosis: A Single-Center Retrospective Study in Istanbul.",
+      "vi": "Nỗi đau trước và sau khi chết xuất hiện ở khoa phẫu thuật quản lý xơ cứng bì thiếu niên: một nghiên cứu tái tạo tim đơn ở Istanbul."
+    },
+    "doi:10.1007/s11701-026-04290-9": {
+      "en": "Operative time and component positioning during early adoption of robotic-assisted total hip arthroplasty using the direct anterior approach: a retrospective cohort study.",
+      "vi": "Thời gian hoạt động và thành phần được định vị trong quá trình tiếp nhận đầu tiên của toàn bộ công nghệ cổ vũ bằng cách sử dụng cách tiếp cận trực tiếp nội bộ: một nghiên cứu hồi tưởng của quân đội."
+    },
+    "doi:10.1007/s11701-026-04300-w": {
+      "en": "Learning curves following sequential adoption of two robotic systems in total knee arthroplasty.",
+      "vi": "Học các đường cong theo sau sự tiếp nhận tạm thời của hai hệ thống rô-bốt với toàn bộ động mạch đầu gối."
+    },
+    "doi:10.1302/2046-3758.1512.bjr-2026-0168.r2": {
+      "en": "Intra-cement cleft increases re-fracture risk, leading to kyphosis recurrence after percutaneous kyphoplasty.",
+      "vi": "Bộ phận nội tạng làm tăng nguy cơ tái cấu trúc, dẫn đến sự tái phát của kyphosis sau khi cắt ngang kyphopy."
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0319.r1": {
+      "en": "Cross-cultural validation of PROMIS cancer physical function and pain interference in sarcoma patients from Denmark and India.",
+      "vi": "Hoạt động cơ thể của bệnh nhân bệnh viện nội tạng từ Đan Mạch và Ấn Độ đã bị ảnh hưởng."
+    },
+    "doi:10.1007/s11701-026-04334-0": {
+      "en": "Association of native femoral version with planned and intraoperatively recorded component orientation in robotic-assisted total hip arthroplasty.",
+      "vi": "Sự kết hợp của phiên bản phụ nữ bản địa với kế hoạch và không hợp tác ghi lại thành phần thành phần trong việc hỗ trợ toàn bộ hông nghệ thuật."
+    },
+    "doi:10.1080/02640414.2026.2773883": {
+      "en": "Effect of different clubs on the hip kinetics of skilled golfers using a simulation approach on both the lead and trail hips.",
+      "vi": "Hiệu ứng của các câu lạc bộ khác nhau trên hông động cơ của những tay golf giỏi sử dụng một cách tiếp cận mô phỏng trên cả hai hông chì và đường mòn."
+    },
+    "doi:10.1177/21925682261516054": {
+      "en": "Cage Position, Immediate Endplate Injury, and Subsequent Subsidence Progression After Expandable Transforaminal Lumbar Interbody Fusion: A Serial CT Study.",
+      "vi": "Vị trí Cage, phòng chống nội soi nội soi, và sau đó phụ trách tiến hành sau khi mở rộng hệ thống dẫn truyền có thể mở rộng Lumbar Interbody Fusion: một cuộc nghiên cứu chụp cắt lớp nối tiếp."
+    },
+    "doi:10.1186/s13018-026-07426-7": {
+      "en": "CPAK phenotype distribution and radiological alignment outcomes in primary total knee arthroplasty with constrained condylar liner: a propensity score-matched analysis.",
+      "vi": "Phân phối hình ảnh và kết quả thẳng hàng về X-quang trên toàn bộ động mạch đầu gối bị ràng buộc bởi đường codylar: một phân tích có xu hướng tương ứng với nhau."
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0214.r1": {
+      "en": "The INITIATE trial : protocol for the process evaluation of a randomized trial of increased mobility in hospital after hip fraction.",
+      "vi": "NHỮNG tiến trình thử nghiệm không xác định được: quy trình đánh giá quá trình một thử nghiệm ngẫu nhiên về sự di chuyển trong bệnh viện sau giai đoạn xương hông."
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0257": {
+      "en": "Orthopaedic manifestations and functional outcomes in congenital insensitivity to pain : a level IV retrospective case series and systematic review.",
+      "vi": "Biểu hiện chỉnh hình và kết quả chức năng khi bẩm sinh không nhạy cảm với cơn đau: một trường hợp tĩnh mạch và đánh giá hệ thống."
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0098.r1": {
+      "en": "Reduction and subsequent recovery of bone quality following arthroscopic cam resection : a quantitative CT study using Hounsfield units.",
+      "vi": "Giảm lượng và phục hồi chất lượng xương sau khi cắt bỏ máy quay: một nghiên cứu chụp cắt lớp định lượng sử dụng đơn vị Hounsfield."
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0371": {
+      "en": "Festive Event Structured Taxonomy of Injuries and Unusual Seasonal Harms (FESTIVUS) : developing a classification from a scoping review of Christmas-associated health hazards.",
+      "vi": "Sự kiện tệ hại nhất về thuế thu nhập và các bệnh dịch mùa bất thường: phát triển một sự phân loại từ việc xem xét kỹ các mối nguy hiểm sức khỏe của Lễ Giáng Sinh."
+    },
+    "doi:10.1002/msc.70316": {
+      "en": "Clinician Perspectives on AI-Informed Biomechanical Insights for Lower Limb Musculoskeletal Care: An Exploratory Qualitative Study in Australian Primary Care.",
+      "vi": "Quan điểm lâm sàng về Khoa học Sinh học Sinh học Văn hóa cho Trung tâm chăm sóc dưới Limb Musculoskeleal: Một nghiên cứu thăm dò thăm dò chuyên ngành ở trung tâm chăm sóc đặc biệt Úc."
+    },
+    "doi:10.1111/1756-185x.70980": {
+      "en": "AQP8 Promotes Chondrocyte Senescence and Osteoarthritis Progression via ROS-Mediated Mitochondrial Dysfunction.",
+      "vi": "AQP8 khuyến khích tăng cường cảm giác và sự tiến triển viêm khớp Osteoarthrion thông qua ROS-Mediated Mitchonridal Dysfion."
+    },
+    "doi:10.1302/2633-1462.711.bjo-2026-0194.r1": {
+      "en": "The reduced hospital costs of periprosthetic joint infection patients with successful initial treatment : two-year estimations using activity-based costing.",
+      "vi": "Chi phí bệnh viện giảm chi phí cho các bệnh nhân nhiễm trùng liên kết ngoại cảm với việc điều trị ban đầu thành công: đánh giá hai năm dựa trên chi phí hoạt động."
+    },
+    "doi:10.1302/2633-1462.711.bjo-2025-0174.r1": {
+      "en": "Surgical approach impacts patient-reported symptoms following arthroplasty for femoral neck fractures.",
+      "vi": "Phương pháp phẫu thuật tác động lên các triệu chứng được thông báo của bệnh nhân sau khi phẫu thuật xương đùi gãy."
+    },
+    "doi:10.1302/2633-1462.711.bjo-2025-0379.r1": {
+      "en": "Expert clinical consensus on the application of vancomycin graft presoaking in anterior cruciate ligament reconstruction : a modified Delphi study.",
+      "vi": "Các chuyên gia nhất trí về ứng dụng ghép vancomycin trong một chuỗi xoắn trước mắt: một cuộc nghiên cứu thay đổi."
+    },
+    "doi:10.1302/2633-1462.711.bjo-2026-0167": {
+      "en": "Does participation in a randomized controlled trial of two surgical revision strategies for periprosthetic joint infection influence surgeons' practice?",
+      "vi": "Có phải tham gia vào một thử nghiệm được kiểm soát ngẫu nhiên của hai chiến thuật chỉnh sửa phẫu thuật cho sự nhiễm trùng khớp gây ảnh hưởng đến thực hành của các bác sĩ phẫu thuật?"
+    },
+    "doi:10.1302/2633-1462.711.bjo-2026-0140.r1": {
+      "en": "Surgical versus non-surgical treatment for metacarpal shaft fractures : a prospective feasibility study.",
+      "vi": "Phẫu thuật đối đầu với việc không phẫu thuật cho việc bẻ gãy trục siêu thanh: một nghiên cứu khả thi tương lai."
+    },
+    "doi:10.1302/2633-1462.711.bjo-2026-0154.r2": {
+      "en": "Risk factor for developing iliopsoas tendinopathy after total hip arthroplasty : a systematic review and meta-analysis.",
+      "vi": "Yếu tố rủi ro cho việc phát triển cơ thắt cơ thắt sau khi tổng bộ xương hông: một bài phê bình có hệ thống và siêu phân tích."
+    },
+    "doi:10.1302/2633-1462.711.bjo-2026-0119.r1": {
+      "en": "Beyond sacral slope change: a new lumbar flexion-based hip-spine classification for total hip arthroplasty.",
+      "vi": "Vượt xa sự thay đổi độ dốc của xương chậu: một sự phân loại mới dựa trên xương hông - thạch cao cho toàn bộ xương hông nghệ thuật."
     }
   }
 }
