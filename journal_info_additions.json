@@ -1,5 +1,5 @@
 {
-  "notes": "VU's LAB | metadata from uploaded VUs_LAB_255_JIF_SJR_2025.xlsx (17 Nov 2026). Metrics use year 2025. JIF primary/secondary status is taken from the source workbook; secondary and non-specific sources are provisional. SCImago best Q sourced from workbook and marked provisional pending independent live verification. Existing fields from prior additions are preserved.",
+  "notes": "VU's LAB | metadata from uploaded VUs_LAB_255_JIF_SJR_2025.xlsx (17 Nov 2026). Metrics use year 2025. JIF primary/secondary status is taken from the source workbook; secondary and non-specific sources are provisional. SCImago best Q sourced from workbook and marked provisional pending independent live verification. Existing fields from prior additions are preserved. Update 8 Dec 2026: publisher and journal URL metadata added for seven journals; metrics for these seven are not yet verified and have been omitted. The Bone & Joint Journal URL corrected; existing metric values and sources preserved.",
   "journals": {
     "Bone Research": {
       "publisher": "Springer Nature",
@@ -1444,7 +1444,8 @@
       "sjr_quartile_year": 2025,
       "sjr_quartile_status": "provisional",
       "sjr_quartile_source": "https://www.scimagojr.com/journalsearch.php?q=21100241208&tip=sid",
-      "sjr_category": "Medicine (miscellaneous); Orthopedics and Sports Medicine; Sports Science; Surgery"
+      "sjr_category": "Medicine (miscellaneous); Orthopedics and Sports Medicine; Sports Science; Surgery",
+      "journal_url": "https://boneandjoint.org.uk/journal/bjj"
     },
     "The Knee": {
       "publisher": "Elsevier",
@@ -2916,6 +2917,34 @@
       "sjr_quartile_status": "provisional",
       "sjr_quartile_source": "https://www.scimagojr.com/journalsearch.php?q=19301&tip=sid",
       "sjr_category": "Surgery"
+    },
+    "HAND": {
+      "publisher": "SAGE",
+      "journal_url": "https://journals.sagepub.com/home/han"
+    },
+    "Bone & Joint Open": {
+      "publisher": "Bone & Joint Publishing",
+      "journal_url": "https://boneandjoint.org.uk/journal/bjo"
+    },
+    "Journal of Joint Surgery and Research": {
+      "publisher": "Elsevier",
+      "journal_url": "https://www.sciencedirect.com/journal/journal-of-joint-surgery-and-research"
+    },
+    "Engineering Fracture Mechanics": {
+      "publisher": "Elsevier",
+      "journal_url": "https://www.sciencedirect.com/journal/engineering-fracture-mechanics"
+    },
+    "Journal of Patient Safety and Risk Management": {
+      "publisher": "SAGE",
+      "journal_url": "https://journals.sagepub.com/home/cri"
+    },
+    "Trauma": {
+      "publisher": "SAGE",
+      "journal_url": "https://journals.sagepub.com/home/tra"
+    },
+    "Acta Cirúrgica Brasileira": {
+      "publisher": "Sociedade Brasileira para o Desenvolvimento da Pesquisa em Cirurgia (SOBRADPEC)",
+      "journal_url": "https://www.scielo.br/j/acb/"
     }
   }
 }
