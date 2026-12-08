@@ -259,7 +259,7 @@
     },
     {
       "name": "The Bone & Joint Journal",
-      "url": "https://boneandjoint.org.uk/journal/bjo",
+      "url": "https://boneandjoint.org.uk/journal/bjj",
       "list": "A",
       "collection": "all"
     },
@@ -1388,6 +1388,48 @@
     {
       "name": "World Journal of Surgery",
       "url": "https://onlinelibrary.wiley.com/journal/14322323",
+      "list": "B",
+      "collection": "keywords"
+    },
+    {
+      "name": "HAND",
+      "url": "https://journals.sagepub.com/home/han",
+      "list": "A",
+      "collection": "all"
+    },
+    {
+      "name": "Bone & Joint Open",
+      "url": "https://boneandjoint.org.uk/journal/bjo",
+      "list": "A",
+      "collection": "all"
+    },
+    {
+      "name": "Journal of Joint Surgery and Research",
+      "url": "https://www.sciencedirect.com/journal/journal-of-joint-surgery-and-research",
+      "list": "A",
+      "collection": "all"
+    },
+    {
+      "name": "Engineering Fracture Mechanics",
+      "url": "https://www.sciencedirect.com/journal/engineering-fracture-mechanics",
+      "list": "B",
+      "collection": "keywords"
+    },
+    {
+      "name": "Journal of Patient Safety and Risk Management",
+      "url": "https://journals.sagepub.com/home/cri",
+      "list": "B",
+      "collection": "keywords"
+    },
+    {
+      "name": "Trauma",
+      "url": "https://journals.sagepub.com/home/tra",
+      "list": "B",
+      "collection": "keywords"
+    },
+    {
+      "name": "Acta Cirúrgica Brasileira",
+      "url": "https://www.scielo.br/j/acb/",
       "list": "B",
       "collection": "keywords"
     }
