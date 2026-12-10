@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-09T15:09:05+00:00",
+  "updated_at_utc": "2026-12-10T03:08:39+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -4973,6 +4973,138 @@
     "doi:10.1186/s13256-026-06554-2": {
       "en": "Chronic tophaceous gout with suspected axial and atypical joint involvement in the setting of chronic kidney disease: a case series.",
       "vi": "Bệnh bạch cầu kinh niên bị nghi ngờ có liên quan đến chứng bệnh thận mãn tính: một loạt trường hợp."
+    },
+    "PMC:PMC13844570": {
+      "en": "Arthroscopic posterior root reconstruction with autologous hamstring tendon for Ahn (2010) type IV posterior root tears of the lateral meniscus: a technical note with video",
+      "vi": "Bộ phận tái tạo rễ từ bên trong với gân gân đùi tự động cho Ahn (năm 2015) loại IV posside bears root of the brasiscus: một ghi chú kỹ thuật với video"
+    },
+    "doi:10.1007/s11701-026-04270-z": {
+      "en": "Three-phase learning curve of robotic-assisted total knee arthroplasty and its relation to manual TKA efficiency.",
+      "vi": "Học ba phần của đường cong học tập rô-bốt toàn bộ đầu gối nghệ thuật và mối quan hệ của nó với hiệu suất TKA thủ công."
+    },
+    "doi:10.1007/s11701-026-04287-4": {
+      "en": "Mechanical alignment versus functional alignment in patients undergoing robotic-assisted total knee arthroplasty: a GRADE-assisted and trial sequential analysis systematic review and meta-analysis of randomized controlled trials.",
+      "vi": "Sự thẳng hàng cơ học so với sự thẳng hàng chức năng của bệnh nhân trải qua toàn bộ nghệ thuật đầu gối robot: một sự phân tích cơ khí và thử nghiệm có hệ thống xem xét và siêu phân tích của các thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1177/21925682261517220": {
+      "en": "Industry Funding and Outcome Reporting in Single-Level Cervical Disc Arthroplasty Versus Anterior Cervical Discectomy and Fusion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials With Funding-and Device-Stratified Analyses.",
+      "vi": "Quỹ hỗ trợ công nghiệp và hậu cần báo cáo trong tờ báo cáo đơn phạm pháp về các thử nghiệm kiểm soát ngẫu nhiên với phân tích tài chính và thiết bị."
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0169.r1": {
+      "en": "3D Hounsfield unit measurements improve prediction of bone mineral density compared with 2D assessment in patients with hip fractures.",
+      "vi": "Đơn vị đo lường 3D làm tăng dự đoán mật độ khoáng chất của xương so với đánh giá 2D của bệnh nhân bị gãy xương hông."
+    },
+    "doi:10.1016/j.bone.2026.118203": {
+      "en": "Unraveling genotype-phenotype correlations in autosomal dominant ACAN-related skeletal dysplasia: Integrating published evidence with eight new patients.",
+      "vi": "Giải quyết các mối tương quan kiểu gen trong hệ thống ACN có liên quan đến xương: Hợp nhất bằng chứng với tám bệnh nhân mới."
+    },
+    "doi:10.1111/os.70489": {
+      "en": "Unexpected Positive Intraoperative Cultures in Conversion Total Hip Arthroplasty With High PJI Risk-The Prevalence, Risk Factors, and Impact on Survivorship.",
+      "vi": "Những nền văn hóa hoạt động tích cực không mong đợi trong hệ thống đảo ngược hip Artroplasy với sự mạo hiểm cao cấp, yếu tố rủi ro, và ảnh hưởng đến sự sống còn."
+    },
+    "doi:10.1016/j.bone.2026.118201": {
+      "en": "Serum parathyroid hormone and bone histomorphometric phenotypes in chronic kidney disease: A cross-sectional bone biopsy study.",
+      "vi": "hóc môn tuyến giáp và xương của anh ta thuộc loại dương vật trong bệnh thận mãn tính: một nghiên cứu sinh thiết xương cắt ngang."
+    },
+    "doi:10.1007/s11657-026-01802-w": {
+      "en": "Serum gamma-glutamyl transferase and trabecular bone score in U.S. adults: findings from NHANES 2005-2008.",
+      "vi": "Serum gamma-glutyl chuyển giao và điểm số xương trong người lớn ở Mỹ: tìm kiếm từ NHENES 2005-08."
+    },
+    "doi:10.1186/s43019-026-00358-w": {
+      "en": "Revision anterior cruciate ligament reconstruction: an evidence-informed practical decision-support framework for staged surgery, tunnel management, lateral augmentation, and osteotomy.",
+      "vi": "Xem xét việc tái tạo dây chằng ở phía trước: một khuôn khổ có bằng chứng cho thấy các quyết định thực tiễn được xác minh cho việc dàn dựng phẫu thuật, quản lý đường hầm, tăng cường, và giải phẫu cắt lớp."
+    },
+    "doi:10.1136/bcr-2026-276259": {
+      "en": "Primary extraskeletal extradural spinal Ewing's sarcoma in children.",
+      "vi": "Phần lớn xương sống ngoài màng ngoài tủy sống Ewing ở trẻ em."
+    },
+    "doi:10.1371/journal.pone.0364285": {
+      "en": "Prevalence, morphological classification, distribution, and length of osteophytes on the lumbar vertebrae: An anatomical study of human dried vertebrae.",
+      "vi": "Sự phong phú, phân loại hình thái học, phân phối và chiều dài của các osteophytes trên đốt sống: một nghiên cứu giải phẫu học về xương sống khô của con người."
+    },
+    "doi:10.1371/journal.pone.0364269": {
+      "en": "Preoperative GLP-1 receptor agonists and SGLT2 inhibitors are associated with lower 90-day infection-related failure after total knee arthroplasty in patients with Type 2 diabetes.",
+      "vi": "Cơ quan cảm ứng GLP-1 và chất ức chế SGLT2 liên quan đến việc nhiễm trùng dưới 90 ngày sau khi hoàn toàn đầu gối trong bệnh nhân bị tiểu đường Type 2."
+    },
+    "doi:10.1002/atn2.70416": {
+      "en": "Open Repair of an Intramuscular Midsubstance Biceps Brachii Transection.",
+      "vi": "Mở một bộ phận sửa mã trung tâm nội bộ Biiceps Brachii Tranp."
+    },
+    "PMC:PMC13847014": {
+      "en": "Open Repair of an Intramuscular Midsubstance Biceps Brachii Transection",
+      "vi": "Mở một công trình sửa chữa giữa trung tâm nội địa Biceps Brachii Trap"
+    },
+    "doi:10.1097/corr.0000000000004214": {
+      "en": "Editor's Spotlight/Take 5: What Is the Proportion of Infants With Late-developing DDH After Breech Presentation and a Normal Ultrasound?",
+      "vi": "Điểm nổi bật của biên tập viên/ Take 5: Tỷ lệ các bộ phận của Infants với quá trình phát triển DDH sau khi trình diễn Breech và siêu âm bình thường là bao nhiêu?"
+    },
+    "doi:10.1016/j.jse.2026.12.005": {
+      "en": "Clinical Outcomes of Superior Subscapularis Repair Using the Equinoxe Lateralized Reverse Total Shoulder Arthroplasty System: A Retrospective Comparative Study.",
+      "vi": "Kết quả lâm sàng của công ty sửa chữa Subscapular sử dụng Evioxe sau đó cải tiến Reverse Toer Artroplassty System: Một cuộc nghiên cứu về cách so sánh."
+    },
+    "doi:10.1002/atn2.70406": {
+      "en": "Cerclage Compression With Pullout and Suture Bridge Technique for Superior Pole Sleeve Fracture of the Patella.",
+      "vi": "Kết luận về sự nén lại bằng kéo ra và cầu Suture Technique cho cấu trúc của Patella vùng cực phía trên."
+    },
+    "PMC:PMC13847016": {
+      "en": "Cerclage Compression With Pullout and Suture Bridge Technique for Superior Pole Sleeve Fracture of the Patella",
+      "vi": "Kết quả nén với kéo ra và cầu Suture Technique cho tổ hợp của Patella"
+    },
+    "doi:10.1016/j.jse.2026.12.006": {
+      "en": "Antimicrobial Effects of Blue Light Therapy Against Cutibacterium acnes: Does Treatment Effect Differ Across C. acnes subtypes?",
+      "vi": "Hiệu ứng kháng vi khuẩn ánh sáng xanh chống lại vi khuẩn sắc tố cắt: liệu hiệu ứng điều trị có khác biệt giữa C. acnes?"
+    },
+    "doi:10.1002/ccr3.74053": {
+      "en": "Triquetral Body Nonunion Treated With Open Reduction, Autologous Iliac Crest Bone Grafting, and Kirschner-Wire Fixation: A Case Report.",
+      "vi": "Hội đồng ba tầng không được điều trị bằng cách giảm bớt mở, tự động Iliac Crest Bone Grafting, và sự sửa chữa của Kirschner-Wire: Một bản tường trình."
+    },
+    "doi:10.1002/ccr3.74051": {
+      "en": "Surgical Treatment of Multiple Rib Fractures: A Case Report of Single Rib With Multiple Fractures Combined With Third Costal Cartilage and Sternal Fracture.",
+      "vi": "Điều trị bằng phẫu thuật đa mạch: Một bản tường trình về một Rib độc thân kết hợp với nhiều cấu trúc liên quan đến bộ phận rẻ tiền thứ ba và sự kết hợp của Sternal."
+    },
+    "doi:10.1016/j.jbiomech.2026.113712": {
+      "en": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
+      "vi": "Sự va chạm của chu kỳ chuyển động ở mắt cá chân trên bậc thang thấp hơn và bậc thang đi trên cơ khí sinh học."
+    },
+    "doi:10.1016/j.jbiomech.2026.113728": {
+      "en": "3D-scan-based personalisation of body segment inertial parameters for musculoskeletal modelling in pregnancy: Comparing marker-based and SMPL-based registration.",
+      "vi": "Tính cá nhân dựa trên 3D của các phần cơ thể tham số quán tính đối với mô hình musculoskeleal trong việc mang thai: so sánh dựa trên dấu ấn và đăng ký dựa trên SMPL."
+    },
+    "doi:10.1002/msc.70325": {
+      "en": "Work Conditions and Musculoskeletal Pain Among Preschool Educators: Role- and Setting-Specific Associations in Regular and Special Education.",
+      "vi": "Điều kiện làm việc và đau Musculoskeleal trong số các nhà giáo dục mẫu giáo: vai trò và thiết lập các Hiệp hội đặc biệt trong chương trình giáo dục chính thức và đặc biệt."
+    },
+    "PMC:PMC13845212": {
+      "en": "Triquetral Body Nonunion Treated With Open Reduction, Autologous Iliac Crest Bone Grafting, and Kirschner‐Wire Fixation: A Case Report",
+      "vi": "Không dung nạp cơ thể ba tầng được điều trị bằng sự hút máu mở, tự động Iliac Crest Bone Grafting, và sự sửa chữa của Kirschner: Một bản tường trình"
+    },
+    "PMC:PMC13845280": {
+      "en": "Surgical Treatment of Multiple Rib Fractures: A Case Report of Single Rib With Multiple Fractures Combined With Third Costal Cartilage and Sternal Fracture",
+      "vi": "Điều trị bằng phẫu thuật đa mạch: Một bản tường trình về Rib độc thân với nhiều cấu trúc kết hợp với bộ phận ba Chi phí hóa chất và cấu trúc Sternal"
+    },
+    "doi:10.1002/msc.70312": {
+      "en": "Comparative Effects of Dry Needling, Routine Physiotherapy, and Their Combination on Pain, Disability and Shoulder Mobility in Individuals With Chronic Shoulder Pain and Posterior Shoulder Tightness: A Randomised Controlled Trial.",
+      "vi": "Hiệu ứng so sánh của thuốc khô cần thiết, dược phẩm Rotine, và sự kết hợp của họ về đau đớn, mất khả năng chịu đựng và bệnh béo phì trong các cá nhân với cơn đau kinh niên và sự căng thẳng sau lưng: Một thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1016/j.artd.2026.102220": {
+      "en": "Is Preoperative Summed Muscle Activity Predictive of Length of Stay in Total Joint Arthroplasty Patients?",
+      "vi": "Cơ bắp hoạt động tổng hợp có dự đoán về sự kéo dài ở lại tổng thể bệnh nhân cận ung thư không?"
+    },
+    "doi:10.1016/j.ejrad.2026.113355": {
+      "en": "Automated lumbar region localisation: Bridging the gap from single-slice to scalable volumetric CT body composition analysis.",
+      "vi": "Khu vực cấu tạo tủy sống tự động: Phá vỡ khoảng cách từ một băng nhóm đến phân tích thành phần chụp cắt lớp khối lượng có thể đạt được."
+    },
+    "doi:10.1097/rc9.0000000000001177": {
+      "en": "Robotic-assisted surgical repair of a recurrent complex sigmoid neovaginal prolapse in Mayer-Rokitansky-Küster-Hauser syndrome type 2: a case report.",
+      "vi": "Phương pháp phẫu thuật robot đã hỗ trợ cho việc tái sử dụng thuốc kích thích tế bào gốc phức tạp của não neovaginal trong hội chứng Mayr-Rokitansky-Küster-Hauser 2: một bản báo cáo."
+    },
+    "doi:10.3389/fsurg.2026.1998637": {
+      "en": "Case Report: One-stage comprehensive reconstruction for intrapelvic cup migration with Paprosky IIIB acetabular bone loss and Vancouver B3 periprosthetic femoral fracture after total hip arthroplasty.",
+      "vi": "Báo cáo: một giai đoạn toàn diện tái tạo lại cho cuộc di cư ở Bopelvic với sự mất mát xương Paprosky IIIB và Vancouver B3 bị gãy xương đùi sau khi hoàn toàn xương hông."
+    },
+    "doi:10.3389/fsurg.2026.2009757": {
+      "en": "Arthroscopic posterior root reconstruction with autologous hamstring tendon for Ahn (2010) type IV posterior root tears of the lateral meniscus: a technical note with video.",
+      "vi": "Hiến binh gốc phía sau tái tạo với gân gân thịt nguội tự động cho Ahn (năm 2015) loại IV posside bears roots root of the brasiscus: một ghi chú kỹ thuật với video."
     }
   }
 }
