@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-12T14:40:46+00:00",
+  "updated_at_utc": "2026-12-13T03:07:14+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -5397,6 +5397,122 @@
     "doi:10.3389/fsurg.2026.1946874": {
       "en": "Successful limb salvage in near-total foot amputation: a case report of novel four-flap chimeric reconstruction with flap-linking technique.",
       "vi": "Giải cứu chi thành công trong việc cắt bỏ chân gần miệng: một báo cáo trường hợp của sự tái tạo bốn cánh bằng kỹ thuật lắp ráp cánh."
+    },
+    "PMC:PMC13856815": {
+      "en": "Slot-targeted longitudinal unicortical femorotomy for the extraction of an incarcerated femoral intramedullary nail during hip arthroplasty: a case report",
+      "vi": "Vết cắt từ lâu không liên quan đến xã hội cho việc lấy ra một cái móng tay bị giam trong thời kỳ phẫu thuật hông: một báo cáo về một vụ án"
+    },
+    "PMC:PMC13855871": {
+      "en": "Impact of direct oral anticoagulants on clinical outcomes and safety in elderly patients with hip fractures: a systematic review and meta-analysis",
+      "vi": "Ảnh hưởng trực tiếp của thuốc chống đông máu miệng trên kết quả lâm sàng và an toàn cho bệnh nhân già bị gãy hông: một bài phê bình hệ thống và phân tích dị ứng"
+    },
+    "doi:10.1016/j.jhqr.2026.101256": {
+      "en": "[Compliance and adequacy of hand hygiene in an outpatient medical-surgical unit].",
+      "vi": "Dịch bởi Vũ Hạnh, Mai Linh, Nga, Huy Tô, Yuki, Ann, Phương"
+    },
+    "doi:10.1136/bcr-2026-275866": {
+      "en": "Pre-eruptive herpes zoster mimicking shoulder osteomyelitis in an immunocompetent vaccinated child.",
+      "vi": "Bệnh trĩ trước khi nhiễm trùng mô phỏng khớp vai viêm tủy sống do miễn dịch gây ra."
+    },
+    "doi:10.1016/j.knee.2026.104715": {
+      "en": "Periarticular knee bone mineral density assessed by dual-energy X-ray absorptiometry in individuals with knee conditions: a systematic review and meta-analysis.",
+      "vi": "Mật độ khoáng chất của xương đầu gối được đánh giá bởi bộ phận quang hợp tia X hai năng lượng trong từng cá nhân với điều kiện đầu gối: một sự xem xét hệ thống và siêu phân tích."
+    },
+    "doi:10.1016/j.knee.2026.104716": {
+      "en": "Effect of posterior tibial translation on clinical outcomes after posterior cruciate ligament reconstruction for isolated grade 3 posterior cruciate ligament injuries.",
+      "vi": "Ảnh hưởng của việc dịch nội soi bên trong về kết quả lâm sàng sau khi tái tạo dây chằng ở mông cho các vết thương ở cổ giữa ba lỗ sau."
+    },
+    "doi:10.1016/j.jse.2026.12.004": {
+      "en": "Does Concomitant Rotator Interval Release Improve Outcomes After Arthroscopic Rotator Cuff Repair? A Prospective Randomized Controlled Trial.",
+      "vi": "Bộ phận điều hòa liên kết có cải thiện kết quả sau khi Arthroscocator Cuff sửa chữa? một công trình kiểm soát ngẫu nhiên có tính ngẫu nhiên."
+    },
+    "PMC:PMC13856951": {
+      "en": "All‐Arthroscopic Fixation of Os Acromiale: A Cadaveric Presentation",
+      "vi": "Tất cả sự sửa đổi nghệ thuật của Os Acromiale: một bài thuyết trình của Cadaveric"
+    },
+    "doi:10.1371/journal.pone.0357630": {
+      "en": "A novel mechanobiological model for osteoporotic bone: A case study on geometrical features of cementless implants.",
+      "vi": "Một mô hình sinh học mới lạ cho xương bào thai: một trường hợp nghiên cứu về các đặc điểm hình học của cấy ghép không xi măng."
+    },
+    "doi:10.1186/s41747-026-00868-y": {
+      "en": "5.0-T MRI of patellofemoral instability: targeted glycosaminoglycan chemical exchange saturation transfer of patellofemoral cartilage.",
+      "vi": "5.0-T MRI của patellofecitic bất ổn định: nhắm vào sự trao đổi hóa học glycosaglyglyglyglycan dung dịch thay đổi độ bão hoà của pellofectage."
+    },
+    "doi:10.1136/bcr-2026-276155": {
+      "en": "17-year follow-up of a fresh osteochondral allograft transplantation for a lateral tibial plateau fracture non-union.",
+      "vi": "17 năm tiếp theo của một cuộc cấy ghép xương chậu mới bằng xương bằng thịt cho một vết gãy chân không phải do nhiễm trùng."
+    },
+    "PMC:PMC13855394": {
+      "en": "Rescue Technique for Rethreading a Dislodged Suture Through an Existing Implanted Anchor in Arthroscopic Rotator Cuff Repair",
+      "vi": "Giải cứu Technique cho việc đọc lại một sự phân tách của Suture thông qua một thiết bị bảo tồn neo tại Arthrpic Cuff"
+    },
+    "PMC:PMC13855397": {
+      "en": "Medial and Lateral Transtibial Double‐Tunnel Pullout Meniscal Root Repairs With Concomitant Bone Tunnel Grafting in the Setting of a Failed Revision Anterior Cruciate Ligament Reconstruction",
+      "vi": "Medial và sau lưng Transtibial Dunel Du thuyền rễ sụn chêm sửa chữa bằng đường hầm xương liên hợp với thiết lập một cuộc tái xây dựng không thành công"
+    },
+    "PMC:PMC13855857": {
+      "en": "Anterolateral Ligament Reconstruction With Bioinductive Tissue Scaffold",
+      "vi": "Sự tái cấu trúc dây chuyền anterolateral Với sự kết hợp sinh học của Scaffold"
+    },
+    "doi:10.1016/j.injury.2026.113989": {
+      "en": "The relationship of thoracic inlet morphology and the scapulothoracic angle with scapular fractures in high-energy trauma.",
+      "vi": "Mối quan hệ giữa hình thái học tiểu học và góc scapulothoracic với những vết nứt nhỏ trong chấn thương năng lượng cao."
+    },
+    "doi:10.1016/j.injury.2026.113982": {
+      "en": "Short-term immobilization combined with early rehabilitation versus immobilization alone for acute grade I-II ankle sprains: An open-label randomized clinical trial.",
+      "vi": "Sự bất động ngắn hạn kết hợp với việc hồi phục sớm so với sự bất động ở một mình cho các bong gân cấp tính ở mắt cá chân: một thử nghiệm lâm sàng ngẫu nhiên."
+    },
+    "doi:10.1186/s12891-026-10811-2": {
+      "en": "From pain to participation: exploring patients' views of rehabilitation following reverse shoulder arthroplasty.",
+      "vi": "Từ đau đớn đến sự tham gia: khám phá quan điểm của bệnh nhân về phục hồi chức năng sau sự đảo ngược của vai."
+    },
+    "doi:10.1016/j.injury.2026.113972": {
+      "en": "Arthroplasty for displaced intracapsular fractures of the femoral neck: A GRADE-based evidence review and decision guide.",
+      "vi": "Chứng phình mạch cho việc di chuyển các vết nứt ở cổ đùi: một bản đánh giá bằng chứng dựa trên GRADE và hướng dẫn quyết định."
+    },
+    "doi:10.1186/s13018-026-07097-4": {
+      "en": "Accuracy of navigated pedicle screw placement using robotic-assisted compared to hand-guided screw insertion technique in degenerative lumbar spondylolisthesis: a prospective monocentric feasibility study.",
+      "vi": "Độ chính xác của vị trí vít vít chân định vị bằng cách sử dụng robot phụ trợ so sánh với kỹ thuật chèn bằng tay trong phẫu thuật giảm đau xương sống thoái hóa cơ thể: một nghiên cứu cơ thể đơn trung tâm tương lai."
+    },
+    "doi:10.1186/s13018-026-07387-x": {
+      "en": "Biomechanical comparison of CFR-PEEK and titanium posterior fixation with vertebral body replacement under staged cyclic loading.",
+      "vi": "Sự so sánh cơ học của CFR-PEEK và Titan phía sau sửa chữa với thay thế cơ thể sống dưới vòng tuần hoàn được sắp xếp."
+    },
+    "doi:10.1097/md.0000000000051854": {
+      "en": "Use of a medical polymer low-temperature thermoplastic plate as a temporary stabilization adjunct in a Gustilo-Anderson IIIA open ankle fracture: A case report.",
+      "vi": "Sử dụng một đĩa nhiệt độ thấp trong y học như một chất ổn định tạm thời trong một vụ Gustilo-Anderson IIIA gãy mắt cá chân: một báo cáo trường hợp."
+    },
+    "doi:10.1097/md.0000000000051947": {
+      "en": "Optimal exercise for improving the health problems of patients with chronic musculoskeletal pain: A systematic review and network meta-analysis.",
+      "vi": "Bài tập làm báp têm để cải thiện các vấn đề sức khỏe của bệnh nhân với những cơn đau musculoskeleleal mãn tính: một bài phê bình hệ thống và hệ thống siêu phân tích mạng lưới."
+    },
+    "doi:10.1097/md.0000000000051985": {
+      "en": "Intravesical knotting of a urinary catheter in a 93-year-old female patient with severe Alzheimer disease: A case report.",
+      "vi": "Gây trở ngại nghiêm trọng của ống tiểu trong một bệnh nhân nữ 93 tuổi mắc bệnh Alzheimer nghiêm trọng: một báo cáo."
+    },
+    "doi:10.1097/md.0000000000051931": {
+      "en": "High potency and water dispersible Boswellia extract reduces pain and inflammation in subjects with osteoarthritis of the knee. A randomized, double-blind, placebo-controlled trial: Erratum.",
+      "vi": "Lượng nước và chất lỏng cao làm giảm cơn đau và viêm nhiễm ở các đối tượng với viêm khớp xương đầu gối một thử nghiệm ngẫu nhiên, mù đôi kiểm soát, giả dược."
+    },
+    "doi:10.1097/md.0000000000051740": {
+      "en": "Fixation of phalangeal condylar fractures with a cemented K-wire frame (STROBE).",
+      "vi": "Sửa các vết nứt xương rồng bằng một khung dây cáp K (STROBE)."
+    },
+    "doi:10.1097/md.0000000000051919": {
+      "en": "Femoral nerve palsy after posterolateral total hip arthroplasty: A case report and literature review.",
+      "vi": "Chứng liệt dây thần kinh đạo đức sau khi áp phích tổng khớp hông: Một bản báo cáo và đánh giá văn chương."
+    },
+    "doi:10.1097/md.0000000000051538": {
+      "en": "Clinical course of presumed polyarteritis nodosa complicated by severe infection during multimodal treatment including intravenous immunoglobulin and avacopan: A case report.",
+      "vi": "Một khóa học y khoa cho rằng viêm đa động mạch miễn dịch phức tạp do nhiễm trùng nghiêm trọng trong quá trình điều trị đa động bao gồm miễn dịch và avacopan: một báo cáo trường hợp."
+    },
+    "doi:10.1097/md.0000000000051774": {
+      "en": "Burden of osteoarthritis and its risk factors in the Chinese population aged 50-74 years: An analysis based on GBD and CHARLS.",
+      "vi": "Burden của viêm màng não và yếu tố rủi ro của nó trong dân số Trung Quốc 50-74 năm: một phân tích dựa trên GBD và CHARLS."
+    },
+    "doi:10.1097/md.0000000000051827": {
+      "en": "Anesthetic management of a patient with severe left ventricular systolic dysfunction and ischemic cardiomyopathy undergoing below-knee amputation using combined peripheral nerve blocks: A case report.",
+      "vi": "Quản lý tê liệt cho một bệnh nhân bị rối loạn tâm thần tâm thần nghiêm trọng và thiếu máu cục bộ đang trải qua việc cắt bỏ các khối dây thần kinh ngoại biên: một báo cáo trường hợp."
     }
   }
 }
