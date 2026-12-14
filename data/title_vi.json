@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-13T14:38:39+00:00",
+  "updated_at_utc": "2026-12-14T03:03:32+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -5513,6 +5513,158 @@
     "doi:10.1097/md.0000000000051827": {
       "en": "Anesthetic management of a patient with severe left ventricular systolic dysfunction and ischemic cardiomyopathy undergoing below-knee amputation using combined peripheral nerve blocks: A case report.",
       "vi": "Quản lý tê liệt cho một bệnh nhân bị rối loạn tâm thần tâm thần nghiêm trọng và thiếu máu cục bộ đang trải qua việc cắt bỏ các khối dây thần kinh ngoại biên: một báo cáo trường hợp."
+    },
+    "doi:10.1177/19386400261504771": {
+      "en": "Modified Fourth-Generation Minimally Invasive Hallux Valgus Surgery: A Retrospective Study.",
+      "vi": "Giải phẫu Valgus thứ tư đã được chỉnh sửa một cách tối thiểu: một cuộc nghiên cứu tái thiết."
+    },
+    "doi:10.1177/10711007261511950": {
+      "en": "Is Self-Reported Ankle Instability Associated With Dynamic Balance and Jump Performance in Athletes With Chronic Ankle Instability?",
+      "vi": "Khả năng tự thông báo của Ankle có liên kết với sự cân bằng động và nhảy ở Athletes với kinh niên Ankle không?"
+    },
+    "doi:10.1177/21925682261508810": {
+      "en": "Ultrasonic Bone Scalpel Versus Conventional Cutting Instruments in Spinal Surgery: A Meta-Analysis With Trial Sequential Analysis of Randomized Controlled Trials.",
+      "vi": "Siêu phẫu thuật cắt giảm công thức trong phẫu thuật Spinal: phân tích xương xương siêu thanh với phân tích phân tích của thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1007/s00402-026-06590-z": {
+      "en": "The burden of foot, ankle, and lower leg fractures in Germany: nationwide age- and sex-stratified incidence trends using statutory health insurance data.",
+      "vi": "Gánh nặng của chân, mắt cá chân và chân bị gãy ở Đức: xu hướng tuổi tác quốc gia và giới tính được đánh giá bằng dữ liệu bảo hiểm."
+    },
+    "doi:10.1016/j.knee.2026.104708": {
+      "en": "Survivorship and outcomes of multistage revision total knee arthroplasty with a rotating-hinge prosthesis for periprosthetic joint infection before and after a multidisciplinary pathway implementation.",
+      "vi": "Sự sống sót và kết quả của việc chỉnh sửa toàn bộ động mạch đầu gối với một sự vận chuyển cơ bắp cho sự nhiễm trùng kết nối trong tim trước và sau khi một con đường đa ngành thực hiện."
+    },
+    "doi:10.1016/j.bone.2026.118206": {
+      "en": "Skeletal disease burden is associated with impaired physical function in adults with autosomal dominant osteopetrosis.",
+      "vi": "Những người lớn có chức năng bị suy giảm về thể chất với tinh hoàn tự động chiếm ưu thế."
+    },
+    "doi:10.1016/j.knee.2026.104718": {
+      "en": "Single-stage bilateral medial open-wedge high tibial osteotomy is associated with shorter total work-disability duration compared with staged surgery in low-comorbidity patients.",
+      "vi": "Một giai đoạn hai giai đoạn hai bên truyền thông mở rộng phẫu thuật cắt lớp xương hàm cao được liên kết với thời gian làm việc ngắn hơn so với phẫu thuật dàn dựng trong bệnh nhân ít hạn chế."
+    },
+    "doi:10.1016/j.jse.2026.12.010": {
+      "en": "Scapulohumeral Rhythm Affects Subacromial Impingement Mechanics After Lateralized Reverse Total Shoulder Arthroplasty (Coralis Reverse Shoulder System): A Simulation Study.",
+      "vi": "Scapulohmeral Rhythm ảnh hưởng đến các bộ phận cơ khí dưới nền sau khi sao chép toàn bộ Reverse Toer Artroplasy (hệ thống Tương đối ngược): Một cuộc nghiên cứu mô phỏng."
+    },
+    "doi:10.1177/21925682261515670": {
+      "en": "Sacral Slope Is Associated With High-Grade Sacral Dysmorphism and S1 Screw Corridor Obliquity in Geriatric Low-Energy Pelvic Trauma.",
+      "vi": "Sacrial Slope là hợp tác với High-Grade Sacril Dysmorphism và S1 fuck Corridor Obliquity trong trại giam Geriatrit Low-Energy Pelvic."
+    },
+    "doi:10.1007/s00330-026-13114-1": {
+      "en": "Routine knee MRI for adolescent age estimation: a multimodal multitask deep learning study.",
+      "vi": "Chụp cộng hưởng từ đầu gối cho trẻ vị thành niên đánh giá: một nghiên cứu đa sắc thái đa nhiệm."
+    },
+    "doi:10.1093/jscr/rjag1138": {
+      "en": "Irreducible posterolateral knee dislocation with medial capsuloligamentous buttonholing: a case report.",
+      "vi": "Bị trật khớp đầu gối bởi một vụ án."
+    },
+    "doi:10.1016/j.knee.2026.104717": {
+      "en": "Injury-to-surgery interval is associated with irreparability and postoperative retear in lateral meniscus bucket-handle tears: a retrospective cohort study with a minimum 2-year follow-up.",
+      "vi": "Khoảng thời gian xuất huyết liên quan đến sự không thể sửa chữa và sau khi giải phẫu tái phát trong những giọt nước mắt sau cùng: một nghiên cứu tái tạo với một ít nhất 2 năm tiếp theo."
+    },
+    "doi:10.1007/s00402-026-06569-w": {
+      "en": "Influence of tibial surface characteristics on bone cement adhesion in total knee arthroplasty: conventional versus robotic resection.",
+      "vi": "Ảnh hưởng của các đặc tính bề mặt hình cầu trên xi măng xương trên toàn bộ động mạch chủ đầu gối: thông thường so với phẫu thuật cắt bỏ người máy."
+    },
+    "doi:10.1177/21925682261517736": {
+      "en": "Diagnostic Performance of Preoperative Radiology Reports for Instrumentation Failure in Revision Spine Surgery.",
+      "vi": "Chẩn đoán thực hiện các báo cáo phóng xạ trước khi giải phẫu đã thất bại trong phẫu thuật Revision Spine."
+    },
+    "doi:10.1016/j.jse.2026.12.007": {
+      "en": "Catalyst CSR 3-peg all-polyethylene glenoid paired with an elliptical stemless humeral head demonstrates very low rates of glenoid loosening at 5-8 years.",
+      "vi": "Phân loại CSR 3-peg tất cả các plyethlenethne glenoid cặp với một đầu không có gốc hình bầu dục cho thấy tỷ lệ glenoid lỏng rất thấp tại 5-8 năm."
+    },
+    "doi:10.1016/j.jse.2026.12.011": {
+      "en": "Carrying Angle Is Not Associated With Medial Epicondylitis: A Case-Control Radiographic Study.",
+      "vi": "Mang theo góc không phải là liên kết với viêm màng não Medial Epicondyl: một nghiên cứu phóng xạ điều khiển."
+    },
+    "doi:10.1016/j.critrevonc.2026.105770": {
+      "en": "CHK1-Targeted Therapies in Bone and Soft Tissue Sarcomas: Preclinical Rationale and Emerging Therapeutic Potential.",
+      "vi": "CHK1-Targeted Therapies in Bone and soft Take Sarcomas: Preclinical Riationale và Emering tiềm năng trị liệu."
+    },
+    "doi:10.1007/s00402-026-06589-6": {
+      "en": "Association of nail-to-isthmus ratio and transverse fragment displacement with radiographic healing after intramedullary nailing of tibial shaft fractures.",
+      "vi": "Sự kết hợp giữa tỉ lệ móng tay đến xương não và các mảnh ghép nối với việc chữa lành bằng phóng xạ sau khi bị gãy xương móng chân."
+    },
+    "doi:10.1016/j.jse.2026.12.009": {
+      "en": "An Updated Outlook on the Prevalence of Shoulder Arthroplasty in the United States and Trends in Revision Shoulder Arthroplasty.",
+      "vi": "Một cái nhìn mới mẻ về sự tiền bối của giáo phái Vaier Artroplasy ở Hoa Kỳ và Trends trong Revision Shoulder Artroplasy."
+    },
+    "doi:10.1177/21925682261517750": {
+      "en": "A Radiomics Study of Associations Between Focal Cervical Kyphosis and Patterns of Paraspinal Muscle Degeneration.",
+      "vi": "Một cuộc nghiên cứu phóng xạ về các Hiệp Hội Giữa Bệnh giang mai (Faccal Cervical Kyphosis) và khuôn mẫu của chứng thoái hóa cơ bắp Paraspinal."
+    },
+    "doi:10.1002/atn2.70403": {
+      "en": "All-Arthroscopic Fixation of Os Acromiale: A Cadaveric Presentation.",
+      "vi": "Sự sửa đổi nghệ thuật của Os Acromiale: một bài thuyết trình của Cadaveric."
+    },
+    "doi:10.1002/atn2.70421": {
+      "en": "Rescue Technique for Rethreading a Dislodged Suture Through an Existing Implanted Anchor in Arthroscopic Rotator Cuff Repair.",
+      "vi": "Giải cứu Technique cho việc đọc lại một giải mã Suture thông qua một công ty nghiên cứu dầu mỏ neo ở công ty sửa chữa Arthrcopic Cuff."
+    },
+    "doi:10.1002/atn2.70425": {
+      "en": "Medial and Lateral Transtibial Double-Tunnel Pullout Meniscal Root Repairs With Concomitant Bone Tunnel Grafting in the Setting of a Failed Revision Anterior Cruciate Ligament Reconstruction.",
+      "vi": "Medial và Afteral Transtulial Tranel Dupout rễ sụn chêm sửa chữa bằng đường hầm Xương Concomitant Grafting trong việc thiết lập một cuộc tái xây dựng không thành công trước khi bị đóng đinh."
+    },
+    "doi:10.1002/atn2.70415": {
+      "en": "Anterolateral Ligament Reconstruction With Bioinductive Tissue Scaffold.",
+      "vi": "Sự tái cấu trúc của thuốc anterolateral với thuốc nổ sinh học, chất Scaffold."
+    },
+    "doi:10.1002/ccr3.74106": {
+      "en": "Acute Calcium Pyrophosphate Crystal Arthritis After Intra-Articular Atelocollagen Injection in a Knee With Pre-Existing Chondrocalcinosis: A Case Report.",
+      "vi": "Viêm màng não do tê liệt tinh thể kháng sinh cấp tính, sau khi Intra-Atril Atelocollollgen Inpulp ở đầu gối với chứng nhiễm khuẩn Chondrocalcin: Một bản báo cáo."
+    },
+    "doi:10.1016/j.injury.2026.113990": {
+      "en": "Fractures in motorcycle accidents: A nationwide cohort study from the Swedish Fracture Register.",
+      "vi": "Các cuộc nghiên cứu về tai nạn xe máy: Một nhóm nghiên cứu trên toàn quốc từ bộ hồ sơ của Thụy Điển."
+    },
+    "doi:10.1016/j.injury.2026.113967": {
+      "en": "Early hip fracture surgery in patients with residual direct oral anticoagulant activity: Safety and outcomes in a before-and-after study.",
+      "vi": "Phẫu thuật xương hông ban đầu của bệnh nhân với hoạt động chống đông máu trực tiếp: an toàn và kết quả trong một nghiên cứu trước và sau đó."
+    },
+    "doi:10.1016/j.injury.2026.113971": {
+      "en": "Biomechanical comparison of three knotless anchor suture-bridge configurations for Achilles tendon rupture repair in fresh bovine Achilles tendon models.",
+      "vi": "Sự so sánh cơ học giữa ba cấu hình dây neo không thắt cho việc làm vỡ gân Achilles trong mô hình gân bovine Achilles mới."
+    },
+    "doi:10.1177/23259671261485725": {
+      "en": "Epidemiological Review of Pediatric and Adolescent Acute Musculoskeletal Dance-Related Injuries From 2009 to 2024.",
+      "vi": "Tạp chí khoa học về khoa nhi và trẻ vị thành niên về nhảy múa cấp tính của Musculoskeleal Dance-Related Injuries từ năm 2009 đến 2024."
+    },
+    "doi:10.1177/23259671261486431": {
+      "en": "Comparable Strength and Jump Performance After Revision Anterior Cruciate Ligament Reconstruction With and Without Lateral Extra-articular Tenodesis.",
+      "vi": "Sức mạnh và nhảy có thể so sánh với sức mạnh và khả năng diễn xuất sau khi xem xét lại phần trước liên quan đến việc tái cấu trúc Ligament với và không có phần bổ sung sau."
+    },
+    "doi:10.1016/j.jbiomech.2026.113732": {
+      "en": "Analysis of the deformation characteristics of the medial collateral ligament based on dynamic ultrasound and three-dimensional motion capture.",
+      "vi": "Phân tích các đặc tính biến dạng của các phương tiện truyền thông dựa trên siêu âm năng động và quay chuyển động ba chiều."
+    },
+    "doi:10.1016/j.injury.2026.113961": {
+      "en": "Incidence and predictors of concussion following acute traumatic shoulder dislocation: A national claims-based cohort study of 736,379 patients.",
+      "vi": "Sự nổi loạn và những dự đoán của chấn động sau sự giải tán đau đớn cấp tính: một nghiên cứu quân đội dựa trên nền tảng quốc gia của 736.379 bệnh nhân."
+    },
+    "PMC:PMC13862550": {
+      "en": "Irreducible posterolateral knee dislocation with medial capsuloligamentous buttonholing: a case report",
+      "vi": "Bị trật khớp đầu gối bởi một vụ án."
+    },
+    "PMC:PMC13862738": {
+      "en": "Epidemiological Review of Pediatric and Adolescent Acute Musculoskeletal Dance-Related Injuries From 2009 to 2024",
+      "vi": "Tạp chí khoa học về khoa nhi và thiếu niên Cơ quan Vũ điệu Musculoskeleal Related Từ năm 2009 đến 2024"
+    },
+    "PMC:PMC13862764": {
+      "en": "Comparable Strength and Jump Performance After Revision Anterior Cruciate Ligament Reconstruction With and Without Lateral Extra-articular Tenodesis",
+      "vi": "Sức mạnh và nhảy có thể so sánh được sau khi revision a nội bộ đóng đinh lên cây cột tái cấu trúc Ligament với và không có phần bổ sung sau của khóa"
+    },
+    "doi:10.3389/fsurg.2026.2020663": {
+      "en": "Slot-targeted longitudinal unicortical femorotomy for the extraction of an incarcerated femoral intramedullary nail during hip arthroplasty: a case report.",
+      "vi": "Vết cắt từ lâu không liên quan đến xã hội cho việc lấy ra một cái móng tay trong bụng trong suốt thời gian phẫu thuật hông: một báo cáo trường hợp."
+    },
+    "doi:10.3389/fsurg.2026.1935955": {
+      "en": "Impact of direct oral anticoagulants on clinical outcomes and safety in elderly patients with hip fractures: a systematic review and meta-analysis.",
+      "vi": "Tác động trực tiếp của thuốc chống đông máu miệng trên kết quả lâm sàng và an toàn cho bệnh nhân già bị gãy hông: một bài phê bình hệ thống và phân tích dị ứng."
+    },
+    "doi:10.3389/fsurg.2026.1984299": {
+      "en": "Clinical translation of finite element analysis in the management of osteoporotic vertebral compression fractures: a narrative review.",
+      "vi": "Dịch bệnh của phân tích yếu tố hữu hạn trong quản lý xương sống bị gãy xương sống: một bài kiểm tra tường thuật."
     }
   }
 }
