@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-14T15:17:46+00:00",
+  "updated_at_utc": "2026-12-15T03:02:40+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -5665,6 +5665,102 @@
     "doi:10.3389/fsurg.2026.1984299": {
       "en": "Clinical translation of finite element analysis in the management of osteoporotic vertebral compression fractures: a narrative review.",
       "vi": "Dịch bệnh của phân tích yếu tố hữu hạn trong quản lý xương sống bị gãy xương sống: một bài kiểm tra tường thuật."
+    },
+    "doi:10.1308/rcsann.2026.0140": {
+      "en": "Weekly orthogeriatric input in spinal trauma: outcomes of a retrospective service evaluation.",
+      "vi": "Đầu vào hàng tuần trong chấn thương cột sống: kết quả đánh giá hoạt động hồi tưởng."
+    },
+    "doi:10.1007/s11701-026-04349-7": {
+      "en": "Transition from hand-assisted laparoscopic to robotic living donor nephrectomy at a single center: a sequential era comparison of perioperative donor outcomes.",
+      "vi": "Giao dịch từ nội soi tay cho đến phẫu thuật cắt bỏ tủy sống robot tại một trung tâm duy nhất: một thời kỳ tạm thời so sánh giữa những người hiến tặng không hợp tác."
+    },
+    "doi:10.2340/17453674.2026.47183": {
+      "en": "The interaction between multimorbidity and end-stage osteoarthritis on the risk of long-term opioid use: a cohort study of 85,471 patients with total hip arthroplasty.",
+      "vi": "Sự tương tác giữa đa sắc thái và giai đoạn cuối cùng của viêm màng não với nguy cơ sử dụng opioid trong một thời gian dài: một nghiên cứu đoàn thể của 85.471 bệnh nhân với nguyên tố hông."
+    },
+    "doi:10.1007/s11701-026-04362-w": {
+      "en": "The association of age with clinical outcomes and implant survival after robotic-assisted unicompartmental knee arthroplasty.",
+      "vi": "Sự kết hợp của tuổi tác với những kết quả lâm sàng và sự sinh tồn sau khi người máy cộng tác với nhau một phần đầu gối."
+    },
+    "doi:10.2340/17453674.2026.47181": {
+      "en": "Supine-to-standing sacro-femoral-pubic angle changes minimally after total hip arthroplasty: a prospective cohort study.",
+      "vi": "Góc vô đạo đức bằng xương chậu thay đổi tối thiểu sau khi tổng khối xương hông: một nghiên cứu tập thể tương lai."
+    },
+    "doi:10.1007/s11701-026-04306-4": {
+      "en": "Robotic-assisted versus conventional total knee arthroplasty: a narrative review of clinical, surgical, economic, and learning curve outcomes.",
+      "vi": "Robot được hỗ trợ với toàn bộ động tác đầu gối thông thường: một bài phê bình tường thuật về các kết quả lâm sàng, phẫu thuật, kinh tế và học đường cong."
+    },
+    "doi:10.1007/s11701-026-04322-4": {
+      "en": "Robotic-assisted shoulder arthroplasty: the past, the present and the future.",
+      "vi": "Sự hỗ trợ từ vai bằng robot: quá khứ, hiện tại và tương lai."
+    },
+    "doi:10.1302/2046-3758.1512.bjr-2025-0351.r4": {
+      "en": "Proteomic profiling implicates profilin-1 dysregulation in the pathogenesis of adolescent idiopathic scoliosis.",
+      "vi": "Phân tích mô phỏng có liên quan đến bệnh profilin-1 trong sự lây nhiễm mầm bệnh của bệnh xơ cứng củ vị thành niên."
+    },
+    "doi:10.2340/17453674.2026.47180": {
+      "en": "Pain and sleep in the first 8 postoperative weeks after primary total knee arthroplasty: a Latent Class Growth Modelling analysis of 964 patients.",
+      "vi": "Nỗi đau và giấc ngủ trong 8 tuần đầu sau khi phẫu thuật hoàn toàn đầu gối: một phân tích phát triển lớp học mới của 964 bệnh nhân."
+    },
+    "doi:10.1038/s41413-026-00598-2": {
+      "en": "Osteoblast-derived RANKL attenuates osteoarthritis by regulating subchondral bone homeostasis through MAPK signaling.",
+      "vi": "Nợ máu nguyên chất RANKL làm giảm viêm khớp xương dưới chuẩn bằng cách điều chỉnh xương ở trong cơ thể thông qua MAPK tín hiệu."
+    },
+    "doi:10.1097/corr.0000000000004225": {
+      "en": "Does Adding the Elephant Ear Sign Improve the Positive Predictive Value of Multisign Radiographic Assessment for Acetabular Retroversion?",
+      "vi": "Có phải việc thêm đôi tai voi cải thiện giá trị dự đoán tích cực của việc hỗ trợ phóng xạ đa số cho việc tái định hướng hình?"
+    },
+    "doi:10.2340/17453674.2026.47184": {
+      "en": "Association of prior osteotomy around the knee and patient-reported outcomes after total knee arthroplasty: a Swedish registry-based study on 5,625 patients.",
+      "vi": "Hiệp hội phẫu thuật não trước đầu gối và kết quả của bệnh nhân sau khi hoàn toàn đầu gối: một nghiên cứu dựa trên lý lịch Thụy Điển trên 5.625 bệnh nhân."
+    },
+    "doi:10.1097/prs.0000000000013656": {
+      "en": "A Novel Approach to Osteotomy in Rhinoplasty: Reverse Lateral Osteotomy as an Alternative to Traditional Lateral Osteotomy.",
+      "vi": "Một cách tiếp cận mới tới việc phẫu thuật cắt âm lượng Rhinoplasty: Dòng Xa cổ tử cung là một phương pháp khác để giải phẫu tử cung theo truyền thống."
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0254.r1": {
+      "en": "'Waiting poorly' for hip and knee arthroplasty: factors associated with patient-reported deterioration in health and quality of life : findings of the multicentre WAIT-DATA study.",
+      "vi": "Chờ đợi không tốt cho hông và đầu gối nghệ thuật: các yếu tố liên quan đến sự suy thoái của bệnh nhân trong sức khỏe và chất lượng cuộc sống: tìm kiếm của nghiên cứu đa trung tâm chờ đợi-ATA."
+    },
+    "PMC:PMC13863815": {
+      "en": "All‐Arthroscopic Repair of Lateral Meniscal Anterior Root Tear Using Knotless Suture Anchor",
+      "vi": "Tất cả việc sửa chữa nghệ thuật nội soi của cửa sau Meniscal Arnear sử dụng Knotless Suture Anchor"
+    },
+    "doi:10.1002/atn2.70356": {
+      "en": "All-Arthroscopic Repair of Lateral Meniscal Anterior Root Tear Using Knotless Suture Anchor.",
+      "vi": "Tất cả công việc sửa chữa nghệ thuật ở cửa sau rễ sụn chêm Water sử dụng Knotless Suture Anchor."
+    },
+    "doi:10.1177/1759720x261517118": {
+      "en": "Tofacitinib for axial psoriatic arthritis: Frequentist and post-hoc Bayesian analyses of a randomised, double-blind, placebo-controlled trial.",
+      "vi": "Tofacitinibib cho viêm khớp pseritic: Frequentist và re-hoc Bayesian phân tích của một sự ngẫu nhiên, mù đôi, kiểm soát giả dược."
+    },
+    "doi:10.1097/bot.0000000000003326": {
+      "en": "Low-Dose Aspirin Is Associated with Favorable Venous Thromboembolism Outcomes After Hip Fracture Surgery in High-Risk Patients.",
+      "vi": "Low-Dose Aspirin là hợp tác với chủ nghĩa Thrombobol đáng mến xuất hiện sau cuộc giải phẫu hip Frauture ở bệnh nhân cao cấp."
+    },
+    "doi:10.1016/j.artd.2026.102228": {
+      "en": "Strength Deficits Are Evident, Independent of Postural Balance, but Correlate With Patient-Reported Outcomes After Total Knee Arthroplasty: Prioritizing Patient-Specific Rehabilitation.",
+      "vi": "Phản biện sức mạnh là dấu hiệu riêng biệt của sự cân bằng hậu chấn thương, nhưng Correlate với bệnh nhân-được thông báo ra đời sau khi tổng bộ xương đầu gối của bệnh nhân bị suy nhược: ưu tiên sự hồi phục đặc biệt của bệnh nhân."
+    },
+    "doi:10.1016/j.artd.2026.102206": {
+      "en": "Acetabular Revision for Massive Acetabular Bone Loss: Novel Surgical Technique Using a Porous Tantalum Jumbo Cup and a Posterior Column Plate Unitized Reconstruction.",
+      "vi": "Khu vực tái phân vùng cho khu vực xương hình tròn khổng lồ: khoa phẫu thuật khoa phẫu thuật sử dụng một chiếc cúp Tarous Tantalum Jumbo và một công trình tái cấu trúc cột bên cạnh."
+    },
+    "PMC:PMC13864230": {
+      "en": "‘Waiting poorly’ for hip and knee arthroplasty: factors associated with patient-reported deterioration in health and quality of life : findings of the multicentre WAIT-DATA study",
+      "vi": "‘ Chờ đợi không tốt cho hông và đầu gối: các yếu tố liên quan đến sự suy thoái của bệnh nhân trong sức khỏe và chất lượng cuộc sống: tìm kiếm các nghiên cứu đa trung tâm chờ đợi-ATA"
+    },
+    "PMC:PMC13863953": {
+      "en": "Strength Deficits Are Evident, Independent of Postural Balance, but Correlate With Patient-Reported Outcomes After Total Knee Arthroplasty: Prioritizing Patient-Specific Rehabilitation",
+      "vi": "Phản biện sức mạnh là dấu hiệu riêng biệt của sự cân bằng hậu chấn thương, nhưng Correlate với bệnh nhân-được báo cáo kết quả sau khi tổng bộ xương đầu gối: ưu tiên hóa sự phục hồi bệnh nhân đặc biệt"
+    },
+    "PMC:PMC13864231": {
+      "en": "Proteomic profiling implicates profilin-1 dysregulation in the pathogenesis of adolescent idiopathic scoliosis",
+      "vi": "Phân tích vũ trụ liên quan đến chứng bệnh profilin-1 trong sự lây nhiễm mầm bệnh của bệnh xơ cứng củ vị thành niên"
+    },
+    "PMC:PMC13863555": {
+      "en": "Acetabular Revision for Massive Acetabular Bone Loss: Novel Surgical Technique Using a Porous Tantalum Jumbo Cup and a Posterior Column Plate Unitized Reconstruction",
+      "vi": "Khu vực tái phân phối hình tròn cho bộ xương hình ách khổng lồ: khoa phẫu thuật khoa phẫu thuật sử dụng một chiếc cúp Tarous Tantalum Jumbo và một sự tái cấu trúc cột cao nguyên được thiết lập lại"
     }
   }
 }
