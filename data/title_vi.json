@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-15T15:05:30+00:00",
+  "updated_at_utc": "2026-12-16T02:12:53+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -5761,6 +5761,150 @@
     "PMC:PMC13863555": {
       "en": "Acetabular Revision for Massive Acetabular Bone Loss: Novel Surgical Technique Using a Porous Tantalum Jumbo Cup and a Posterior Column Plate Unitized Reconstruction",
       "vi": "Khu vực tái phân phối hình tròn cho bộ xương hình ách khổng lồ: khoa phẫu thuật khoa phẫu thuật sử dụng một chiếc cúp Tarous Tantalum Jumbo và một sự tái cấu trúc cột cao nguyên được thiết lập lại"
+    },
+    "doi:10.1302/2633-1462.712.bjo-2026-0130": {
+      "en": "The effect of ropivacaine local anaesthetic on the compressive properties of polymethyl methacrylate bone cement.",
+      "vi": "Tác động của khíroivacaine địa phương làm tê liệt các đặc tính nén của xi măng xương polymethyl methacrylate."
+    },
+    "doi:10.1007/s10067-026-08610-0": {
+      "en": "Musculoskeletal ultrasound for gout across Asia-Pacific practice settings: reported access, provider specialty and training in an APLAR survey.",
+      "vi": "Siêu âm Musculoskeleleal cho gout thông qua các thiết lập thực hành Châu Á: thông báo truy cập, chuyên gia cung cấp và đào tạo trong một cuộc khảo sát APUR."
+    },
+    "doi:10.1007/s11701-026-04326-0": {
+      "en": "Continuum robots for orthopaedic surgery: pre-clinical landscape, technical evolution, evidence gaps, and translational perspectives.",
+      "vi": "Robot liên tục cho phẫu thuật chỉnh hình: phong cảnh tiền lâm sàng, tiến hóa kỹ thuật, lỗ hổng bằng chứng, và góc nhìn dịch thuật."
+    },
+    "doi:10.1302/2046-3758.1512.bjr-2026-0159.r2": {
+      "en": "Combined fixation with sacroiliac screw and retrograde S2 alar iliac screw for Day II pelvic crescent fractures : a finite element analysis and clinical study.",
+      "vi": "Kết hợp với vít xương đòn và ngược cấp S2 alar aliac cho ngày thứ 2 xương chậu gãy: phân tích yếu tố hữu hạn và nghiên cứu lâm sàng."
+    },
+    "doi:10.1007/s00256-026-05467-x": {
+      "en": "Accessory iliotibial band-meniscal ligament on knee MRI: association with edema-like signal deep to the iliotibial band.",
+      "vi": "Liên kết với tín hiệu giống như phù, sâu đến băng đảng."
+    },
+    "doi:10.1016/j.bone.2026.118210": {
+      "en": "Sulfate biology in skeletal development and mineralisation: A review on emerging mechanisms and clinical implications.",
+      "vi": "Phân nửa sinh học trong sự phát triển xương và sự khoáng chất: một bài phê bình về cơ chế mới nổi và các ứng dụng lâm sàng."
+    },
+    "doi:10.1016/j.bone.2026.118212": {
+      "en": "Spatial adaptations of the osteocyte network during critical-size bone repair are altered by aging.",
+      "vi": "Sự thích nghi giữa mạng lưới tế bào thần kinh trong quá trình sửa chữa xương cỡ quan trọng bị thay đổi bởi lão hóa."
+    },
+    "doi:10.1007/s11701-026-04311-7": {
+      "en": "Robotic-assisted glenoid preparation achieves the planned baseplate version and inclination in reverse shoulder arthroplasty.",
+      "vi": "Sự chuẩn bị tinh hoàn robot đạt được một phiên bản cơ bản được lên kế hoạch và khuynh hướng ngược lại của cơ bắp vai."
+    },
+    "doi:10.1016/j.jse.2026.12.012": {
+      "en": "Prediction of Humeral Retrotorsion from Partial Shoulder CT Using a Combined Scapula and Humerus Statistical Shape Model.",
+      "vi": "Dự đoán về sự tái cấu trúc Humeral từ máy chụp cắt lớp bộ phận sử dụng một mô hình Scapula và thống kê Humerus."
+    },
+    "PMC:PMC13866672": {
+      "en": "Horizontal Cleavage Tear Repair Shows a Low Reoperation Rate at Short‐Term Follow‐Up",
+      "vi": "Công cụ sửa chữa nước mắt nằm ngang cho thấy tỷ lệ tái sử dụng thấp ở tốc độ ngắn"
+    },
+    "doi:10.1002/ars2.70182": {
+      "en": "Horizontal Cleavage Tear Repair Shows a Low Reoperation Rate at Short-Term Follow-Up.",
+      "vi": "Việc sửa chữa nước mắt theo chiều ngang cho thấy tỷ lệ tái sử dụng thấp tại Short-Term follow-Up."
+    },
+    "doi:10.1007/s11701-026-04239-y": {
+      "en": "From intraoperative balance to patient benefit: a validation-chain review of soft-tissue measurement in robot-assisted personalized total knee arthroplasty.",
+      "vi": "Từ sự cân bằng không hợp tác đến lợi ích của bệnh nhân: một bài phê bình chứng nhận về đo lường mềm trong việc hỗ trợ toàn bộ đầu gối nhân tạo robot."
+    },
+    "doi:10.1007/s11701-026-04335-z": {
+      "en": "Forecasting robotic-assisted shoulder arthroplasty adoption in the United States through 2040.",
+      "vi": "Thay thế cho việc nhận nuôi vai bằng robot ở Mỹ đến năm 2040."
+    },
+    "doi:10.1016/j.bone.2026.118209": {
+      "en": "Evolving osteoporosis management in Southeast Asia: Risk-stratified, sequential, and goal-directed therapy.",
+      "vi": "Quản lý khối u ở Đông Nam Á, có nguy cơ nguy hiểm, hạn chế, và liệu pháp định hướng mục tiêu."
+    },
+    "doi:10.1016/j.jse.2026.12.013": {
+      "en": "Endoscopic-Assisted Infraclavicular First Rib Resection and Scalenotomy for Neurogenic Thoracic Outlet Syndrome.",
+      "vi": "Nội soi - hỗ trợ Infravile First Rib Recate và co giật cho hội chứng Thoracic Outlet thần kinh."
+    },
+    "doi:10.1111/os.70484": {
+      "en": "Discordance Between Coronary CT and Invasive Angiography Before Hip or Knee Arthroplasty.",
+      "vi": "Không ghi âm giữa chụp cắt lớp đăng quang và chụp X-quang mạch máu trước vùng hip hay đầu gối."
+    },
+    "doi:10.1016/j.bone.2026.118211": {
+      "en": "Deep learning-based opportunistic CT screening for osteoporosis: Multi-vertebral assessment, agreement with DXA and fracture risk.",
+      "vi": "Kiểm tra chụp cắt lớp cơ hội cơ hội cho chứng thoái hóa xương chậu: đánh giá đa ngôn ngữ, hợp đồng với DXA và nguy cơ gãy xương."
+    },
+    "doi:10.1016/j.jse.2026.12.008": {
+      "en": "Button Fixation May Yield Higher Load to Failure Than Suture Anchors in Distal Biceps Repair: A Systematic Review and Meta-Analysis of Biomechanical Studies.",
+      "vi": "Sửa nút có thể đưa tải cấp cao hơn so với Suture Anchors trong công ty sửa chữa Distal Biiceps: Một bản ôn lại hệ thống và phân tích gộp of Biomechanical Studies."
+    },
+    "doi:10.1016/j.knee.2026.104719": {
+      "en": "Anterior cruciate ligament preservation with early primary repair in skeletally immature patients results in favorable clinical and structural outcomes.",
+      "vi": "Bảo quản dây chằng nội thất với việc chữa trị sơ bộ cho những bệnh nhân chưa trưởng thành về xương sẽ đem lại kết quả thuận lợi cho bệnh nhân và cấu trúc."
+    },
+    "doi:10.1016/j.injury.2026.113992": {
+      "en": "What is the role of fibular fixation in distal tibial nailing? A narrative review and decision algorithm.",
+      "vi": "Vai trò của sự cố định sợi thần kinh trong việc cắt móng chân là gì? một thuật toán xem xét tường thuật và quyết định."
+    },
+    "doi:10.1016/j.injury.2026.113995": {
+      "en": "The contribution of musculoskeletal point-of-care ultrasound in adult and pediatric emergency departments: A narrative review.",
+      "vi": "Sự đóng góp của sóng siêu âm điểm chăm sóc người lớn và khoa nhi: một bài phê bình tường thuật."
+    },
+    "doi:10.1016/j.injury.2026.113991": {
+      "en": "Observer reliability of RUST and mRUST for long-bone fracture healing assessment: A systematic review and meta-analysis of 54 reports.",
+      "vi": "Quan sát đáng tin cậy của RTT và MIT cho đánh giá gãy xương dài: đánh giá hệ thống và meta-anasis của 54 báo cáo."
+    },
+    "doi:10.1016/j.injury.2026.113986": {
+      "en": "The fate of free bone fragments in open long bone fractures. Should we keep them or bin them? A case series, proposal of the Bone Preservation Scoring System (BPSS) and review of the literature.",
+      "vi": "Chúng ta có nên giữ chúng hay bỏ đi? một loạt trường hợp, đề xuất về hệ thống phòng chống xương (BPSS) và xem xét các tác phẩm văn học."
+    },
+    "doi:10.1177/23259671261506070": {
+      "en": "The Impact of Preoperative Femoral Head Cartilage Damage on Patient-Reported Outcomes After Hip Arthroscopy: A 5-Year Follow-up Study.",
+      "vi": "Tác động của bộ phận đầu bị rối loạn luân lý trước khi bị bệnh nhân thông báo kết quả sau khi nghiên cứu 5-Year theo dõi."
+    },
+    "doi:10.1177/23259671261506065": {
+      "en": "Shoulder Instability in Wrestlers: A Systematic Review.",
+      "vi": "Tính bền bỉ của đấu vật: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1016/j.injury.2026.113969": {
+      "en": "Open tibia and fibula fractures as a marker of severe concomitant injuries in pedestrians struck by vehicles: A national trauma registry study.",
+      "vi": "Mở tibia và fibula gãy xương như một dấu hiệu của những chấn thương liên hợp nghiêm trọng ở người đi bộ bị xe tông: một nghiên cứu thương tổn quốc gia."
+    },
+    "doi:10.1177/23259671261499888": {
+      "en": "The Association Between Graft Pretensioning and Clinical Outcomes Following Lower Trapezius Transfer for Irreparable Posterosuperior Rotator Cuff Tears.",
+      "vi": "Hiệp hội giữa việc dẫn đầu và kết quả lâm sàng theo sau Trapezius Lower Trapezius chuyển tiếp cho Inreparable Postero Pretention and Cuff tearss."
+    },
+    "doi:10.1177/23259671261505172": {
+      "en": "The ACL Multidimensional Readiness Score: A Clinical Tool for Return-to-Sport Decision Making After ACL Reconstruction With Internal Validation.",
+      "vi": "Điểm số đọc đa chiều ACL: Một công cụ y tế cho quyết định trở lại-con tàu sau khi ACL tái cấu trúc với kiểm tra nội bộ."
+    },
+    "PMC:PMC13865303": {
+      "en": "The Impact of Preoperative Femoral Head Cartilage Damage on Patient-Reported Outcomes After Hip Arthroscopy: A 5-Year Follow-up Study",
+      "vi": "Tác động của đầu bị rối loạn luân lý trước khi bị tổn thương ở bệnh nhân-được thông báo là có kết quả sau khi nghiên cứu cơ cấu hip: một nghiên cứu 5-Year theo dõi"
+    },
+    "PMC:PMC13865358": {
+      "en": "The Association Between Graft Pretensioning and Clinical Outcomes Following Lower Trapezius Transfer for Irreparable Posterosuperior Rotator Cuff Tears",
+      "vi": "Hiệp hội giữa việc dẫn đầu và thực hiện bệnh viện sau khi Trapezius giảm giá trị của bệnh nhân sau khi sản xuất nước mắt có thể tách rời"
+    },
+    "PMC:PMC13865115": {
+      "en": "The ACL Multidimensional Readiness Score: A Clinical Tool for Return-to-Sport Decision Making After ACL Reconstruction With Internal Validation",
+      "vi": "Điểm số đọc đa chiều ACL: Một công cụ y tế cho quyết định trở lại-cong-Sport Làm sau khi ACL tái cấu trúc với thẩm tra nội bộ"
+    },
+    "doi:10.1002/micr.70379": {
+      "en": "Template-Only Printing Without Printed Bone Models in Fibula Jaw Reconstruction.",
+      "vi": "In mẫu duy nhất mà không có mô hình xương in trong việc sửa chữa hàm răng Fibula."
+    },
+    "PMC:PMC13865228": {
+      "en": "Shoulder Instability in Wrestlers: A Systematic Review",
+      "vi": "Tính bền bỉ của đấu vật: Một cuộc ôn lại hệ thống"
+    },
+    "doi:10.1002/msc.70328": {
+      "en": "Osteoporosis Detection Through Opportunistic Analysis of Routine Computed Tomography Scans.",
+      "vi": "Phát hiện ra bệnh viêm màng não qua phân tích cơ hội của quét tuyến vú đã tính."
+    },
+    "doi:10.1002/micr.70377": {
+      "en": "Functional Outcomes of Free Medial Gastrocnemius Transfer for Upper Limb Reconstruction: A Retrospective Case Series.",
+      "vi": "Những kết quả có hàm số của chương trình truyền hình truyền tải Free Medialcnemius cho tái cấu trúc cấp cao: một giải đấu Retrospeive Case."
+    },
+    "doi:10.1002/msc.70326": {
+      "en": "Effect of Postural Respiration Techniques on Pain and Range of Motion in Patients With Chronic Neck Pain: A Randomized Controlled Trial Featuring a Novel Sensor Device-Based Assessment of Range of Motion.",
+      "vi": "Hiệu quả của việc hô hấp kỹ thuật sau thời hậu kỳ về cơn đau và sự chuyển động trong bệnh nhân với cơn đau kinh niên: một sự kiểm soát ngẫu nhiên của Trial Feturating một thiết bị cảm biến không dây của phạm vi chuyển động."
     }
   }
 }
