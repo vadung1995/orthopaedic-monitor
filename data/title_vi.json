@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-19T17:42:35+00:00",
+  "updated_at_utc": "2026-12-20T06:35:31+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6229,6 +6229,146 @@
     "PMC:PMC13869822": {
       "en": "A systematic review of the impact of the Coonrad-Morrey elbow arthroplasty over the last 45 years: past, present and future implications for practice",
       "vi": "Một sự xem xét hệ thống về tác động của cùi chỏ Coonrad-Morrey trong 45 năm qua: quá khứ, hiện tại và tương lai cho thực hành"
+    },
+    "doi:10.1016/j.joca.2026.12.009": {
+      "en": "Wnt/β-catenin Signaling Mediates MGMT Epigenetic Dysregulation and Selective Trabecular Bone Loss in PS-MPs-Associated Osteochondral Degeneration.",
+      "vi": "Wt/Ect-clen-climining Mediates MGMT Epicregation và pickive Trabecular Bones in PS-Associated Osteododral Dy."
+    },
+    "doi:10.1016/j.jbspin.2026.106182": {
+      "en": "The Usefulness of Salivary Glands Ultrasonography in the Diagnosis of Sjögren's Disease: A Systematic Review and Meta-Analysis.",
+      "vi": "Sự tận dụng của phép cộng Glands supersonography trong chẩn đoán bệnh Sjögren: Một cuộc kiểm tra hệ thống và phân tích gộp."
+    },
+    "doi:10.1016/j.bone.2026.118215": {
+      "en": "Targeting chemokine CCR7 axis attenuates aberrant ossification following physeal fracture.",
+      "vi": "Nhắm vào trục hóa trị CCR7 làm tăng cường độ phân giải sau khi bị nứt xương."
+    },
+    "doi:10.1302/2046-3758.1512.bjr-2025-0802.r1": {
+      "en": "Synovitis-dependent histopathological and molecular signatures of cartilage and bone degradation linked to symptomatic presentation in distinct profiles of late-stage osteoarthritis.",
+      "vi": "Bệnh viêm màng não phụ thuộc vào ngoại cảm và dấu hiệu phân tử của sự thoái hóa xương liên quan đến triệu chứng trong các hồ sơ đặc biệt của viêm màng não giai đoạn cuối."
+    },
+    "doi:10.1016/j.knee.2026.104726": {
+      "en": "Robotic-assisted unicompartmental knee arthroplasty provides a more natural perception of the knee joint than navigation-assisted surgery: A retrospective study.",
+      "vi": "Sự hỗ trợ của robot-một phần đầu gối tạo nên nhận thức tự nhiên về khớp đầu gối hơn là phẫu thuật định hướng: một nghiên cứu nhìn lại."
+    },
+    "doi:10.1111/os.70494": {
+      "en": "Radiographic Acromial Morphology Predicts Full-Thickness Rotator Cuff Tears: Development of an Integrated Morphometric Risk Stratification System.",
+      "vi": "Sự phát triển của một hệ thống kích thích quang học."
+    },
+    "doi:10.1177/19386400261513935": {
+      "en": "Post-operative Wound Complications After Foot and Ankle Surgery With and Without Intra-operative Vancomycin Powder: A Retrospective Cohort Study.",
+      "vi": "Sau khi phẫu thuật sau khi phẫu thuật chân và Ankle với Vancomycin Powder: một nghiên cứu phục hồi chức năng."
+    },
+    "doi:10.1016/j.jbspin.2026.106181": {
+      "en": "Position-dependent groove sign in eosinophilic fasciitis.",
+      "vi": "Dấu hiệu phụ thuộc vào vị trí ở viêm mạch chủ eoosinophilic."
+    },
+    "doi:10.1186/s41747-026-00870-4": {
+      "en": "Phantom-based feasibility and repeatability of digital radiography-derived bone mineral density and strain index: a phantom study.",
+      "vi": "Xác suất dựa trên ma và khả năng lặp đi lặp lại của mật độ khai khoáng xương vô tuyến kỹ thuật số và chỉ số căng thẳng: một nghiên cứu ma."
+    },
+    "doi:10.1371/journal.pone.0349989": {
+      "en": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
+      "vi": "Sự khác biệt giữa giới tính và thể thao trong chuyển động trí tuệ nhân tạo hiệu quả trong giới vận động viên thể thao đa thể thao trẻ tuổi."
+    },
+    "doi:10.1177/19386400261513929": {
+      "en": "Debridement and Delivery of Cartilage Allograft for Treatment of an Osteochondral Lesion of the Great Toe: An Entirely Arthroscopic Approach.",
+      "vi": "Ủy nhiệm và giao hàng của Cartitage Allograft cho việc điều trị một dung dịch Lesion của Đại Tose: một phương pháp tiếp cận toàn diện Arthrcopic."
+    },
+    "doi:10.1371/journal.pone.0361081": {
+      "en": "Clinical and radiographic outcomes, complications, and survivorship of mobile-bearing (Hintegra) versus fixed-bearing (Cadence) total ankle arthroplasty: A single-center comparative cohort.",
+      "vi": "Kết quả lâm sàng và phóng xạ, biến chứng, và sự tồn tại của sự chịu đựng điện thoại di động (Hintegra) so với sự cố định (Cadence) tổng cộng động mạch chủ mắt cá chân: một nhóm tương đối trung tâm."
+    },
+    "doi:10.1016/j.jamda.2026.106561": {
+      "en": "Changes in Post-Acute Care Use Across the Pandemic and Beyond: A Rehabilitation Service Area Analysis.",
+      "vi": "Thay đổi trong bộ phận chăm sóc hậu cấp sử dụng vượt qua Pandemic và hơn nữa: phân tích khu vực phục vụ phục vụ phục vụ phục vụ phục vụ."
+    },
+    "doi:10.1016/j.jbspin.2026.106183": {
+      "en": "Can cluster analysis redefine phenotypes in giant cell arteritis? Data from the ARTESER registry.",
+      "vi": "Phân tích cụm có thể định nghĩa lại các kiểu hình trong viêm động mạch khổng lồ không?"
+    },
+    "doi:10.1371/journal.pone.0364539": {
+      "en": "Association of pitavastatin use with bone markers and bone mineral density in postmenopausal women.",
+      "vi": "Hợp đồng với pitavastatin sử dụng với dấu xương và mật độ khoáng chất ở phụ nữ hậu phẫu."
+    },
+    "doi:10.1016/j.jbspin.2026.106185": {
+      "en": "An unusual case of Erdheim-Chester disease.",
+      "vi": "Một trường hợp khác thường của bệnh Erdheim-Chester."
+    },
+    "doi:10.1016/j.bone.2026.118213": {
+      "en": "A direct p53-β-catenin regulatory axis restrains Fgfr3+ endosteal stromal cell activity in male mice.",
+      "vi": "Một hoạt động trực tiếp của tế bào p53-clitin điều chỉnh trục Fgfr3+ kết nối tâm thức trong chuột đực."
+    },
+    "doi:10.1186/s40798-026-01175-x": {
+      "en": "Which Accelerometry Devices Should be used to Assess Physical Activity in People with Knee Osteoarthritis and Following Total Knee Replacement: A Systematic Review of Measurement Properties.",
+      "vi": "Thiết bị này nên được dùng để hỗ trợ hoạt động thể chất cho người bị viêm màng não và sau khi thay thế toàn bộ đầu gối: Một bản tóm tắt hệ thống về tính chất đo lường."
+    },
+    "doi:10.1136/bcr-2025-269847": {
+      "en": "Total hip arthroplasty in treating post-traumatic heterotopic ossification resulting in native hip ankylosis.",
+      "vi": "Khám nghiệm xương hông trong điều trị hậu chấn thương tâm lý kết quả là chứng phình xương hông bản xứ."
+    },
+    "doi:10.1186/s40798-026-01167-x": {
+      "en": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review.",
+      "vi": "Sự tiến triển của thuyết phục chức năng và tâm lý học đến ở Athletes với một sự suy nhược cấp tính không có phẫu thuật: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1007/s00256-026-05466-y": {
+      "en": "Preoperative CT assessment of muscle health and early outcomes after robotic total hip arthroplasty.",
+      "vi": "Đánh giá trước khi phẫu thuật chụp cắt lớp về sức khỏe cơ bắp và kết quả ban đầu sau khi người máy hoàn toàn co thắt hông."
+    },
+    "doi:10.1186/s13018-026-07446-3": {
+      "en": "Machine-learning-derived CT morphometric phenotypes are associated with survival, postoperative morbidity, and follow-up functional status in malignant spinal disease.",
+      "vi": "Các kiểu hình chụp cắt lớp tổng hợp bằng máy liên quan đến sự sống còn, bệnh sau phẫu thuật, và chức năng tiếp theo của bệnh ung thư cột sống."
+    },
+    "doi:10.1111/os.70486": {
+      "en": "Lactylation in Musculoskeletal Disorders: A Metabolic-Epigenetic Nexus in Bone and Joint Homeostasis.",
+      "vi": "Phân hủy trong các chứng rối loạn cơ thể Musculoskeleleal: một chứng rối loạn thần kinh trung gian-Epigenetic Nexus in Bone and joint Homeostasis."
+    },
+    "doi:10.1136/bcr-2026-278374": {
+      "en": "Femoral nerve palsy after total hip replacement: complete recovery within 3 months of external neurolysis.",
+      "vi": "thần kinh chân bị liệt sau khi thay hông hoàn toàn: phục hồi hoàn toàn trong vòng 3 tháng bị rối loạn thần kinh bên ngoài."
+    },
+    "doi:10.1016/j.jbiomech.2026.113746": {
+      "en": "Evaluation of joint space distance distributions in thumb carpometacarpal osteoarthritis using CT-based three-dimensional models.",
+      "vi": "Đánh giá khoảng cách không gian kết nối trong viêm màng não ngón tay bằng cách sử dụng các mô hình 3 chiều dựa trên CT."
+    },
+    "doi:10.1016/j.clinimag.2026.111017": {
+      "en": "Knee MRI in older adults with non-traumatic pain: yield by radiographic osteoarthritis severity and documented radiograph review.",
+      "vi": "Chụp cộng hưởng từ đầu gối ở những người lớn tuổi với cơn đau không chấn thương: sản xuất bởi mức độ nghiêm trọng phóng xạ của viêm khớp thần kinh và ghi nhận việc xem lại phóng xạ."
+    },
+    "doi:10.1016/j.jbiomech.2026.113745": {
+      "en": "Exploratory biomechanical subgrouping in amateur runners using hierarchical cluster analysis.",
+      "vi": "Khám phá cơ khí sinh học nhóm các vận động viên nghiệp dư sử dụng phân tích nhóm phân tích từng nhóm."
+    },
+    "doi:10.1016/j.semarthrit.2026.153133": {
+      "en": "Supervised education programs for adults with knee osteoarthritis: A systematic review and meta-analysis of randomized controlled trials.",
+      "vi": "Chương trình giáo dục siêu giám sát cho người lớn bị viêm khớp đầu gối: một sự xem xét hệ thống và siêu phân tích về các thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1016/j.jbiomech.2026.113737": {
+      "en": "Gastrocnemius medialis muscle-tendon function during functional power exercises in typically developing children.",
+      "vi": "Mô tả chức năng cơ-tendon trong quá trình luyện tập năng lượng cho trẻ em đang phát triển."
+    },
+    "doi:10.1177/1759720x261512676": {
+      "en": "Comparative efficacy and safety of drug specific osteoporotic treatment regimens in postmenopausal osteoporosis: A systematic review and network meta-analysis of randomized controlled trials.",
+      "vi": "Sự tương đối hiệu quả và an toàn của các chế độ điều trị tương tự cụ thể osteopomotic chuyên chế trong hậu khoa học: một sự xem xét hệ thống và mạng lưới siêu phân tích của các thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1097/md.0000000000051889": {
+      "en": "Uni-portal non-coaxial spinal endoscopic cross-midline approach for the treatment of multifocal lumbar disc herniation: A case report.",
+      "vi": "Cách tiếp cận xuyên qua tủy sống không xương không cột sống để điều trị khối u đa cột sống: một báo cáo trường hợp."
+    },
+    "doi:10.1097/md.0000000000051989": {
+      "en": "The anatomical basis and clinical implications of Ba Liao acupoint stimulation: A narrative review.",
+      "vi": "Cơ sở giải phẫu học và các tác dụng lâm sàng của kích thích điểm Acupoint: Một bài phê bình tường thuật."
+    },
+    "doi:10.1097/md.0000000000051991": {
+      "en": "Quality and reliability of short-form video content on osteoporosis: A cross-sectional study of TikTok and Bilibili.",
+      "vi": "Chất lượng và sự đáng tin cậy của các đoạn phim ngắn về chứng thoái hóa xương: một nghiên cứu qua phẫu thuật của TikTok và Bililili."
+    },
+    "doi:10.1097/md.0000000000052091": {
+      "en": "Gait analysis in patient with hereditary spastic paraplegia using an RGB-D camera-based markerless gait analysis system: A case report.",
+      "vi": "Phân tích Gait trong bệnh nhân với chứng liệt bẩm sinh sử dụng một hệ thống phân tích không dấu vết dựa trên máy ảnh RGB-D không có dấu ấn: một báo cáo trường hợp."
+    },
+    "doi:10.1111/1756-185x.71016": {
+      "en": "Effect of Antihistamine Use on Analgesic Consumption in Hip Osteoarthritis: A Multicenter Real-Life Cohort Study.",
+      "vi": "Ảnh hưởng của Antihistamine sử dụng về chế độ tiêu thụ Analgesic trong viêm khớp Hip Osteoarthr: một nghiên cứu thực dụng đa khoa học."
     }
   }
 }
