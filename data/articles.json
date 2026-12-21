@@ -1,5 +1,26 @@
 [
   {
+    "id": "doi:10.1097/prs.0000000000012988",
+    "title": "Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery.",
+    "journal": "Plastic and Reconstructive Surgery",
+    "journal_list": "B",
+    "authors": "Smith M, Teunis T.",
+    "published_date": "2026-12-21",
+    "doi": "10.1097/prs.0000000000012988",
+    "pmid": "43211121",
+    "url": "https://doi.org/10.1097/prs.0000000000012988",
+    "abstract": "",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.joca.2026.12.009",
     "title": "Wnt/β-catenin Signaling Mediates MGMT Epigenetic Dysregulation and Selective Trabecular Bone Loss in PS-MPs-Associated Osteochondral Degeneration.",
     "journal": "Osteoarthritis and Cartilage",
@@ -120,8 +141,9 @@
     "pmid": "43212032",
     "url": "https://doi.org/10.1111/os.70494",
     "abstract": "Objective While MRI is the preferred imaging modality for evaluating rotator cuff tears, its routine application is often constrained by high costs and limited accessibility. In contrast, radiographic examination offers greater availability and cost-effectiveness. This study investigated whether an integrated morphometric assessment of radiographic acromial morphology can independently predict full-thickness rotator cuff tears, serving as a reliable initial screening or triage adjunct for the assessment and management of rotator cuff injuries. Methods This retrospective study included 121 patients who underwent arthroscopic supraspinatus repair between January 2021 and December 2023. Acromiohumeral distance (AHD), acromial index (AI), critical shoulder angle (CSA), lateral acromial angle (LAA), acromial slope (AS), acromial type, and osteophytes were measured from preoperative anteroposterior and outlet radiographs to capture acromial morphology in multiple planes. Patients were stratified into partial-thickness tear (n = 45) and full-thickness tear (n = 76) groups based on tendon integrity. Univariate and multivariate analyses were conducted to identify independent predictors, and a risk stratification tool was subsequently developed. Results The full-thickness tear group exhibited a significantly lower median LAA (67.65° vs. 72.60°; p = 0.001) and a higher prevalence of osteophytes (53.9% vs. 20.0%; p Conclusions An integrated morphometric radiographic evaluation incorporating constitutional LAA and acquired acromial osteophytes serves as a reliable strategy for predicting full-thickness supraspinatus tears. This comprehensive risk stratification system offers a low-cost and practical screening tool that may help stratify risk regarding pathological severity and surgical difficulty, particularly for MRI-ineligible patients.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -183,8 +205,9 @@
     "pmid": "43210376",
     "url": "https://doi.org/10.1186/s41747-026-00870-4",
     "abstract": "Objective Conventional dual-energy x-ray absorptiometry (DXA) often fails to identify individuals at high risk of fragility fractures, as more than half occur in patients with non-osteoporotic bone mineral density (BMD). This study evaluates the bone strain index (BSI), a finite element analysis metric based on BMD map estimated from digital radiography (DR) images, as a potential tool for opportunistic osteoporosis screening. Materials and methods Twelve spine phantoms were scanned using standard DXA and two DR systems in single-energy and dual-energy modes. Mean BMD and BSI values were calculated for the entire lumbar segment. Repeatability without repositioning was assessed via coefficient of variation (CoV) and least significant change (LSC) under automated and manual segmentation. Correlation between modalities was evaluated using the coefficient of determination (R 2 ) and Bland-Altman analysis, using DXA-based measurements as the reference. Results Automated segmentation demonstrated high precision for DR-based BSI (CoV 2 up to 0.90), while estimated BMD reached R 2 values up to 0.87. Conclusion In this spine phantom study, DR-based BSI and BMD demonstrated good repeatability and cross-modality agreement with the corresponding DXA-based measurements. This approach may lead to new developments for osteoporosis diagnosis and fragility fracture risk assessment using conventional DR. Key points Question Can radiography provide an alternative to dedicated densitometry for estimating BMD and biomechanical parameters such as BSI? Findings On spine phantoms, DR-derived BSI and estimated BMD achieved showed high repeatability and correlation with the reference DXA-based BSI and BMD measurements. Relevance statement BMD and BSI might potentially be calculated on DR clinical images, offering a future approach for opportunistic bone health assessment. Further studies are warranted to investigate the clinical performance on a wider BMD range and on different DR systems.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -204,8 +227,9 @@
     "pmid": "43210749",
     "url": "https://doi.org/10.1371/journal.pone.0349989",
     "abstract": "Musculoskeletal injuries are a major concern in youth sport, yet traditional screening tools remain limited by subjective scoring and practical constraints. Artificial intelligence (AI)-based markerless motion capture offers an objective, scalable alternative; however, evidence from Southeast Asian athletic populations remains scarce. This cross-sectional study profiled AI-derived movement quality in 170 youth national-level athletes (114 males, 56 females; M age = 18.64, SD = 0.91 years) from 27 competitive sports using the Holomotion movement screening system. The system evaluated 11 functional movements and generated a total movement quality score, an exercise index, and percentage-based indices for seven musculoskeletal conditions. Mann-Whitney U tests compared scores by gender and by contact versus non-contact classification, with Bonferroni adjustment within each family, and Spearman correlations examined associations with training load. Significant gender differences emerged on eight of the nine variables (p < .001), with males recording higher total movement quality scores and females higher values on all remaining indices; the largest effects were for the ligament strain index, the exercise index, and total movement quality (all r = .48). Seven of these eight differences remained significant after adjustment for individual sport. The ankle sprain index was the highest of the seven condition-specific indices, with substantial inter-individual variability. No statistically significant differences were detected between contact and non-contact athletes, and none of the 27 training load correlations reached the multiplicity-adjusted threshold. Gender was therefore associated with larger differences in AI-derived scores than sport type or training volume. As no prospective injury surveillance was conducted, these results describe cross-sectional differences in algorithm-derived movement indices and do not establish injury prediction.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -246,9 +270,10 @@
     "pmid": "43210760",
     "url": "https://doi.org/10.1371/journal.pone.0361081",
     "abstract": "Mobile-bearing (Hintegra) and fixed-bearing (Cadence) total ankle arthroplasty (TAA) systems have distinct kinematic philosophies, but comparisons under standardized evaluation protocols remain limited. This study aimed to evaluate and compare the mid-term (Hintegra) and short- to mid-term (Cadence) clinical and radiographic outcomes, complication profiles, and implant survivorship between these two designs. This retrospective comparative cohort study evaluated 44 primary TAAs (27 Hintegra, 17 Cadence) performed between 2014 and 2024 with a minimum follow-up of 2 years (mean 110.1 ± 14.1 months [range, 75-134] for Hintegra and 47.9 ± 18.5 months [range, 25-81] for Cadence). Clinical efficacy was assessed using validated patient-reported outcome measures, primarily the Ankle Osteoarthritis Scale, Visual Analog Scale for pain, and Short Form-36, with the American Orthopaedic Foot & Ankle Society score as a supportive secondary measure; radiographic alignment, complications (Glazebrook classification), and implant survivorship (Kaplan-Meier analysis) were also assessed. Both groups demonstrated significant postoperative improvements across all clinical outcomes compared with baseline (P < 0.05). Between-group comparisons revealed no statistically significant differences in outcome improvements or final radiographic alignment, and both cohorts restored normal alignment parameters. Complication profiles varied by design: intraoperative fractures were more frequent with Cadence (29.4%, 5/17) than Hintegra (11.1%, 3/27), whereas late wear-related subsidence, osteolysis, and loosening were more common with Hintegra (11.1%-14.8%) than Cadence (5.9%, 1/17 each), with no between-group difference reaching statistical significance. Survivorship was 100% at 2 and 5 years and 96.2% at 9 years for Hintegra, versus 100% at 2 years and 93.3% at 5 years for Cadence (log-rank P = .124). Both systems achieved similar, clinically meaningful improvements in patient-reported outcomes; complication and survivorship comparisons were descriptive given the small sample and unequal follow-up, with diverging risk profiles-early intraoperative fracture with Cadence versus late wear-related failure with Hintegra-that should inform implant selection and long-term surveillance.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
       "Comparative Study",
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -310,8 +335,9 @@
     "pmid": "43210773",
     "url": "https://doi.org/10.1371/journal.pone.0364539",
     "abstract": "This study aimed to assess the effects of pitavastatin therapy on biochemical markers of bone turnover and bone mineral density (BMD) in postmenopausal women with osteopenia or osteoporosis and hypercholesterolemia. This prospective observational study enrolled 70 postmenopausal Korean women who received pitavastatin. Changes in BMD at the femoral neck (FN), total hip (TH), and lumbar spine (LS), as well as bone turnover markers and lipid profiles, including lipoprotein subfractions, were assessed over 12 months. BMD was also assessed during regular clinic visits for up to 4 years. After 12 months of treatment, no statistically significant changes in BMD were observed (-0.001 ± 0.026 at the FN, -0.005 ± 0.032 at the TH, and 0.002 ± 0.037 at the LS; all P values > 0.05). No statistically significant changes in bone turnover markers were observed except for procollagen type I N-terminal propeptide (P1NP), which decreased slightly (-4.0 ± 10.3; P Trial registration ClinicalTrials.gov NCT06359353.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article",
       "Observational Study"
     ],
@@ -374,9 +400,10 @@
     "pmid": "43203388",
     "url": "https://doi.org/10.1186/s40798-026-01175-x",
     "abstract": "Background Accelerometry devices are frequently used to assess physical activity (PA) in people with knee osteoarthritis (OA) and after total knee replacement (TKR). However, comprehensive knowledge of their measurement properties is unclear, along with which device(s) are appropriate for use in these populations. Objectives To appraise and synthesise known measurement properties of accelerometry devices used to assess PA in people with knee OA and following TKR and recommend the most appropriate device(s) for use. Methods Six databases (MEDLINE, Web of Science, SPORTDiscus, CINAHL, SCOPUS, Embase) were searched from inception until November 24th, 2025, and original articles reporting measurement properties of accelerometry devices for measuring PA in people with knee OA or after TKR were included. Two reviewers used COSMIN guidelines to assess the risk of bias, synthesise and rate measurement properties, score the certainty of evidence, and guide recommendations. Results Thirteen studies evaluated the measurement properties of 13 devices assessing step-count, energy-expenditure, time spent in sedentary, light, moderate or vigorous PA intensities, time in PA types (e.g. standing), cadence or walking speed. ActiGraph-GT3X and SenseWear-Armband-Pro3 showed sufficient test-retest reliability [ICC 0.75-0.96] for step-count and PA intensities at ≥ 3 months post-TKR, while IMeasureU and Opal demonstrated sufficient test-retest reliability [ICC 0.92-0.97] for cadence in people with knee OA, with Opal also demonstrating test-retest reliability for walking speed [ICC 0.85]. Fitbit-Charge and Apple-Watch-Series-4 had sufficient construct validity in people with knee OA and at 6 months post-TKR, whereas Fitbit-Alta and SenseWear-Armband-Pro3 had sufficient criterion validity [r = 0.78-0.79] for energy-expenditure at ≥ 3 months post-TKR, with Fitbit-Alta also showing sufficient criterion validity for step-count [r = 0.79]. For the remaining devices, validity, test-retest reliability, or responsiveness was found to be insufficient or indeterminate. Overall, the certainty of evidence ranged from moderate to very low confidence that the true measurement property is close to that of the reported estimate indicating that further evaluation is required (COSMIN Category B). Conclusion Accelerometry devices demonstrate sufficient reliability or validity for some PA metrics, and some may be recommended for use in people with knee OA and post-TKR. Registration PROSPERO (Registration Number: CRD42024594871).",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
       "Systematic Review",
+      "review-article",
       "Journal Article"
     ],
     "paper_type": "review",
@@ -508,9 +535,10 @@
     "pmid": "43203399",
     "url": "https://doi.org/10.1186/s40798-026-01167-x",
     "abstract": "Background Acute ankle injuries are among the most common sports injuries and are associated with substantial time loss and a high risk of recurrence. Understanding recovery trajectories is essential for optimizing rehabilitation and return to play (RTP) decisions. Objective To systematically review the literature of the temporal progression of functional and psychological outcomes in athletes with acute ankle injuries managed conservatively, with the aims of (1) identifying commonly measured outcomes, (2) synthesizing evidence on return to play following acute ankle injuries, and (3) highlighting gaps in comprehensive outcome tracking during rehabilitation. Design Systematic review. Data sources Embase, MEDLINE, PsycINFO, SPORTDiscus, and Web of Science, searched up to September 2025. Eligibility criteria Studies including athletes (≥ 18 years) treated conservatively for acute ankle injuries were eligible if they reported longitudinal functional outcomes (e.g., return to play, range of motion, pain, strength, balance, and sport performance) and/or psychological measures (e.g., readiness, coping, and fear of re-injury). Results Fifteen studies were included. Most involved collegiate or/and elite athletes and focused on short-term follow-up (≤ 4 weeks); few extended beyond 3 months. Pain was the most consistently assessed outcome and demonstrated marked early reductions, supported by meta-regression. Range of motion and strength showed progressive improvements, although assessment methods varied. Balance and stability deficits were commonly reported, with gradual recovery over time; however, heterogeneity in testing protocols limited comparability. Only one study assessed muscle power and endurance, while swelling and inflammatory markers were measured inconsistently. Psychological outcomes were rarely evaluated. Five studies reported RTP, with timelines ranging from days to several months and strongly influenced by injury severity. Quality of life outcomes showed early impairments with partial recovery. Conclusion Conservative rehabilitation supports short- to mid-term recovery in pain, range of motion, strength, and balance after an acute ankle injury. However, inconsistent tools, limited psychological assessment, and limited long-term follow-up restrict identification of reliable RTP predictors. Standardized multidimensional approaches and longitudinal designs are needed to better inform return to play decisions. Prospero registration number CRD42024507182.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
       "Systematic Review",
+      "review-article",
       "Journal Article"
     ],
     "paper_type": "review",
@@ -577,8 +605,9 @@
     "pmid": "43206638",
     "url": "https://doi.org/10.1111/os.70486",
     "abstract": "Lactylation, a recently identified post-translational modification (PTM) derived from glycolysis-produced lactate, has emerged as a critical epigenetic regulator in skeletal biology. This review synthesizes current knowledge on the role of lactylation across a spectrum of musculoskeletal conditions, including osteoarthritis (OA), rheumatoid arthritis (RA), osteoporosis (OP), intervertebral disc degeneration (IVDD), and tendon pathology. Lactylation functions as a context-dependent metabolic switch: it supports osteoblast differentiation and fracture healing in anabolic settings, yet promotes matrix degradation, inflammation, and ferroptosis in degenerative or inflammatory conditions. Mechanistically, lactylation rewires gene transcription, modulates signaling pathways, and interacts with other epigenetic modifications such as m6A methylation and acetylation. Key enzymes such as p300 and KAT8 act as \"writers\" of lactylation, while the physiological substrate specificity of reported \"erasers\" remains incompletely defined. Recent evidence highlights therapeutic potential in targeting lactate production, lactylation-modifying enzymes, or specific lactylated proteins like UGDH and ACSL4 to attenuate disease progression. Furthermore, biomaterial-based interventions and exercise-induced lactylation offer innovative avenues for regenerative therapies. However, challenges remain in deciphering cell-specific dynamics, PTM crosstalk, and in developing precise pharmacological tools. Overall, lactylation serves as a unifying axis connecting metabolism, epigenetic remodeling, and skeletal tissue function. Targeting this modification offers promising diagnostic and therapeutic strategies to rebalance bone homeostasis and treat diverse musculoskeletal disorders.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "review-article",
       "Review",
       "Journal Article"
     ],
@@ -984,7 +1013,7 @@
     "title": "New insights into the effect of irisin on bone tissue: a multiscale approach.",
     "journal": "BONE",
     "journal_list": "A",
-    "authors": "Musenich L, Colaianni G, Baldock C, Tunnicliffe RB, Cain SA, Gautieri A, Ravazzano L, Xiao Y, Tarakanova A, Grano M, Libonati F.",
+    "authors": "Musenich L, Colaianni G, Baldock C, Tunnicliffe RB, Cain SA, Gautieri A, Ravazzano L, Xiao YB, Tarakanova A, Grano M, Libonati F.",
     "published_date": "2026-12-16",
     "doi": "10.1016/j.bone.2026.118202",
     "pmid": "43198895",
@@ -1376,6 +1405,27 @@
     "pmid": "43192389",
     "url": "https://doi.org/10.1016/j.knee.2026.104721",
     "abstract": "Background ACL injury is one of the most serious injuries in female soccer, where surgical delay is thought to damage the meniscus and young age to raise graft-rupture risk. We examined whether the injury-to-surgery interval and patient age are associated with meniscal injury and graft survival. Methods Retrospective single-surgeon cohort of 125 female soccer players (Tegner 9; age 20.8 ± 5.1 years; 52.8% under 20) undergoing primary BPTB reconstruction (2016-2024), with a minimum follow-up of 31 months (mean 75.0). Early (≤3 months, n = 95) versus delayed (>3 months, n = 30) groups were compared with multivariable logistic regression and Fisher's exact test, analysing the medial and lateral meniscus separately. Results Age was associated with graft survival: each additional year was associated with 19% lower odds of secondary ACL injury (aOR 0.81; 95% CI 0.70-0.94; p = 0.006), and players under 20 had a 7-fold higher ipsilateral rupture incidence (12.1% vs 1.7%; p = 0.035). Surgical timing was not associated with graft survival (OR 0.90; p = 1.000) but was associated with more intraoperative meniscal injury when delayed beyond 3 months (70.0% vs 47.4%; aOR 2.44; 95% CI 1.01-5.92), confined to the medial meniscus (50.0% vs 30.5%) with no lateral difference (26.7% vs 27.4%). Among players under 20, secondary injuries clustered in those operated within 3 months (34.7% vs 5.9%), mostly contralateral ACL tears (20.4% vs 0%). Conclusions Delay beyond 3 months was associated with medial meniscal injury, whereas younger age was associated with graft rupture. Contralateral injury in young players operated on early may reflect incomplete recovery at return to play and warrants future research. Level of evidence III.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.bone.2026.118212",
+    "title": "Spatial adaptations of the osteocyte network during critical-size bone repair are altered by aging.",
+    "journal": "BONE",
+    "journal_list": "A",
+    "authors": "Gellée L, Batouche AM, Rey S, Busse B, Jähn-Rickert K, Maurel DB.",
+    "published_date": "2026-12-15",
+    "doi": "10.1016/j.bone.2026.118212",
+    "pmid": "43186749",
+    "url": "https://doi.org/10.1016/j.bone.2026.118212",
+    "abstract": "Osteocyte responses to bone injury remain poorly understood, particularly regarding their spatial and temporal organization and how they are affected by aging. We therefore investigated osteocyte adaptations during critical-size calvaria defect repair in 3-month-old adult and 18-month-old aged male mice. Bilateral defects were created and analysed at days 3, 14, and 28. Bone repair was assessed by micro-computed tomography and histology, while osteocyte density, apoptosis, dendritic morphology, and the expression of semaphorin 3A, podoplanin, and connexin 43 were evaluated by immunofluorescence in native bone regions close to and distant from the defect. Bone apposition occurred predominantly at the defect edges and along the inner periosteum. A significantly lower thickness of newly formed bone was observed at the defect edges in aged mice compared with adult mice at day 14, whereas no significant difference was detected at day 28. In both age groups, osteocyte apoptosis increased near the defect at day 3, followed by reduced osteocyte density and increased empty lacunae at days 14 and 28. Osteocyte dendritic morphology also showed spatially and temporally distinct adaptations: in adult mice, osteocyte dendrite number increased in the distant region from day 3 and remained elevated throughout healing, whereas this response was absent in aged mice, which exhibited lower dendrite number than adults in both regions. Semaphorin 3A and podoplanin expression increased preferentially near the defect in adults, whereas the semaphorin 3A response was attenuated with aging. Connexin 43 expression remained unchanged. Overall, these findings characterize spatial and temporal changes in osteocyte morphology and protein expression during critical-size bone repair and show that aging selectively alters these adaptations, particularly the dendritic response in bone distant from the defect and the semaphorin 3A response near the defect.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -1884,27 +1934,6 @@
       "Journal Article"
     ],
     "paper_type": "review",
-    "categories": [
-      "Other / Unclassified"
-    ],
-    "matched_keywords": []
-  },
-  {
-    "id": "doi:10.1016/j.bone.2026.118212",
-    "title": "Spatial adaptations of the osteocyte network during critical-size bone repair are altered by aging.",
-    "journal": "BONE",
-    "journal_list": "A",
-    "authors": "Gellée L, Batouche AM, Rey S, Busse B, Jähn-Rickert K, Maurel DB.",
-    "published_date": "2026-12-14",
-    "doi": "10.1016/j.bone.2026.118212",
-    "pmid": "43186749",
-    "url": "https://doi.org/10.1016/j.bone.2026.118212",
-    "abstract": "Osteocyte responses to bone injury remain poorly understood, particularly regarding their spatial and temporal organization and how they are affected by aging. We therefore investigated osteocyte adaptations during critical-size calvaria defect repair in 3-month-old adult and 18-month-old aged male mice. Bilateral defects were created and analysed at days 3, 14, and 28. Bone repair was assessed by micro-computed tomography and histology, while osteocyte density, apoptosis, dendritic morphology, and the expression of semaphorin 3A, podoplanin, and connexin 43 were evaluated by immunofluorescence in native bone regions close to and distant from the defect. Bone apposition occurred predominantly at the defect edges and along the inner periosteum. A significantly lower thickness of newly formed bone was observed at the defect edges in aged mice compared with adult mice at day 14, whereas no significant difference was detected at day 28. In both age groups, osteocyte apoptosis increased near the defect at day 3, followed by reduced osteocyte density and increased empty lacunae at days 14 and 28. Osteocyte dendritic morphology also showed spatially and temporally distinct adaptations: in adult mice, osteocyte dendrite number increased in the distant region from day 3 and remained elevated throughout healing, whereas this response was absent in aged mice, which exhibited lower dendrite number than adults in both regions. Semaphorin 3A and podoplanin expression increased preferentially near the defect in adults, whereas the semaphorin 3A response was attenuated with aging. Connexin 43 expression remained unchanged. Overall, these findings characterize spatial and temporal changes in osteocyte morphology and protein expression during critical-size bone repair and show that aging selectively alters these adaptations, particularly the dendritic response in bone distant from the defect and the semaphorin 3A response near the defect.",
-    "open_access": false,
-    "publication_types": [
-      "Journal Article"
-    ],
-    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -3438,7 +3467,7 @@
   },
   {
     "id": "doi:10.1016/j.joca.2026.12.001",
-    "title": "The Cartilage Thickness Score (CTh-Score) detects a structural effect of 2-year weight loss: data from the Osteoarthritis Initiative.",
+    "title": "The Cartilage Thickness Score (CTh-Score) detects a structural effect of 2-year weight loss: Data from the Osteoarthritis Initiative.",
     "journal": "Osteoarthritis and Cartilage",
     "journal_list": "A",
     "authors": "Margain P, Favre J, Berenbaum F, Omoumi P.",
@@ -3446,7 +3475,7 @@
     "doi": "10.1016/j.joca.2026.12.001",
     "pmid": "43166821",
     "url": "https://doi.org/10.1016/j.joca.2026.12.001",
-    "abstract": "Objective To determine whether clinically significant weight loss (≥5% of body weight) is associated with slower 2-year knee cartilage structural deterioration, using the Cartilage Thickness Score (CTh-Score). Method A retrospective propensity-score-matched cohort study was conducted using Osteoarthritis Initiative study data. Weight loss was defined as ≥5%; stable weight as Results A total of 643 weight-loss participants were matched to 1,286 stable-weight controls; all absolute standardized mean differences were Conclusions Clinically significant weight loss was associated with slower knee cartilage structural progression over 2 years when assessed using the CTh-Score, whereas no clear association was observed with conventional structural measures. These findings suggest that weight management is associated with more favorable cartilage structural outcomes and highlight the CTh-Score as a sensitive endpoint for detecting structural change.",
+    "abstract": "Objective To determine whether clinically significant weight loss (≥5% of body weight) is associated with slower 2-year knee cartilage structural deterioration, using the Cartilage Thickness Score (CTh-Score). Method A retrospective propensity-score-matched cohort study was conducted using Osteoarthritis Initiative study data. Weight loss was defined as ≥5%; stable weight as Results A total of 643 wtloss participants were matched to 1286 stable-weight controls; all absolute standardized mean differences were Conclusions Clinically significant weight loss was associated with slower knee cartilage structural progression over 2 years when assessed using the CTh-Score, whereas no clear association was observed with conventional structural measures. These findings suggest that weight management is associated with more favorable cartilage structural outcomes and highlight the CTh-Score as a sensitive endpoint for detecting structural change.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
