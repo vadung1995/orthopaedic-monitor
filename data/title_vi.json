@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-20T17:50:43+00:00",
+  "updated_at_utc": "2026-12-21T07:22:54+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -5291,8 +5291,8 @@
       "vi": "Đường viền đùi phía trước là một tham chiếu có khả năng tái sử dụng cho sự uốn cong đùi trong toàn bộ động mạch đầu gối."
     },
     "doi:10.1016/j.joca.2026.12.001": {
-      "en": "The Cartilage Thickness Score (CTh-Score) detects a structural effect of 2-year weight loss: data from the Osteoarthritis Initiative.",
-      "vi": "Điểm nổi bật của Catiage Dyness (CTh-Score) phát hiện một kết quả cấu của giảm cân 2 năm: dữ liệu từ tổ chức viêm màng cứng."
+      "en": "The Cartilage Thickness Score (CTh-Score) detects a structural effect of 2-year weight loss: Data from the Osteoarthritis Initiative.",
+      "vi": "Điểm nổi bật của Catiage Dyness (CTh-Score) phát hiện một kết quả cấu của sự giảm cân 2 năm: dữ liệu từ tổ chức viêm màng não Osteoarthrh."
     },
     "doi:10.1016/j.bone.2026.118188": {
       "en": "Racial differences in 3D-Shaper-derived bone density at the hip and association with fracture.",
@@ -6369,6 +6369,10 @@
     "doi:10.1111/1756-185x.71016": {
       "en": "Effect of Antihistamine Use on Analgesic Consumption in Hip Osteoarthritis: A Multicenter Real-Life Cohort Study.",
       "vi": "Ảnh hưởng của Antihistamine sử dụng về chế độ tiêu thụ Analgesic trong viêm khớp Hip Osteoarthr: một nghiên cứu thực dụng đa khoa học."
+    },
+    "doi:10.1097/prs.0000000000012988": {
+      "en": "Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery.",
+      "vi": "Cuộc thảo luận: Một cuộc kiểm tra hệ thống và phân tích gộp của các thử nghiệm kiểm soát ngẫu nhiên so sánh WALANT với truyền thống Anesthesia trong giải phẫu tay."
     }
   }
 }
