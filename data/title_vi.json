@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-21T21:43:36+00:00",
+  "updated_at_utc": "2026-12-22T07:38:41+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6373,6 +6373,94 @@
     "doi:10.1097/prs.0000000000012988": {
       "en": "Discussion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials Comparing WALANT to Traditional Anesthesia in Hand Surgery.",
       "vi": "Cuộc thảo luận: Một cuộc kiểm tra hệ thống và phân tích gộp của các thử nghiệm kiểm soát ngẫu nhiên so sánh WALANT với truyền thống Anesthesia trong giải phẫu tay."
+    },
+    "doi:10.1186/s40798-026-01173-z": {
+      "en": "Sex Differences in Trunk Kinematics During Landing: Implications for Biomechanical Pathways Linked to Non-contact ACL Injury Risk: A Systematic Review.",
+      "vi": "Sự khác biệt về giới tính ở Trunk Kinematics Trong suốt Thủ Phủ: Các phép nhân cho đường dẫn cơ khí liên quan đến sự nguy hiểm vi mô ACL: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1016/j.jse.2026.12.022": {
+      "en": "Radiographic Outcomes of Proximal UCL Avulsion Fractures of the Pediatric Medial Epicondyle.",
+      "vi": "Bản thu thập phóng xạ của UCL Avul Avucsations of Pediatric Medial Epicondele."
+    },
+    "doi:10.1007/s11657-026-01819-1": {
+      "en": "Patient preferences for osteoporosis management in Riyadh, Saudi Arabia: a cross-sectional study.",
+      "vi": "Bệnh nhân được ưu tiên cho việc quản lý chứng thoái hóa xương não ở Riydh, Ả Rập Saudi: một nghiên cứu phẫu thuật cắt ngang."
+    },
+    "doi:10.1186/s13244-026-02506-y": {
+      "en": "Longitudinal changes of muscle and bone marrow composition assessed using proton density fat fraction mapping in women with and without gestational diabetes: a 5-year prospective exploratory pilot study.",
+      "vi": "Sự thay đổi lâu dài của cơ bắp và tủy xương đánh giá bằng việc sử dụng mật độ hạt proton béo trong bản đồ phụ nữ với và không có tiểu đường địa tĩnh: một nghiên cứu khám phá cơ bắp trong 5 năm."
+    },
+    "doi:10.1016/j.bone.2026.118217": {
+      "en": "Long-term growth and growth hormone treatment in CSGALNACT1-related skeletal dysplasia: Three siblings with a novel homozygous nonsense variant.",
+      "vi": "Tăng trưởng lâu dài và điều trị hóc môn tăng trưởng ở CSGALAC1 liên quan đến cơ quan xương: ba anh em với một biến thể đồng tính mới lạ vô nghĩa."
+    },
+    "doi:10.1016/j.jse.2026.12.019": {
+      "en": "How Frequently Does Medial Calcar Bone Loss Occur After Simpliciti Stemless Anatomic Total Shoulder Arthroplasty at Midterm Follow-up, and Does it Matter?",
+      "vi": "Làm thế nào thường xuyên Medial Calcar Bones Occccur sau khi Simpliciti cellt Supttal Anatomic Toer Arthroplasy ở Midterm Lap, và nó có quan trọng không?"
+    },
+    "doi:10.1186/s13244-026-02513-z": {
+      "en": "Deep learning model integrating MRI and clinical data for differentiating tuberculous and pyogenic spondylitis.",
+      "vi": "Mô hình học tập sâu kết hợp MRI và dữ liệu lâm sàng cho sự khác nhau của bệnh lao và viêm xương chậu."
+    },
+    "doi:10.1007/s11657-026-01816-4": {
+      "en": "Comparative cardiovascular safety of romosozumab versus bisphosphonates in osteoporosis: real-world evidence from a propensity-matched cohort.",
+      "vi": "Sự an toàn về tim mạch so sánh của romosozumab so với bisphosphontes trong thoái hóa xương chậu: bằng chứng thực tế từ một đội quân có xu hướng so sánh."
+    },
+    "doi:10.1177/21514593261516943": {
+      "en": "Clinical Considerations for Limb Salvage in Patients Aged 80 Years or Older with Gustilo Type IIIB Open Tibial Fractures: A Retrospective Case Series.",
+      "vi": "Các cuộc thăm dò y tế về Limb Savage trong bệnh nhân 80 năm tuổi hoặc lớn tuổi hơn với Gustio Type IIIB Open Ribic Coutions: Một trận Retrospivive Case."
+    },
+    "doi:10.1177/23259671261501268": {
+      "en": "Anterior Cruciate Ligament Injuries in 5 Major European Soccer Leagues: Career Outcomes and Market Value.",
+      "vi": "Nội thất bị đóng đinh và bị giam giữ trong 5 giải đấu lớn ở Châu Âu: Trung tâm chăm sóc và giá trị thị trường."
+    },
+    "doi:10.1177/23259671261499858": {
+      "en": "Tibiofemoral Cartilage Strain and Recovery in Anterior Cruciate Ligament-Reconstructed and Healthy Knees.",
+      "vi": "Tibiofefectage Strain và Recovery in A side Hapate Ligament-Recisted and Healthy kneess."
+    },
+    "doi:10.1177/23259671261500915": {
+      "en": "Open Debridement of Distal Semitendinosus Avulsion Injuries in Professional Baseball Players Leads to Expedited Return to Play Despite Hamstring Strength Deficits.",
+      "vi": "Mở đầu cuộc tranh luận của Distal Setendinosus Avussion in projuriess of promists promists proped Returns to Play Dever Devern Force Deficits. (Những người chơi bóng chày chuyên nghiệp) dẫn đến việc trở lại với cuộc thi đấu bất chấp sức mạnh của Ham string."
+    },
+    "doi:10.1177/21514593261510880": {
+      "en": "Giant Cell Tumor of Bone of the Distal Radius in a Nonagenarian Mimicking Skeletal Metastasis: A Case Report.",
+      "vi": "Khối u tế bào khổng lồ xương của bán kính bất hợp pháp trong một bản sao chép Skeeletal Metastasis: một bản tường trình."
+    },
+    "doi:10.1177/23259671261500912": {
+      "en": "Outcomes Following Autograft Versus Allograft Distal Biceps Tendon Reconstruction: A Systematic Review.",
+      "vi": "Kết quả theo sau Autograft tương phản với Allograft Distal Biceps Tendon Recitionction: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1177/23259671261470802": {
+      "en": "Comparative Biomechanical Effects of SuturePatch Augmentation in Superior Capsule Reconstruction for Irreparable Supraspinatus and Infraspinatus Tendon Tears.",
+      "vi": "Hiệu ứng sinh học tương tự của SuturePatch Reumentation in Superior Capsule Recity for Imreparable Sepraspinatus and Infraspinatus Tendon tearss."
+    },
+    "doi:10.1016/j.tcr.2026.101458": {
+      "en": "Single-stage reconstruction of a complex elbow injury with brachial artery damage using a free anterolateral thigh flap: A case report.",
+      "vi": "Một giai đoạn tái tạo của một chấn thương khuỷu tay phức tạp với tổn thương động mạch cánh tay bằng cách sử dụng một cái cánh mông tự do: một bản báo cáo."
+    },
+    "doi:10.1016/j.tcr.2026.101463": {
+      "en": "Is untreated toe walking associated with anterior ankle impingement in adulthood? A case series.",
+      "vi": "Không được điều trị ngón chân khi đi bộ liên quan đến vết nứt ở mắt cá chân khi trưởng thành?"
+    },
+    "doi:10.1016/j.tcr.2026.101490": {
+      "en": "Irreducible incarcerated head-split fracture of the proximal humerus.",
+      "vi": "Bị giam giữ nghiêm khắc, bị gãy xương đầu."
+    },
+    "doi:10.1016/j.tcr.2026.101493": {
+      "en": "Delayed vascular compromise after pediatric transphyseal femoral head fracture: A case report and literature review.",
+      "vi": "Sau khi bị vỡ xương đùi, mạch máu bị gián đoạn sau khi khoa nhi bị vỡ đầu: một bản báo cáo và đánh giá văn học."
+    },
+    "doi:10.3389/fsurg.2026.1978701": {
+      "en": "Conservative treatment of femoral neck fractures in the elderly: a case report and literature review.",
+      "vi": "Điều trị bằng cách bảo vệ cổ đùi bị gãy ở người lớn tuổi: một bài báo cáo và bài phê bình văn học."
+    },
+    "doi:10.1002/msc.70331": {
+      "en": "Pain Self-Efficacy and Indirect Psychological Associations Involving Negative Rumination in Female Teleworkers With Presenteeism Attributed to Chronic Stiff Neck/Shoulder: A Cross-Sectional Secondary Analysis.",
+      "vi": "Nỗi đau của bản thân và các hiệp hội tâm lý gián tiếp xâm phạm tiêu cực ở các nhà truyền thông nữ với thuộc tính hiện đại của chủ nghĩa kinh niên và người có trách nhiệm phân tích chéo thứ hai."
+    },
+    "doi:10.1002/micr.70386": {
+      "en": "Dorsal Ulnar Artery Perforator Adipofascial Flap for Median Nerve Coverage in Failed Carpal Tunnel Syndrome.",
+      "vi": "Hội chứng Nerve Nerve Nerve thuộc hội chứng đường hầm Carpal đã thất bại."
     }
   }
 }
