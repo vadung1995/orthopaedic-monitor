@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-22T19:57:26+00:00",
+  "updated_at_utc": "2026-12-23T07:23:01+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6461,6 +6461,158 @@
     "doi:10.1002/micr.70386": {
       "en": "Dorsal Ulnar Artery Perforator Adipofascial Flap for Median Nerve Coverage in Failed Carpal Tunnel Syndrome.",
       "vi": "Hội chứng Nerve Nerve Nerve thuộc hội chứng đường hầm Carpal đã thất bại."
+    },
+    "doi:10.1177/21925682261520208": {
+      "en": "Comparison of the Clinical Outcomes Between Unilateral Biportal Endoscopy and Uniportal Endoscopy for Lumbar Spinal Stenosis: A Prospective Non-randomized Comparative Cohort Study.",
+      "vi": "So sánh kết quả của khám nghiệm tử thi giữa kết quả kiểm tra thị giác và nội soi không chính xác cho Lumbar Spinal Stenosis: một nghiên cứu tương đối không giới hạn."
+    },
+    "doi:10.1302/2046-3758.1512.bjr-2026-0033.r1": {
+      "en": "Baseline metal ion concentrations in synovial fluid : an exploratory study for assessing implant-related exposure.",
+      "vi": "Một nghiên cứu thăm dò để đánh giá sự tiếp xúc liên quan đến cấy ghép."
+    },
+    "doi:10.1097/corr.0000000000004250": {
+      "en": "Virtue Ethics in a Value-driven World: You Want Me to Wear What? AI-based Devices and the Patient-Surgeon Relationship.",
+      "vi": "Đạo đức trong một thế giới được định đoạt giá trị: bạn muốn tôi mặc gì? thiết bị dựa trên AI và mối quan hệ của bệnh nhân-các bác sĩ phẫu thuật."
+    },
+    "doi:10.1016/j.jse.2026.12.023": {
+      "en": "Time to reconsider Medicare guidelines for discharge to skilled nursing facilities after shoulder arthroplasty?",
+      "vi": "Đã đến lúc xem xét lại hướng dẫn y tế cho việc giải ngũ đến các cơ sở y tế có kỹ năng sau khi phẫu thuật vai?"
+    },
+    "doi:10.1016/j.joca.2026.12.011": {
+      "en": "Temporal profiling of inflammatory proteins in synovial fluid during the acute response to knee injury.",
+      "vi": "Phân tích protein viêm trong dịch cộng sinh trong khi phản ứng cấp tính với chấn thương đầu gối."
+    },
+    "doi:10.1016/j.jse.2026.12.024": {
+      "en": "TearSense: Rotator Cuff Retear Predictor Using a Meta-Ensemble Machine Learning Architecture on 2,369 Cases.",
+      "vi": "Nhà tiên đoán Rotator Cuff Retear sử dụng một siêu máy học kiến trúc về 2.369 vụ án."
+    },
+    "doi:10.1097/corr.0000000000004235": {
+      "en": "Tarsal Coalition Is Not Associated With a Uniform Foot-alignment Pattern: Evidence From Radiographic Equivalence Testing and Dynamic Pedobarographic Assessment.",
+      "vi": "Liên minh Tarsal không phải là liên kết với một khuôn mẫu hình ảnh đồng phục: bằng chứng từ kiểm tra công nghệ vô tuyến và chứng khoán Pedobarographic linh hoạt."
+    },
+    "doi:10.1007/s11701-026-04388-0": {
+      "en": "Same-calendar-day discharge after unilateral and simultaneous bilateral robotic-assisted total knee arthroplasty in a ho​spital-based day-care pathway: an interim feasibility study.",
+      "vi": "Cùng một ngày giải ngũ sau khi đơn phương và đồng thời robot hỗ trợ tất cả các kỹ thuật đầu gối trong một con đường chăm sóc gia súc dựa trên nước bọt: một nghiên cứu song phương giữa các con người."
+    },
+    "doi:10.1016/j.knee.2026.104727": {
+      "en": "Return to sport following high tibial osteotomy: a systematic review with meta-analysis.",
+      "vi": "Trở lại môn thể thao theo giải phẫu xương hàm cao: một bài phê bình hệ thống với phân tích gộp."
+    },
+    "doi:10.1302/2046-3758.1512.bjr-2026-0082.r1": {
+      "en": "Reducing responder burden - a computerized adaptive test for the Forgotten Joint Score using item response theory for primary and revision total hip arthroplasty patients.",
+      "vi": "Tái tạo lại gánh nặng cho người đáp ứng - một bài kiểm tra thích ứng máy tính cho bản ghi chép bị quên lãng bằng cách sử dụng lý thuyết phản ứng mục cho các bệnh nhân cơ bản và chỉnh sửa toàn bộ xương hông."
+    },
+    "doi:10.1016/j.bone.2026.118221": {
+      "en": "Pelvic trabecular bone detection and densitometry with ultra-high resolution and spectral photon-counting CT as compared to energy integrating detector CT and micro-CT: a cadaveric study.",
+      "vi": "Phát hiện xương trung tâm và cấu trúc hang động với độ phân giải siêu cao và chụp cắt lớp quang phổ photon so với máy dò năng lượng tích hợp CT và CT: một nghiên cứu xác chết."
+    },
+    "doi:10.1371/journal.pone.0364688": {
+      "en": "Mitochondrial plasticity and oxygen kinetics in blood flow restriction training: Implications for musculoskeletal rehabilitation - A systematic review.",
+      "vi": "Tính chất dẻo dai và động cơ oxy trong quá trình luyện tập hạn chế lưu thông máu: phép nhân tạo cho sự phục hồi chức năng musculoskeleleal - Một sự xem xét hệ thống."
+    },
+    "doi:10.1016/j.joca.2026.12.010": {
+      "en": "Fundamentals of osteoarthritis: interpreting scores on patient-reported outcome measures.",
+      "vi": "Cơ bản của viêm màng não: phiên dịch điểm số trên các biện pháp kết quả được thông báo của bệnh nhân."
+    },
+    "doi:10.1016/j.knee.2026.104720": {
+      "en": "Evaluation of bone tunnel position after anterior cruciate ligament reconstruction using high-resolution three-dimensional T1-weighted magnetic resonance imaging: A comparison with computed tomography.",
+      "vi": "Đánh giá vị trí đường hầm xương sau khi tái tạo dây chằng phía trước sử dụng độ phân giải cao ba chiều T1 cân nặng: một so sánh với chụp X-quang tuyến tính được tính."
+    },
+    "doi:10.1016/j.jse.2026.12.026": {
+      "en": "Critical Glenoid Bone Defect Size and Its Effect on Joint Stability in Posterior Shoulder Instability.",
+      "vi": "Kích cỡ xương Glenoid quan trọng và tác dụng của nó trên khả năng hợp nhất trong cơ thể vai kề vai."
+    },
+    "doi:10.1097/corr.0000000000004233": {
+      "en": "CORR Insights®: How Much Do Horizontally Referenced and Interteardrop-referenced Acetabular Coverage Indices Differ During Standing in Adults With Hip Pain?",
+      "vi": "Trong thời gian người lớn đứng với cơn đau hip?"
+    },
+    "doi:10.1097/corr.0000000000004234": {
+      "en": "CORR Insights®: Does Inspiratory Lung Volume Help Explain the Association Between Thoracic Deformity and Pulmonary Dysfunction in Adolescent Idiopathic Scoliosis?",
+      "vi": "CORR Insights Insights: Tập ký hiệu Lung Volume có giúp giải thích sự kết hợp giữa sự biến dạng Thoracic và chức năng Pulmonary trong chứng xơ cứng bào tử vị thành niên không?"
+    },
+    "doi:10.1016/j.bone.2026.118219": {
+      "en": "Associations of total hip bone mineral apparent density (BMAD) compared with total hip areal BMD and BMC with incident hip fracture.",
+      "vi": "Các liên kết của toàn bộ khoáng chất xương hông rõ ràng là mật độ (BMAD) so với toàn bộ hông amal BMD và BMC với sự cố gãy xương hông."
+    },
+    "doi:10.1016/j.bone.2026.118218": {
+      "en": "Abaloparatide increases bone mass and prevents breast cancer dissemination to bone in combination with α-PD-1 immunotherapy.",
+      "vi": "Abamparatide làm tăng khối lượng xương và ngăn ngừa ung thư vú chảy ra xương kết hợp với liệu pháp miễn dịch PD-1."
+    },
+    "doi:10.1097/corr.0000000000004248": {
+      "en": "A Conversation With … Patrick Ebeling MD, JD: Surgeon, Lawyer, Career Changer.",
+      "vi": "Nói chuyện với Patrick Ebeling MD, JD: bác sĩ phẫu thuật, luật sư, nhà nghề."
+    },
+    "doi:10.1038/s41413-026-00577-7": {
+      "en": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions.",
+      "vi": "Nhắm vào viêm khớp xương với động cơ chữa trị: phong cảnh và hướng đi trong tương lai."
+    },
+    "doi:10.2340/17453674.2026.47182": {
+      "en": "Cemented dual-mobility cups in porous tantalum shells in acetabular revision surgery: a cohort study of 190 patients.",
+      "vi": "Những chiếc cốc có hai khả năng sinh sản trong vỏ xốp trong phẫu thuật chỉnh sửa hình mạch chủ: một cuộc nghiên cứu đoàn thể của 90 bệnh nhân."
+    },
+    "doi:10.2340/17453674.2026.47186": {
+      "en": "A high negative predictive value does not make a test useful: plasma calprotectin after hip fracture surgery.",
+      "vi": "Một giá trị dự đoán tiêu cực cao không làm cho một thử nghiệm hữu ích: huyết thanh bảo vệ mắt sau khi phẫu thuật xương hông bị gãy."
+    },
+    "PMC:PMC13888804": {
+      "en": "Dual‐Reverse Suture Anchor for Combined Arthroscopic Medial Meniscus Posterior Root Repair With Centralization (Without Use of Accessory Portals)",
+      "vi": "Thời gian sử dụng để sửa chữa tài sản nội thất DualRever Suture Anchor để tổng hợp các phương tiện truyền thông nghệ thuật."
+    },
+    "doi:10.1002/atn2.70413": {
+      "en": "Dual-Reverse Suture Anchor for Combined Arthroscopic Medial Meniscus Posterior Root Repair With Centralization (Without Use of Accessory Portals).",
+      "vi": "Dual-Rever Suture Anchor để tổng hợp các phương tiện truyền thông của Arthrcopic Medial Meniscus Posward Root fixs with Centralization (Không sử dụng cổng truy cập)."
+    },
+    "doi:10.1002/atn2.70404": {
+      "en": "Augmented Rotator Cuff Repair With Interlocking Synthetic Patch.",
+      "vi": "Thợ sửa ống thở với đắp vá tổng hợp."
+    },
+    "PMC:PMC13888795": {
+      "en": "Augmented Rotator Cuff Repair With Interlocking Synthetic Patch",
+      "vi": "Công cụ sửa chữa vết trầy xước với đắp vá tổng hợp"
+    },
+    "PMC:PMC13888805": {
+      "en": "Arthroscopic Transtibial Pullout Revision of Tibial Spine Avulsion Fracture and Lateral Extra‐articular Tenodesis in a Pediatric Patient",
+      "vi": "Bộ phận kiểm tra sức kéo xuyên tuyến giáp của Tibil Spine Avulsion Fracture và sau này mở rộng tinh hoàn trong bệnh nhân nhi khoa"
+    },
+    "doi:10.1002/atn2.70412": {
+      "en": "Arthroscopic Transtibial Pullout Revision of Tibial Spine Avulsion Fracture and Lateral Extra-articular Tenodesis in a Pediatric Patient.",
+      "vi": "Ủy ban Kiểm tra sức kéo xuyên lục địa của Tibil Spine Avusion Fracture and Lateral enter-artesis in a Pediatric bệnh nhân."
+    },
+    "doi:10.1016/j.jbiomech.2026.113747": {
+      "en": "Effects of an 8-week intervention on cutting technique and peak knee abduction moments during 180° and 90° cutting maneuvers in female University soccer and basketball athletes.",
+      "vi": "Ảnh hưởng của một sự can thiệp 8 tuần vào kỹ thuật cắt giảm và những khoảnh khắc bắt cóc đầu gối cao nhất trong 180 độ 90 độ trong các vận động viên bóng đá và bóng rổ của trường đại học nữ."
+    },
+    "doi:10.1016/j.injury.2026.114012": {
+      "en": "Beyond clinical indication: Patterns of computed tomography angiography overuse in orthopedic extremity trauma without signs of vascular injury.",
+      "vi": "Ngoài các dấu hiệu lâm sàng: mẫu mẫu chụp X-quang tuyến vú tính quá mức sử dụng trong chấn thương đầu não chỉnh hình mà không có dấu hiệu tổn thương mạch."
+    },
+    "doi:10.1016/j.ijotn.2026.101346": {
+      "en": "Application of machine learning algorithms to predict the achievement of clinically significant outcomes after orthopaedic surgery: A scoping review.",
+      "vi": "Ứng dụng của máy học thuật toán để dự đoán thành tựu của các kết quả lâm sàng quan trọng sau khi phẫu thuật chỉnh hình: một đánh giá khoa học."
+    },
+    "doi:10.1016/j.artd.2026.102229": {
+      "en": "Two-Year Clinical and Radiographic Outcomes of a Gradually Reducing Radius Revision Knee System in Revision Total Knee Arthroplasty: A Prospective, Multicenter, Non-Comparative Study.",
+      "vi": "Hệ thống phục hồi chức năng giảm dần của hệ thống phòng khám 2-Year và đài phát thanh thành quả của một hệ thống tái sản xuất lại bán kính đầu gối trong Revision Tổng bộ xương đầu gối: một cuộc nghiên cứu tương lai, đa năng, không hoàn chỉnh."
+    },
+    "doi:10.1016/j.jham.2026.100534": {
+      "en": "Arthroscopic palmar and dorsal supercapsuloplasty with temporary scapholunate screw transfixation for reparable chronic reducible scapholunate instability: A retrospective study.",
+      "vi": "Bàn tay cọ vẽ và siêu năng lượng siêu phát triển dorsal với sự chuyển hóa tạm thời của vít để tái phân giải sự bất ổn định kinh niên: một nghiên cứu nhìn lại."
+    },
+    "doi:10.1016/j.tcr.2026.101504": {
+      "en": "Spontaneous osteogenesis in a traumatic brain-injured patient with a five-centimetre segmental tibial bone defect following an open lower leg fracture.",
+      "vi": "Nhiễm trùng xương não tự phát trong một bệnh nhân bị chấn thương não bị chấn thương não với một khuyết tật xương gãy 5 phút sau khi gãy chân dưới."
+    },
+    "doi:10.1016/j.tcr.2026.101502": {
+      "en": "Biplanar talar fracture in a patient with Morquio syndrome: A rare case report and literature review.",
+      "vi": "Một bệnh nhân mắc hội chứng Morquio bị gãy xương talar: một báo cáo hiếm và đánh giá văn học."
+    },
+    "doi:10.1016/j.jham.2026.100531": {
+      "en": "Arthroscopic lunate excision with temporary scaphocapitate fixation and dorsal supercapsuloplasty for Lichtman stage IIIB Kienböck disease with Bain and Begg grade IIIA and IIIB articular involvement: A technical report of a case series.",
+      "vi": "Khám phá mặt trăng Arthrcoptic excition với sự liên quan tạm thời scapho đầu chặt đầu và prscapsuloopy cho giai đoạn IIIB Kienböck với bệnh Bain và Begg cấp IIIA và IIIB nghệ thuật: một báo cáo kỹ thuật về một loạt trường hợp."
+    },
+    "doi:10.1016/j.tcr.2026.101468": {
+      "en": "Paediatric capitellar fracture, diagnosis and management in a tertiary hospital in Ghana - A case report.",
+      "vi": "Bị gãy xương ngực, chẩn đoán và quản lý tại một bệnh viện nằm vùng ở Ghana - A báo cáo về trường hợp này."
     }
   }
 }
