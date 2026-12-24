@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-23T19:38:43+00:00",
+  "updated_at_utc": "2026-12-24T07:31:00+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6231,8 +6231,8 @@
       "vi": "Một sự xem xét hệ thống về tác động của cùi chỏ Coonrad-Morrey trong 45 năm qua: quá khứ, hiện tại và tương lai cho thực hành"
     },
     "doi:10.1016/j.joca.2026.12.009": {
-      "en": "Wnt/β-catenin Signaling Mediates MGMT Epigenetic Dysregulation and Selective Trabecular Bone Loss in PS-MPs-Associated Osteochondral Degeneration.",
-      "vi": "Wt/Ect-clen-climining Mediates MGMT Epicregation và pickive Trabecular Bones in PS-Associated Osteododral Dy."
+      "en": "Wnt/β-catenin signaling mediates MGMT epigenetic dysregulation and selective trabecular bone loss in PS-MPs-associated osteochondral degeneration.",
+      "vi": "Dấu hiệu của các trung gian biểu diễn di truyền MGMT và bị mất xương đường kính chọn lọc trong sự thoái hóa tinh bột PS-MPS."
     },
     "doi:10.1016/j.jbspin.2026.106182": {
       "en": "The Usefulness of Salivary Glands Ultrasonography in the Diagnosis of Sjögren's Disease: A Systematic Review and Meta-Analysis.",
@@ -6503,8 +6503,8 @@
       "vi": "Tái tạo lại gánh nặng cho người đáp ứng - một bài kiểm tra thích ứng máy tính cho bản ghi chép bị quên lãng bằng cách sử dụng lý thuyết phản ứng mục cho các bệnh nhân cơ bản và chỉnh sửa toàn bộ xương hông."
     },
     "doi:10.1016/j.bone.2026.118221": {
-      "en": "Pelvic trabecular bone detection and densitometry with ultra-high resolution and spectral photon-counting CT as compared to energy integrating detector CT and micro-CT: a cadaveric study.",
-      "vi": "Phát hiện xương trung tâm và cấu trúc hang động với độ phân giải siêu cao và chụp cắt lớp quang phổ photon so với máy dò năng lượng tích hợp CT và CT: một nghiên cứu xác chết."
+      "en": "Pelvic trabecular bone detection and densitometry with ultra-high resolution and spectral photon-counting CT as compared to energy-integrating detector CT and micro-CT: a cadaveric study.",
+      "vi": "Phát hiện xương trung tâm và bộ phận dò tìm với độ phân giải siêu cao và chụp cắt lớp quang phổ photon so với máy dò năng lượng tích hợp CT và micro-CT: một nghiên cứu xác chết."
     },
     "doi:10.1371/journal.pone.0364688": {
       "en": "Mitochondrial plasticity and oxygen kinetics in blood flow restriction training: Implications for musculoskeletal rehabilitation - A systematic review.",
@@ -6613,6 +6613,114 @@
     "doi:10.1016/j.tcr.2026.101468": {
       "en": "Paediatric capitellar fracture, diagnosis and management in a tertiary hospital in Ghana - A case report.",
       "vi": "Bị gãy xương ngực, chẩn đoán và quản lý tại một bệnh viện nằm vùng ở Ghana - A báo cáo về trường hợp này."
+    },
+    "doi:10.1177/19417381261510621": {
+      "en": "Psychological Factors and Return to Sport After Primary Anterior Cruciate Ligament Reconstruction: A Systematic Review.",
+      "vi": "Các nhà tâm lý học và trở về cảng sau khi chính phủ đóng đinh vào sự tái cấu trúc của Ligament: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1111/os.70491": {
+      "en": "Prospective Evaluation of Wearable Devices and Cognitive Behavioral Training in Managing Kinesiophobia in Total Knee Arthroplasty Patients: A Randomized Controlled Trial.",
+      "vi": "Khả năng đánh giá các thiết bị đeo được và chương trình huấn luyện hành vi phối hợp trong điều khiển Kinesiophobia ở tổng bộ bệnh nhân cận ung thư đầu gối: một thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1177/19417381261512581": {
+      "en": "Mindfulness in Orthopaedic Surgery and the Emerging Role of AI-Delivered Interventions.",
+      "vi": "Sự chú ý trong phẫu thuật chỉnh hình và vai trò của các tổ chức giải cứu Al-Acovered Intervenions."
+    },
+    "doi:10.1177/21925682261518121": {
+      "en": "Intraoperative Imaging Modality and Approach-Related Neurologic Complications Following Prone Transpsoas Lateral Lumbar Interbody Fusion: A Systematic Review, Proportional Meta-Analysis, and Institutional Experience.",
+      "vi": "Dịch vụ giải phẫu và tiếp cận thần kinh tái phân tán theo các ứng dụng Prone Transpsoas Lampal Lumbar Interbody Fusion: Một cuộc kiểm tra hệ thống, siêu phân biệt đối xứng, và kinh nghiệm hiến pháp."
+    },
+    "doi:10.1177/1357633x261512601": {
+      "en": "Effectiveness of mHealth interventions for improving outcomes following total hip or knee arthroplasty: A systematic review and meta-analysis.",
+      "vi": "Hiệu quả của sự can thiệp của mHalth cho việc cải thiện kết quả sau khi hoàn toàn co hông hoặc đầu gối: một bài phê bình hệ thống và meta-anasis."
+    },
+    "doi:10.1177/19417381261510625": {
+      "en": "Differences in Joint Kinematics and Muscle Activation Patterns in Chronic Ankle Instability With and Without Ankle Swelling.",
+      "vi": "Có sự khác biệt trong việc gia nhập Kinematics và cơ bắp các mẫu hình kích thích trong thời kỳ kinh niên Ankle bất khả chiến bại và không có Ankle Swelling."
+    },
+    "doi:10.1111/os.70481": {
+      "en": "Comparative Analysis of Outcomes After Total Hip Replacement in Patients With Steroid-Induced Versus Alcohol-Induced Osteonecrosis of the Femoral Head.",
+      "vi": "Phân tích tương đối của kết quả xuất hiện sau khi tổng cơ bắp thay thế trong bệnh nhân với bệnh nhân do Steero-Induced so sánh với chứng nghiện rượu của bệnh rối loạn tâm thần."
+    },
+    "doi:10.1111/os.70487": {
+      "en": "A Head-To-Head Comparison of MAKO Versus NATON Robotic Systems in Unicompartmental Knee Arthroplasty: A Propensity Score-Matched Study.",
+      "vi": "Một sự so sánh trực tiếp giữa các hệ thống robot NATO N trong chương trình nghiên cứu về sức khỏe phi thường."
+    },
+    "PMC:PMC13894537": {
+      "en": "A CT-based mixed-reality navigation vs. the conventional freehand technique for acetabular component positioning in primary total hip arthroplasty: a retrospective comparative cohort study",
+      "vi": "Một phương pháp định vị dựa trên tính chất tổng hợp của CT phù hợp với phương pháp tự do sử dụng để định vị thành phần cơ bản trong toàn bộ phần hông nghệ thuật chính: một nghiên cứu tương đối tổng hợp."
+    },
+    "doi:10.1016/j.jse.2026.12.027": {
+      "en": "Reverse Shoulder Arthroplasty for Massive Rotator Cuff Tear without Arthritis: Mid-Term Outcomes and Predictors of Clinically Significant Improvement.",
+      "vi": "Dòng chảy ngược của Bigve Rotator Nước mắt không có viêm mạch: giữa-Term Outs và dự đoán những nhà tiên đoán về sự cải tiến đáng kể của bệnh viện."
+    },
+    "doi:10.1177/21925682261520235": {
+      "en": "Perioperative Major Surgical Complications Following Correction Surgery of Congenital Cervical Scoliosis: A Retrospective Cohort Study.",
+      "vi": "Một cuộc nghiên cứu khoa phẫu thuật theo sau phẫu thuật chỉnh sửa bệnh xơ cứng cổ tử cung: Một cuộc nghiên cứu về cấu trúc tái tạo cơ thể."
+    },
+    "doi:10.1371/journal.pone.0364382": {
+      "en": "Mobility recovery after an open lower limb bone fracture and its predictors in greater Kampala, Uganda: A one-year prospective cohort study.",
+      "vi": "Khả năng phục hồi nhanh chóng sau khi xương chân bị gãy và những người dự đoán của nó ở Kampala, Uganda: một nghiên cứu quân đội một năm."
+    },
+    "doi:10.1016/j.bone.2026.118220": {
+      "en": "International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis.",
+      "vi": "Các thuật ngữ thống nhất quốc tế và tiêu chuẩn chẩn đoán cho hội chứng phù tủy xương, chứng thoái hóa xương hông tạm thời, và bệnh giang mai di trú khu vực."
+    },
+    "doi:10.1177/21925682261475110": {
+      "en": "Impact of Sacral Slope on Sacral Fracture Morphology: Radiographic and Anatomical Analysis.",
+      "vi": "Ảnh hưởng của Sacral Slup on Sactal Morphology: phóng xạ và phân tích thần kinh."
+    },
+    "doi:10.1016/j.jse.2026.12.025": {
+      "en": "Glenoid-Sided Implant Parameters and Humeral Rotation Influence Elevation Impingement Following Reverse Shoulder Arthroplasty.",
+      "vi": "Dấu hiệu chuyển động của Glenoid và dự đoán ảnh hưởng của Humeral nằm bên cạnh Reverse Shoulder Artroplasy."
+    },
+    "doi:10.1177/21925682261520209": {
+      "en": "Fusion of the Lumbar Spine with Insufficient Lumbar Lordosis Requires Hip Extension Beyond Physiologic Limits to Stand Upright: A Theoretical Radiographic Study.",
+      "vi": "Sự hỗn loạn của Lumbar Spine với bệnh Lumbar Lumbar miễn phí đòi hỏi phải mở rộng Hip ngoài giới hạn sinh lý học để đứng dậy: Một cuộc nghiên cứu về quang học vô tuyến."
+    },
+    "doi:10.1016/j.jse.2026.12.021": {
+      "en": "Direct versus Indirect Pectoralis Major Tendon Transfer for the Treatment of Medial Scapular Winging: A Systematic Review.",
+      "vi": "Trực tiếp đấu với trung tâm chuyển đổi thư tín Thiếu tá Tendon cho việc điều trị của Medial Scapular Winging: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1016/j.jse.2026.12.020": {
+      "en": "Cost-Effectiveness of Operative versus Nonoperative Treatment of Olecranon Fractures in Elderly Patients.",
+      "vi": "Sự tốn kém của nhà hoạt động đối lập với việc điều trị không hợp tác của tổ chức gây nghiện Olecranon trong bệnh nhân cao tuổi."
+    },
+    "doi:10.1016/j.joca.2026.12.008": {
+      "en": "Chondrocyte senescence in facet joint cartilage of adolescent idiopathic scoliosis and the therapeutic potential of senolytic drugs.",
+      "vi": "Bệnh xơ gan do thiếu niên mắc phải và có khả năng điều trị do thuốc gây ra."
+    },
+    "doi:10.1016/j.knee.2026.104725": {
+      "en": "Baseline MRI bone marrow lesion severity predicts medial joint space loss and rapid structural progression over 48 months in early knee osteoarthritis.",
+      "vi": "Chụp cộng hưởng từ tủy xương nghiêm trọng dự đoán sự mất mát không gian liên kết và quá trình kết cấu nhanh hơn 48 tháng trong thời kỳ viêm khớp đầu gối."
+    },
+    "doi:10.1002/atn2.70424": {
+      "en": "An Ergonomic Change in Hip Arthroscopy Using the Seated Hip Arthroscopy Surgeon Position.",
+      "vi": "Một sự thay đổi tâm lý trong cuốn tiểu sử Hip ArthrosUse sử dụng vị trí khoa học thần kinh vùng biển hip."
+    },
+    "PMC:PMC13895294": {
+      "en": "An Ergonomic Change in Hip Arthroscopy Using the Seated Hip Arthroscopy Surgeon Position",
+      "vi": "Một sự thay đổi thái quá trong cuốn tiểu sử Hip Arthrosography sử dụng vị trí của tổ chức phẫu thuật thẩm mỹ hip"
+    },
+    "doi:10.1002/ars2.70060": {
+      "en": "Partial Medial Meniscectomy Patients Exhibit Limited Knee Flexion Range and Potential Effects on Kinetics During Gait: A Systematic Review of In Vivo Biomechanical and Functional Testing Studies.",
+      "vi": "Một phần của truyền thông Menisc cắt bỏ chứng cứ cho bệnh nhân bị giới hạn trong phạm vi Flexition knees và hiệu ứng tiềm năng trên Kinetics trong thời gian Gait: Một cuộc kiểm tra hệ thống của In Vivo Biomechanical và TTal Studies."
+    },
+    "PMC:PMC13894135": {
+      "en": "Partial Medial Meniscectomy Patients Exhibit Limited Knee Flexion Range and Potential Effects on Kinetics During Gait: A Systematic Review of In Vivo Biomechanical and Functional Testing Studies",
+      "vi": "Một phần của bộ phận truyền thông Menisc cắt bỏ bệnh nhân bằng chứng giới hạn bán kính gối và hiệu ứng tiềm năng trên Kinetics trong thời gian Gait: Một cuộc kiểm tra hệ thống của In Vivo Biomechanical và TTal Studies"
+    },
+    "PMC:PMC13894006": {
+      "en": "Ankle Needle Arthroscopy Provides Near‐Complete Landmark Visualization Compared With Standard Arthroscopy in a Cadaveric Model",
+      "vi": "Hình ảnh hóa Landmark được so sánh với bản sao tiêu chuẩn của mô hình Cadaveric"
+    },
+    "doi:10.1002/ars2.70181": {
+      "en": "Ankle Needle Arthroscopy Provides Near-Complete Landmark Visualization Compared With Standard Arthroscopy in a Cadaveric Model.",
+      "vi": "Ankle Nethroscopal cung cấp thiết bị quang học gần máy tính Landmark, so sánh với bản sao tiêu chuẩn của mô hình Cadaveric."
+    },
+    "doi:10.3389/fsurg.2026.1949316": {
+      "en": "A CT-based mixed-reality navigation vs. the conventional freehand technique for acetabular component positioning in primary total hip arthroplasty: a retrospective comparative cohort study.",
+      "vi": "Một phương pháp định vị dựa trên tính chất tổng hợp của CT phù hợp với phương pháp tự do sử dụng để định vị thành phần cơ bản trong toàn bộ môn nghệ thuật cơ bản: một nghiên cứu tương đối tổng hợp."
     }
   }
 }
