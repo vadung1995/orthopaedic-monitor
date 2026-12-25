@@ -1,5 +1,133 @@
 [
   {
+    "id": "doi:10.1080/02640414.2026.2782283",
+    "title": "Structural and functional brain findings in chronic ankle instability: A systematic review.",
+    "journal": "Journal of Sports Sciences",
+    "journal_list": "A",
+    "authors": "He S, Zhang X, Ogasawara I.",
+    "published_date": "2026-12-24",
+    "doi": "10.1080/02640414.2026.2782283",
+    "pmid": "43237240",
+    "url": "https://doi.org/10.1080/02640414.2026.2782283",
+    "abstract": "In this systematic review, we summarise structural and functional brain differences between adults with chronic ankle instability (CAI) and healthy controls, together with reported clinical associations. PubMed, Web of Science, Scopus, CINAHL and CENTRAL were searched from inception to 29 September 2026. Eligible English-language studies compared adults with CAI and healthy controls using neuroimaging or neurophysiological measures. Methodological quality was assessed using design-specific versions of the Newcastle-Ottawa Scale, and findings were synthesised narratively. Twenty-nine studies (25 cross-sectional and four case-control) reported 728 participants with CAI and 760 controls; participant overlap could not be excluded. Functional and structural outcomes were reported in twenty-two and eight studies, respectively, with one contributing to both. Differences involved cortical, subcortical, and cerebellar regions, with heterogeneous directions across tasks and measures. Some neural measures were associated with proprioception, balance, and self-reported function. Limited control of confounding and methodological heterogeneity constrains interpretation. The findings describe neural correlates of CAI without establishing injury-induced changes or causal mechanisms. Longitudinal and experimental studies are needed to clarify temporal relationships and clinical relevance. The review was funded by JSPS KAKENHI (22H03480) and retrospectively registered with INPLASY (INPLASY202690013).",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1111/os.70503",
+    "title": "Multi-Point Fixation Using a Long-Screw Customized Acetabular Cup for Paprosky Type III Acetabular Defects in Revision Total Hip Arthroplasty.",
+    "journal": "Orthopaedic Surgery",
+    "journal_list": "A",
+    "authors": "Nan K, Zhang B, Liu L, Hu S, Yang Z.",
+    "published_date": "2026-12-24",
+    "doi": "10.1111/os.70503",
+    "pmid": "43237321",
+    "url": "https://doi.org/10.1111/os.70503",
+    "abstract": "Objectives When addressing acetabular reconstruction in cases of severe bone defects classified as Paprosky Type IIIA and IIIB, ensuring prosthetic stability remains a formidable challenge. This study aims to report the minimum 2-year outcomes of the long screw-customized acetabular cup system based on the multi-point fixation strategy in patients with Paprosky Type III acetabular defects. Methods This retrospective case series identified 55 consecutive patients who underwent revision total hip arthroplasty using a customized porous acetabular cup for Paprosky Type III acetabular defects between January 2019 and December 2023. Fifty-three patients completed a minimum clinical and radiographic follow-up of 2 years. All 55 patients were included in the postoperative complication and Kaplan-Meier survivorship analyses. The two patients who died before 2 years were censored in the survivorship analysis. The primary survivorship endpoint was all-cause failure of the acetabular construct, defined as the first occurrence of either all-cause revision of the acetabular construct or radiographic structural failure. Results Among the 53 patients who completed a minimum follow-up of 2 years, the mean follow-up duration was 38 months (range, 25-60 months). The mean Harris Hip Score improved from 49.5 ± 11.6 preoperatively to 82.1 ± 10.2 at the latest follow-up, while the mean Oxford Hip Score improved from 23.3 ± 8.6 to 44.1 ± 7.3 (both p Conclusion In this preliminary observational series, a low revision rate was observed over short-to-medium-term follow-up. However, the absence of a concurrent control group and the limited follow-up duration preclude conclusions regarding comparative effectiveness or long-term durability. Confirmation in matched comparative cohorts with longer-term surveillance is required.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1371/journal.pone.0363864",
+    "title": "The direct cost of hospital harm in individuals with hip fracture: A cost-of-illness cohort study using administrative health data.",
+    "journal": "PLOS ONE",
+    "journal_list": "A",
+    "authors": "Senthinathan A, Rashidian L, Bai YQ, Thavorn K, Ahmad A, Wodchis WP, Bronskill SE, Backman C, Kuluski K, Guilcher SJT.",
+    "published_date": "2026-12-23",
+    "doi": "10.1371/journal.pone.0363864",
+    "pmid": "43231695",
+    "url": "https://doi.org/10.1371/journal.pone.0363864",
+    "abstract": "Background In Canada, hip fractures are a growing health system concern and economic burden. Although the direct costs of initial hip fracture care are well documented, the incremental financial impact of hospital harm during hip fracture treatment and recovery is largely unknown. Methods We conducted a cost-of-illness study of \"hospital harm\" in individuals hospitalized post-hip fracture in Ontario, Canada from April 1, 2008 to March 31, 2022. Hospital harm is a potentially preventable, unintended occurrence of harm experienced during hospitalization. This study used health administrative databases to assess direct costs for hospital, continuing care, physician, medication, and other health services in 2021 Canadian dollars for the index hospitalization, and the post-acute period (1-year after hospital discharge). Generalized linear models were used to assess the association between hospital harm and costs. Results A total of 137,780 individuals were included in the study, with 19.0% experiencing hospital harm. Across the study period, the total incremental cost associated with harm was $610,637,409. Total costs for individuals with harm were 31% greater compared to those without harm (adjusted cost ratio (ACR): 1.31, CI: 1.30-1.32), with 59% greater acute care costs (ACR: 1.59, CI: 1.58-1.60) and 14% greater post-acute care costs (ACR: 1.14, CI: 1.13-1.16). All cost categories, except for medication costs, were significantly higher for those who experienced harm compared to those that did not experience harm. Conclusion Hospital harm in individuals with hip fracture is associated with substantial additional health system costs during both acute and post-acute periods, underscoring the value of harm prevention strategies within inpatient settings.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/19386400261515765",
+    "title": "The Outcomes of Surgical Management for Tarsal Coalition in Adults: A Systematic Review.",
+    "journal": "Foot & Ankle Specialist",
+    "journal_list": "A",
+    "authors": "Donnelly L, Jones N, Lewis TL, Haider Z, Patel A, Jeyaseelan L.",
+    "published_date": "2026-12-23",
+    "doi": "10.1177/19386400261515765",
+    "pmid": "43235581",
+    "url": "https://doi.org/10.1177/19386400261515765",
+    "abstract": "PurposeEvidence guiding surgical treatment for tarsal coalition in adults remains limited. This systematic review describes clinical outcomes following resection and arthrodesis for calcaneonavicular coalition (CNC) and talocalcaneal coalition (TCC).MethodsIn July 2026, a PRISMA (Preferred Reporting Items for Systematic Review and Meta-Analysis)-compliant systematic review (PROSPERO: CRD420250654040) was conducted using MEDLINE, Embase, and Cochrane Library databases. Data collected included patient-reported outcome measures (PROMs), complications, revisions, and radiographic findings. Methodological quality was assessed using Methodological Index for Non-Randomized Studies (MINORS). Clinical and methodological heterogeneity precluded pooling, so that findings were synthesized narratively.ResultsSixteen studies (253 coalitions) were included, with MINORS scores ranging from 19% to 81% (mean 57%). Four studies reported 53 open CNC resections with generally favorable outcomes. Among 45 resections with revision follow-up, 4 (8.9%) required revision, including 3 conversions to arthrodesis (6.7%). Interposition was used in 86.8% of cases (bone wax: 50%, extensor digitorum brevis: 34.8%). One study reported 2 CNC arthrodeses with poor outcomes in the context of gouty arthritis and reflex sympathetic dystrophy. Ten studies reported 182 TCC resections, including 37 arthroscopic procedures. Pain and function generally improved in studies reporting both time points. In 1 series, 19 of 69 cases (27.5%) reported hindfoot stiffness. Three studies reported 16 primary TCC arthrodeses, with improvements in pain or function reported using different outcome measures.ConclusionLow-quality observational evidence suggests that CNC and TCC resection may improve symptoms in selected patients. Wound complications and revision were reported after CNC resection, and residual stiffness was reported after TCC resection. Evidence is insufficient to establish the relative benefits of resection and arthrodesis, open and arthroscopic approaches, or interposition strategies. Overall, there is a critical lack of high-quality evidence to guide treatment for tarsal coalition in adults. This review recommends a future focus on larger, long-term studies using consistent and validated outcome reporting to enable meta-analysis and provide recommendations for clinical practice.PROSPERO:CRD420250654040Level of Evidence: IV .",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/21925682261521626",
+    "title": "Symptom-specific Duration and Motor versus Pain Recovery after Surgery for Degenerative Cervical Myelopathy.",
+    "journal": "Global Spine Journal",
+    "journal_list": "A",
+    "authors": "Park J, Park SM, Ham DW, Park JH, Hong JY, Kim HJ, Yeom JS.",
+    "published_date": "2026-12-23",
+    "doi": "10.1177/21925682261521626",
+    "pmid": "43233612",
+    "url": "https://doi.org/10.1177/21925682261521626",
+    "abstract": "Study DesignRetrospective cohort study.ObjectivesLonger symptom duration is associated with poorer recovery after surgery for degenerative cervical myelopathy (DCM), but whether this concerns motor recovery, neck-pain relief, or both is unclear. We examined both outcomes using separately recorded hand motor symptom duration.MethodsWe included 1,185 patients operated on for DCM (2009-2023). The primary outcome was upper-extremity motor response at 2 years (recovery ratio ≥50% on the Japanese Orthopaedic Association upper-extremity motor subscore); the key secondary outcome was neck-pain relief (≥2-point decrease on a visual analog scale). Models were adjusted for age, sex, comorbidity, baseline scores, ossification of the posterior longitudinal ligament and approach.ResultsOf 415 patients in the motor analysis, 268 (64.6%) had a motor response. Longer hand motor symptom duration was associated with lower odds of response (odds ratio [OR] per doubling of duration, 0.77; 95% confidence interval [CI], 0.67 to 0.88; p < 0.001); adjusted probabilities were 74.6% at 1 month and 47.6% at 4 years. In an exploratory analysis, it was also associated with arm-pain response (OR, 0.78; 95% CI, 0.63 to 0.96). It showed no clear association with neck-pain response (OR, 0.93; 95% CI, 0.77 to 1.12), which was associated with neck-pain duration (OR, 0.87; 95% CI, 0.77 to 0.99).ConclusionsLonger hand motor symptom duration was associated with lower odds of motor response but showed no clear association with neck-pain response. Asking specifically when hand motor symptoms began may help surgeons discuss motor recovery and neck-pain relief separately.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.joca.2026.12.007",
+    "title": "Stimulate to Relieve: Harnessing Bioelectronic Medicine in Osteoarthritis through Vagus Nerve Stimulation.",
+    "journal": "Osteoarthritis and Cartilage",
+    "journal_list": "A",
+    "authors": "Lambert JM, Thanarajah SE, Simon T, Wen C, Jacobsen L, Yadav S, Humphrey MB, Sellam J, Courties A, Jenei-Lanzl Z.",
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.joca.2026.12.007",
+    "pmid": "43234263",
+    "url": "https://doi.org/10.1016/j.joca.2026.12.007",
+    "abstract": "Objective Osteoarthritis (OA) is increasingly recognized as a systemic disease, with multidimensional chronic pain as its primary symptom. Growing attention has focused on the role of the autonomic nervous system (ANS) in OA progression. The vagus nerve, the major parasympathetic nerve, exerts potent anti-inflammatory and analgesic effects through the cholinergic anti-inflammatory pathway (CAP) and modulation of central pain processing. Autonomic imbalance, characterized by reduced vagal tone and increased systemic inflammation, has been implicated in OA. Different vagus nerve stimulation (VNS) approaches have shown therapeutic potential across various inflammatory disorders, and emerging preclinical and clinical studies suggest promising effects of transcutaneous VNS (tVNS) in OA. Design and results This narrative review summarizes current knowledge of vagal tone and its effects on inflammation, pain sensitization, and pain modulation, with a specific focus on OA-related aspects, including pain, local and systemic chronic low-grade inflammation, and common comorbidities. We integrate current evidence on autonomic dysfunction in OA with recent in vivo and clinical studies investigating different VNS approaches, with particular emphasis on their applicability, safety, and major outcomes. Finally, we discuss future perspectives for VNS in OA, including patient stratification based on distinct disease phenotypes or genetic predispositions and the potential for personalized therapeutic approaches. Conclusion Overall, tVNS may represent a promising adjunct to current treatment strategies. Although further mechanistic and clinical studies are needed, targeting neuroimmune pathways through bioelectronic medicine may open new perspectives for OA management beyond symptom control.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1177/19417381261510621",
     "title": "Psychological Factors and Return to Sport After Primary Anterior Cruciate Ligament Reconstruction: A Systematic Review.",
     "journal": "Sports Health",
@@ -32,8 +160,9 @@
     "pmid": "43230536",
     "url": "https://doi.org/10.1111/os.70491",
     "abstract": "Objective Exploring the application effects of cognitive-behavioral therapy (CBT), wearable device functional training, and their combined intervention in MAKO robot assisted Total knee arthroplasty (TKA) postoperative patients with kinesiophobia, in order to provide preliminary evidence for optimizing postoperative rehabilitation strategies. Methods This prospective, randomized, single-blind controlled trial was conducted in the Orthopedics Department of a single center from May 2025 to June 2026. A total of 203 patients were enrolled and randomized, and 200 completed the 6-week follow-up and were analyzed: control group (conventional care, n = 50), group A (CBT treatment, n = 50), group B (wearable device protocol, n = 50), and group C (CBT + wearable device, n = 50). The intervention period is 6 weeks. The primary outcome measure was the Tampa Scale for Kinesiophobiae (TSK-11) score at postoperative week 6, while secondary outcome measures included Visual Analog Pain Scale (VAS), Knee Society Score (KSS), Functional Exercise Compliance, Hospital Anxiety and Depression Scale (HADS) score, SF-12 Quality of Life Scale score, and incidence of complications. Results Baseline demographics were balanced across all four groups. At postoperative week 6, Group C (combined CBT and wearable intervention) exhibited superior outcomes versus the other three cohorts (all p Conclusion In this single-center trial, CBT combined with wearable device training was associated with reduced kinesiophobia and pain and with improved knee function, psychological status, quality of life, exercise compliance, and patient satisfaction, with no significant increase in adverse events. These preliminary findings warrant confirmation in larger multicenter trials with longer follow-up before wider clinical application.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -89,6 +218,27 @@
     ]
   },
   {
+    "id": "doi:10.1177/21925682261520234",
+    "title": "Evaluation of Paraspinal Muscle Quality Using Hounsfield Unit in Simple Elliptical Regions of Interest: Correlation With Magnetic Resonance Imaging-Based Intramuscular Fat Infiltration in Spine Surgery Patients.",
+    "journal": "Global Spine Journal",
+    "journal_list": "A",
+    "authors": "Segi N, Okada Y, Takeichi Y, Ito S, Ouchida J, Nagatani Y, Kagami Y, Tachi H, Ohshima K, Ogura K, Imagama S, Nakashima H.",
+    "published_date": "2026-12-23",
+    "doi": "10.1177/21925682261520234",
+    "pmid": "43233613",
+    "url": "https://doi.org/10.1177/21925682261520234",
+    "abstract": "Study designRetrospective cohort study.ObjectivesTo correlate Hounsfield unit (HU) values, using simple elliptical regions of interest (ROI), with magnetic resonance imaging (MRI) T2-hyperintense area fraction (%HAF), a surrogate for paraspinal muscle fat infiltration, and to explore HU screening thresholds that may be applied with standard picture archiving and communication system.MethodsWe included 136 patients (71 men; 61.0 ± 15.4 years) who underwent preoperative computed tomography and MRI within 8 weeks. Elliptical ROI HU values were measured at L2/3 and L4/5 for erector spinae, multifidus, and psoas major. %HAF was calculated using Otsu thresholding. Linear mixed-effects (LME) models, including a %HAF × muscle interaction, were fitted to 1,629 measurements. Level-specific receiver operating characteristic (ROC) analyses identified thresholds for %HAF ≥30% and ≥50%, with bilateral-mean sensitivity analyses and bootstrap internal validation.ResultsInter-observer intraclass correlation coefficients were 0.732 (HU) and 0.857 (%HAF). In overall LME, β was -0.880 HU per 1% increase in %HAF (95% confidence interval -0.935 to -0.825; marginal R 2 =0.502). The %HAF × muscle interaction was significant, with a steeper association in multifidus than in erector spinae. For %HAF ≥30%, positive cases ranged from 16 to 60 across muscle-level strata. Apparent cutoffs were lower at L4/5 than at L2/3, but bootstrap resampling showed that the cutoffs were imprecisely estimated in several strata.ConclusionsElliptical ROI-based HU measurements were associated with %HAF in erector spinae and multifidus and may be useful for screening. The level-specific cutoffs are exploratory and require external validation before clinical use.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1177/1357633x261512601",
     "title": "Effectiveness of mHealth interventions for improving outcomes following total hip or knee arthroplasty: A systematic review and meta-analysis.",
     "journal": "Journal of Telemedicine and Telecare",
@@ -141,6 +291,28 @@
     "pmid": "43230857",
     "url": "https://doi.org/10.1111/os.70481",
     "abstract": "Objective Although total hip replacement (THR) is an effective treatment for advanced osteonecrosis of the femoral head (ONFH), it remains unclear whether postoperative outcomes differ according to the underlying etiology. Clarifying these differences may facilitate risk stratification and optimize perioperative management. Therefore, this study aimed to compare surgical outcomes and complication profiles following THR between patients with alcohol-induced osteonecrosis of the femoral head (AONFH) and steroid-induced osteonecrosis of the femoral head (SONFH). Methods This retrospective comparative study included 295 patients with ONFH who underwent primary THR, comprising 159 patients with AONFH and 136 patients with SONFH. Perioperative characteristics, postoperative functional outcomes, laboratory parameters, radiographic findings, and postoperative complications were compared between the two groups. Implant survivorship was evaluated using the Kaplan-Meier method and compared using the log-rank test. Multivariable logistic regression analyses were performed to assess the associations between ONFH etiology and postoperative complications after adjustment for sex. Results Patients with SONFH experienced greater intraoperative blood loss and more pronounced postoperative inflammatory responses. Although early postoperative functional recovery was faster in the AONFH group, long-term functional outcomes were generally comparable between the groups. Prosthetic dislocation occurred more frequently in the AONFH group, whereas periprosthetic joint infection, aseptic loosening, and deep vein thrombosis were more frequent in the SONFH group. These associations remained statistically significant after adjustment for sex in multivariable logistic regression analyses. Kaplan-Meier analysis demonstrated significantly lower 36-month implant survivorship in the SONFH group than in the AONFH group (91.2% vs. 96.9%, log-rank χ 2 = 4.384, p = 0.036). Conclusion Patients with AONFH and SONFH exhibited distinct postoperative complication profiles following primary THR. The differences in major postoperative complications persisted after adjustment for sex, and patients with SONFH demonstrated lower 36-month implant survivorship. These findings suggest that the underlying etiology of ONFH should be considered when planning perioperative management and postoperative surveillance.",
+    "open_access": true,
+    "publication_types": [
+      "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/19386400261514143",
+    "title": "Advancing Minimally Invasive Surgery: A Novel Tension Band Technique for Hallux Valgus Correction.",
+    "journal": "Foot & Ankle Specialist",
+    "journal_list": "A",
+    "authors": "Sorensen P, Patel NA, Deig E, Hasty A, DeHeer PA.",
+    "published_date": "2026-12-23",
+    "doi": "10.1177/19386400261514143",
+    "pmid": "43235574",
+    "url": "https://doi.org/10.1177/19386400261514143",
+    "abstract": "BackgroundMinimally invasive surgery (MIS) approaches to hallux valgus surgery offer the advantage of less soft tissue compromise and quicker recovery times. The Simple, Effective, Rapid and Inexpensive (SERI) procedure has been utilized for the surgical correction of hallux valgus by surgeons worldwidePurposeTo present the DeHeer modification to the SERI procedure, a proposed tension band technique that combines soft tissue positioning with an MIS extracapsular osteotomy, along with preliminary radiographic results for the procedure. Study Design. 15 consecutive patients who underwent the SERI procedure with DeHeer modification for hallux valgus by a single surgeon were retrospectively reviewed.MethodsPre- and post-operative radiographic parameters, including Hallux abductus angle (HAA), intermetatarsal angle (IMA), distal metatarsal articular angle (DMAA), tibial sesamoid position, and first metatarsal length were measuredby 2 independent podiatric surgeons. Paired measurements were compared using the Wilcoxon signed-rank test (α = 0.05).ResultsAt mean follow-up of 16 weeks, statistically significant improvements were observed across all angular parameters. Hallux abductus angle improved from 19.4° to 3.9°, IMA from 10.4° to 4.5°, and DMAA from 11.8° to 2.5° (all P IV .",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -162,8 +334,9 @@
     "pmid": "43231094",
     "url": "https://doi.org/10.1111/os.70487",
     "abstract": "Background Robotic-assisted unicompartmental knee arthroplasty (UKA) improves component positioning and alignment accuracy. The NATON system is a robotic platform for UKA developed in China, yet its clinical performance relative to the established MAKO system has not been systematically evaluated. This study aimed to compare radiographic and clinical outcomes between the NATON and MAKO robotic systems in medial UKA. Methods This study included 62 patients (31 per group) who underwent medial UKA between August 2022 and April 2025. Radiographic evaluation was based on the Coronal Plane Alignment of the Knee (CPAK) classification. Postoperative change in arithmetic hip-knee-ankle angle (ΔaHKA) and the change in joint line obliquity (ΔJLO) were calculated. Perioperative serological markers (hemoglobin, C-reactive protein, erythrocyte sedimentation rate, albumin) were measured preoperatively and on postoperative day 1. Functional outcomes, including the Numerical Rating Scale (NRS), Oxford Knee Score (OKS), Forgotten Joint Score-12 (FJS-12), and range of motion (ROM), were evaluated. Operative time, intraoperative blood loss, and complication rates were also recorded. After propensity score matching, between-group comparisons were performed using independent-samples t-tests or Mann-Whitney U tests for continuous variables and chi-squared or Fisher's exact tests for categorical variables, with statistical significance set at p Results No significant differences were observed between the NATON and MAKO groups in operative time, blood loss, or postoperative serological markers. MAKO-UKA demonstrated numerically superior restoration of native alignment compared to NATON-UKA, with a smaller ΔaHKA (1.4° ± 1.0° vs. 1.6° ± 0.9°, p = 0.210). Conversely, the NATON group exhibited a smaller ΔJLO (2.3° ± 1.7° vs. 2.9° ± 1.9°, p = 0.203) and a less pronounced postoperative shift in CPAK classification. Despite these radiographic differences, no significant differences were found between the two groups in NRS, OKS, FJS-12, and ROM at a mean follow-up of 22 months. No complications or revision surgeries were observed in either group throughout the follow-up period. Conclusion The NATON robotic-assisted UKA system demonstrates clinical equipoise with the MAKO system across multiple validated dimensions, including radiographic precision, perioperative biological response, and early outcomes. Future prospective studies with larger samples and long-term follow-up are needed to assess long-term implant survivorship.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -200,6 +373,27 @@
     ]
   },
   {
+    "id": "doi:10.1097/corr.0000000000004236",
+    "title": "What Is the Survivorship Free From Conversion to THA After Periacetabular Osteotomy for Hip Dysplasia and Acetabular Retroversion? A Four-decade Institutional Series.",
+    "journal": "Clinical Orthopaedics and Related Research",
+    "journal_list": "A",
+    "authors": "Leibold CS, Alonso Domenech E, Roshardt J, Vuillemin N, Hirt J, Schenk CD, Schwab JM, Tannast M, Steppacher SD.",
+    "published_date": "2026-12-22",
+    "doi": "10.1097/corr.0000000000004236",
+    "pmid": "43237312",
+    "url": "https://doi.org/10.1097/corr.0000000000004236",
+    "abstract": "Background Since it was first described in 1988, periacetabular osteotomy (PAO) has become a widely accepted joint-preserving procedure for symptomatic hip dysplasia and acetabular retroversion. Because PAO is often performed in young patients, long-term survivorship is particularly relevant, but few published series report outcomes beyond 20 years. Questions/purposes Among patients who underwent PAO at our institution since 1984, (1) what was the survivorship free from conversion to THA for hip dysplasia and acetabular retroversion? (2) What patient and radiographic factors were associated with conversion to THA after PAO for dysplasia or acetabular retroversion? Methods In this retrospective study, between March 1984 and January 2024, a total of 1046 hips in 855 patients underwent PAO for dysplasia or acetabular retroversion at our institution. Of these, 14% (149 of 1046) lacked complete radiographs and 13% (121 of 897) were lost to follow-up before 2 years without conversion, leaving 776 hips in 632 patients (663 with dysplasia and 113 with retroversion). Among hips without conversion or revision PAO, 74% (358 of 482) with dysplasia and 68% (70 of 103) with retroversion had not been evaluated within the last 5 years. Median (IQR) potential follow-up was 18 years (9 to 24) for dysplasia and 11 years (5 to 19) for retroversion. Compared with patients with dysplasia, patients with retroversion were younger (mean 22 versus 29 years), more often men (40% versus 23%), and had less preoperative osteoarthritis (Tönnis grade 0 in 70% versus 49%). We estimated survivorship using Kaplan-Meier analysis and compared the indications after adjustment for age, gender, BMI, Tönnis grade, and surgery year. Factors associated with conversion after PAO for dysplasia were assessed using multivariable Cox regression. Analyses accounted for patients contributing both hips. Results Survivorship free from conversion to THA was 91% (95% confidence interval [CI] 88% to 93%) at 10 years, 71% (95% CI 66% to 76%) at 20 years, and 50% (95% CI 42% to 57%) at 30 years for dysplasia (36 hips at risk at 30 years). For retroversion, survivorship was 94% (95% CI 85% to 98%) at 10 years and 89% (95% CI 77% to 95%) at 20 years. Although survivorship was higher for retroversion in the unadjusted analysis (HR 0.3 [95% CI 0.1 to 0.7]; p Conclusion PAO demonstrated favorable long-term survivorship free from conversion to THA, particularly for acetabular retroversion, with 89% survivorship at 20 years, although the small number of conversions limited definitive comparisons between indications. For dysplasia, survivorship declined to 50% at 30 years. Our findings confirm older age and preoperative osteoarthritis as the strongest factors associated with conversion to THA after PAO for dysplasia and further demonstrate that these associations are particularly pronounced during the first decade after surgery. These results reinforce the importance of careful patient selection and provide long-term evidence for patient counseling. Level of evidence Level III, therapeutic study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jse.2026.12.027",
     "title": "Reverse Shoulder Arthroplasty for Massive Rotator Cuff Tear without Arthritis: Mid-Term Outcomes and Predictors of Clinically Significant Improvement.",
     "journal": "Journal of Shoulder and Elbow Surgery",
@@ -231,8 +425,9 @@
     "pmid": "43227344",
     "url": "https://doi.org/10.1177/21925682261520235",
     "abstract": "Study DesignRetrospective cohort study.ObjectiveTo characterize major perioperative complications following surgical correction of congenital cervical deformity (CCD) and identify perioperative factors associated with their occurrence.MethodsSeventy consecutive patients with CCD who underwent surgical correction were retrospectively reviewed. Demographic characteristics, preoperative radiographic parameters, and operative variables were compared between patients with and without major complications. Univariable logistic regression was performed to identify factors associated with major complications. A parsimonious multivariable logistic regression model incorporating |HS| and operative time was constructed, with additional adjustment for age and sex in sensitivity analysis.ResultsTwenty-six of 70 patients (37.1%) experienced at least one major perioperative complication. Neurological deficits were the most common complications. Patients with major complications had significantly greater preoperative head shift than those without major complications (26.98 [17.36-36.58] mm vs 17.90 [9.50-24.00] mm; P=0.018) and longer operative time (518.5±87.8 vs 450.9±133.3 minutes; P=0.013). In multivariable analysis, each 5-mm increase in preoperative |HS| was associated with a 25% increase in the odds of a major complication (OR, 1.25; 95% CI, 1.04-1.50; P=0.019), whereas each additional 100 minutes of operative time was associated with a 66% increase in the odds (OR, 1.66; 95% CI, 1.05-2.64; P=0.030). The combined model demonstrated moderate discrimination (AUC, 0.752; 95% CI, 0.630-0.868).ConclusionsMajor perioperative complications following congenital cervical deformity correction were predominantly neurological. Greater preoperative head shift and longer operative duration were associated with major complications, emphasizing the importance of preoperative alignment and procedural burden in risk assessment.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -295,8 +490,9 @@
     "pmid": "43227132",
     "url": "https://doi.org/10.1177/21925682261475110",
     "abstract": "Study designRetrospective cohort study.ObjectiveTo evaluate whether CT-derived SS is associated with fracture morphology in geriatric low-energy sacral fractures, focusing on horizontal components and longitudinal orientation.MethodsThis retrospective cohort study included 119 patients aged ≥67 years with treated low-energy sacral fractures. SS was measured on mid-sagittal CT reconstructions. Fractures were classified according to the AO Sacral Injury Classification. Associations were analyzed using correlation analyses and logistic regression. Interobserver reliability was good (ICC [2.1], 0.853).ResultsForty-one patients had AO type C2 fractures without a horizontal component, and 78 had AO type C0/C3 fractures with a horizontal component. Mean SS was higher in patients with horizontal components than in those without (44.3 ± 9.3° vs. 39.6 ± 8.2°; p = 0.005). Each 5° increase in SS was associated with higher odds of a horizontal component (OR, 1.35; 95% CI, 1.08-1.69; p = 0.009). Higher SS was also associated with transforaminal longitudinal fracture orientation (OR, 1.67 per 5° increase; 95% CI, 1.30-2.15; p < 0.001).ConclusionHigher CT-derived SS was associated with horizontal fracture components and transforaminal longitudinal orientation in geriatric low-energy sacral fractures. SS may provide morphometric information for fracture assessment and surgical planning.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -337,8 +533,9 @@
     "pmid": "43226801",
     "url": "https://doi.org/10.1177/21925682261520209",
     "abstract": "Study DesignTheoretical cross-sectional radiographic study.ObjectivePrior studies have examined the effects of lumbar fusion on the hip joint, but none have assessed the hip motion required when the lumbar spine is fused. This theoretical radiographic study aimed to determine the amount of hip motion necessary when the spine is fused in various positions.MethodsFifty healthy subjects (50% female) aged 18-35 with body mass index < 35, underwent four lateral lumbar spine-pelvis-hip radiographs: standing, relaxed-seated, flexed-forward seated, and single-leg standing. Measurements included segmental lordosis, lumbar lordosis, pelvic tilt, and pelvic femoral angle (PFA). Required hip motion was calculated using theoretical models for fusion in sitting and standing positions and compared to subjects' physiologic ranges.ResultsMean required PFA to maintain an upright position when fused in a sitting position was 209.7°±10.0°, on average, 19°±11.1° more than maximal observed PFA and 24°±10.1° more than standing PFA. Only 4% of subjects had sufficient hip extension to stand upright if fused in the sitting position. Mean required PFA to sit when fused in a standing position was 103.1°±7.7°, and on average 17.7°±10.0° less than maximal observed hip flexion. Ninety-eight percent of subjects demonstrated sufficient observed hip flexion to sit down if fused in the standing position in this model.ConclusionIn this theoretical radiographic study, fusion in the seated position with insufficient lumbar lordosis demands hip extension beyond the observed physiologic range to achieve upright standing, whereas fusion in the standing position requires only physiologic hip flexion to sit.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -401,8 +598,9 @@
     "pmid": "43226185",
     "url": "https://doi.org/10.1177/21925682261520208",
     "abstract": "Study DesignProspective, single-center, non-randomized comparative cohort study.ObjectivesTo compare the clinical outcomes and safety of unilateral biportal endoscopy (UBE) and uniportal endoscopy (UE) for lumbar spinal stenosis (LSS).MethodsA single-center, prospective, non-randomized comparative cohort study enrolled patients with LSS from January to December 2023. Patients were divided into UBE and UE groups. The primary outcome was Oswestry Disability Index (ODI); secondary outcomes included: surgical information, clinical outcomes (Visual Analogue Scale [VAS], Japanese Orthopaedic Association Scores [JOA], modified MacNab criteria), and radiographic outcomes. Adverse events were recorded.ResultsAmong 120 patients, 6 were lost to follow-up, leaving 114 patients (UBE: 58; UE: 56) with ≥1-year follow-up. Analysis focused on patients undergoing unilateral laminotomy for bilateral decompression (UBE: 52; UE: 50); the remaining 12 underwent unilateral decompression. Demographics showed no significant differences. UBE had longer postoperative hospital stays (p = 0.001), potentially related to postoperative drainage, while other surgical information was comparable. UBE showed higher immediate postoperative back pain VAS (p = 0.011), but no significant group-by-time interaction (p = 0.193) or other differences in ODI, VAS, JOA, or modified MacNab criteria at other time points. Dural sac cross-sectional area increased significantly postoperatively in both groups (p < 0.001), with comparable expansion ratios. UBE showed a higher ipsilateral bony lateral recess decompression ratio (p < 0.001), without significant association with 12-month ODI or differences in other radiographic outcomes.ConclusionsUBE and UE demonstrated comparable and favorable clinical efficacy for LSS, with similar improvements in clinical outcomes and radiographic decompression.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -422,6 +620,48 @@
     "pmid": "43228291",
     "url": "https://doi.org/10.1016/j.joca.2026.12.008",
     "abstract": "Objective Facet joint osteoarthritis (OA) is increasingly recognized in adolescent idiopathic scoliosis (AIS) and may contribute to curve progression through impaired control of axial rotation. While cellular senescence is a key driver of age-related OA, its role in adolescent OA and the therapeutic potential of senolytics remain unexplored. This study aimed to characterize cellular senescence in AIS-associated facet joint OA and to evaluate the senolytic potential of o-vanillin in this context. Methods Facet joint cartilage was obtained from AIS patients undergoing elective posterior spinal fusion surgery and non-scoliotic organ donors. Cellular senescence was assessed using RNA sequencing (RNA-seq) and immunostaining for the senescence marker p16. Paired facet joints from the same spinal level were analyzed to examine side-to-side differences in degeneration and senescence burden. For senolytic evaluation, senescence was induced using the TLR2 agonist Pam2CSK4 before o-vanillin treatment in patient-derived chondrocyte and cartilage explant cultures. Treatment effects were assessed using senescence markers, senescence-associated secretory phenotype (SASP) factors, matrix catabolism, and proteoglycan content. Results RNA-seq demonstrated enrichment of senescence-associated gene sets in AIS chondrocytes, with the SEN_MAYO signature showing the strongest enrichment (ES = 0.76). Consistent with this finding, AIS facet joint cartilage contained a higher proportion of p16-positive chondrocytes than non-scoliotic control cartilage, with an absolute difference of 10.1 percentage points (95% CI 6.2-14.0). In paired facet joints from the same spinal level, more-degenerated cartilage exhibited increased expression of senescence-, inflammatory-, and catabolism-related genes, including CDKN2A(p16) (2.10-fold, 95% CI 1.34-3.31), IL6 (6.98-fold, 95% CI 2.53-19.27), and MMP13 (3.77-fold, 95% CI 1.98-7.17), compared with less-degenerated cartilage. Following senescence induction, o-vanillin reduced the proportion of p16-positive cells by 4.85 percentage points (95% CI -6.71 to -2.99) and suppressed SASP-associated factors, including IL6 (0.21-fold, 95% CI 0.14-0.32) and MMP13 (0.43-fold, 95% CI 0.34-0.55). In cartilage explants, o-vanillin increased proteoglycan content by 70% relative to vehicle-treated controls (95% CI 16%-209%) and reduced MMP13-positive cell density by 83.2 cells/mm² (95% CI -114.9 to -51.4). Conclusions Cellular senescence is a prominent feature of facet joint degeneration in AIS. O-vanillin reduced senescence-associated phenotypes and preserved cartilage matrix, supporting further investigation of senolytic therapy as a strategy to slow OA progression in AIS.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1097/corr.0000000000004249",
+    "title": "CORR Insights®: Task-specific Humeral Head Translation Is Associated With Neuromuscular Recruitment Deficits in Multidirectional Shoulder Instability.",
+    "journal": "Clinical Orthopaedics and Related Research",
+    "journal_list": "A",
+    "authors": "Gruson KI.",
+    "published_date": "2026-12-22",
+    "doi": "10.1097/corr.0000000000004249",
+    "pmid": "43237324",
+    "url": "https://doi.org/10.1097/corr.0000000000004249",
+    "abstract": "",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1136/bmjsem-2026-003609",
+    "title": "Between rehabilitation and play: coaches' experiences of supporting return to sport after ACL injury in community team sports.",
+    "journal": "BMJ Open Sport & Exercise Medicine",
+    "journal_list": "A",
+    "authors": "Gustafsson T, Hermansen A, Fältström A, Sonesson S.",
+    "published_date": "2026-12-22",
+    "doi": "10.1136/bmjsem-2026-003609",
+    "pmid": "43236089",
+    "url": "https://doi.org/10.1136/bmjsem-2026-003609",
+    "abstract": "During on-field rehabilitation (OFR) and return to sport (RTS) after anterior cruciate ligament (ACL) injury, athletes are progressively reintegrated into sport-specific training and coaches become more involved in supporting participation. In community sport settings, where access to medical support may be limited, little is known about how coaches experience and manage this role. Understanding coaches' perspectives may help identify barriers and support needs influencing RTS practices in community sports. This qualitative study aimed to explore team-based ball sport coaches' experiences, thoughts and behaviours related to supporting athletes during OFR and RTS following ACL injury. Five online focus group discussions were conducted with 26 coaches from football, floorball, handball and basketball. Data were analysed using conventional content analysis. The analysis resulted in three main categories: experiencing responsibility and uncertainty in decisions during RTS, practical and relational coaching strategies in RTS, and structural and organisational conditions shaping RTS coaching. Coaches described being positioned between rehabilitation and sport, where responsibility for decisions related to training progression, load management and match participation shifted to them as involvement with clinician-led rehabilitation decreased. This was associated with uncertainty and perceived lack of competence, particularly in the absence of guidance or support. To manage this responsibility and uncertainty, coaches applied experience-based strategies, including gradual on-field progression, cautious match reintegration and ongoing dialogue with athletes to maintain motivation and belonging. These approaches were shaped by structural conditions such as access to physiotherapy support, organisational resources and communication between healthcare-based and sport-based support. Limited support increased reliance on individual judgement and contributed to variability in RTS practices. These findings highlight the challenges coaches face when supporting athletes during OFR and RTS after ACL injury and underscore the need for structured support, clear communication and closer integration between clinician-led rehabilitation and the sport environment in community sport settings.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -512,6 +752,27 @@
       "Other"
     ],
     "paper_type": "other",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.injury.2026.114016",
+    "title": "180° Anterior-to-posterior access to the lateral tibial plateau: A novel approach using a distally based inverted U-shaped iliotibial band flap - A cadaveric technical note.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Rathi MRA, Joukal PM, Hamouda MB, Dzetkulicova V, Paudel MS.",
+    "published_date": "2026-12-22",
+    "doi": "10.1016/j.injury.2026.114016",
+    "pmid": "43233622",
+    "url": "https://doi.org/10.1016/j.injury.2026.114016",
+    "abstract": "Background Lateral tibial plateau fractures are complex intra-articular injuries where achieving anatomical reduction is often limited by inadequate visualization of the articular surface and restricted access to the posterolateral quadrant. Suboptimal reduction has been associated with poorer functional outcomes and post-traumatic osteoarthritis. Purpose To describe a novel supine position, lateral based approach that provides complete anterior-to-posterior (180°) visualization of the lateral tibial plateau and safe access to the posterolateral corner without the need for osteotomy or neurovascular dissection. Methods The technique utilizes a lateral skin incision with creation of a distally based inverted-U iliotibial band (ITB) and capsular flap between the lateral patellar border and lateral femoral epicondyle. This allows mobilization of the lateral meniscus into the intercondylar notch and provides full exposure of the lateral tibial articular surface. Gravity-assisted distraction supplemented, when necessary, by external fixation, enhances visualization. The approach further enables direct access to the posterolateral tibial rim for buttress plating. Results The described approach achieves uninterrupted 180° visualization of the lateral tibial plateau from anterior to posterior, facilitating direct fracture reduction under vision. The technique also provides controlled access to the posterolateral quadrant without exposing major neurovascular structures and avoids the need for fibular or lateral epicondyle osteotomy. Conclusion This lateral based approach provides extensive visualization and safe access to the lateral tibial plateau and posterolateral corner while preserving soft-tissue integrity. It enables anatomical reduction and stable fixation in complex fracture patterns under direct vision and reduce the need for extensile osteotomies or posterior approaches.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "technique",
     "categories": [
       "Other / Unclassified"
     ],
@@ -682,6 +943,27 @@
     "open_access": true,
     "publication_types": [
       "research-article",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.injury.2026.114009",
+    "title": "Predicting operative time and expert-perceived difficulty in tibial plateau fracture fixation: Development and internal validation.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Mert L, Kıral D, Civan M, Dülek F, Usta A, Altın YF, Talmaç MA.",
+    "published_date": "2026-12-21",
+    "doi": "10.1016/j.injury.2026.114009",
+    "pmid": "43233623",
+    "url": "https://doi.org/10.1016/j.injury.2026.114009",
+    "abstract": "Objective We aimed to develop and internally validate two complementary models for preoperative prediction of operative time and expert-perceived technical difficulty in tibial plateau fracture fixation: the Operative-Time Tibial Plateau Surgical Difficulty Score (OT-TPSDS) and the Perceived-Difficulty Tibial Plateau Surgical Difficulty Score (PD-TPSDS). Methods This single-centre retrospective model-development study included 100 randomly selected patients who underwent definitive open reduction and internal fixation. Thirteen prespecified preoperative patient and fracture characteristics were used as predictors. The two outcomes were indirect indicators of surgical difficulty. Perceived difficulty was defined as the mean of four independent expert ratings per case on a 10-point scale, obtained from 16 orthopaedic surgeons. Models were internally validated using 10 repetitions of nested five-fold cross-validation, with mean absolute error (MAE) as the primary performance measure. Operative-time predictions were compared with individual and aggregated expert estimates using identical time categories. Results Elastic Net was selected for OT-TPSDS (MAE, 32.2 ± 1.6 min; R², 0.51 ± 0.04), and ordinary linear regression for PD-TPSDS (MAE, 1.01 ± 0.04 points; R², 0.49 ± 0.04). Predictions were within ±60 min and ±2 points in 86.6% and 88.9% of cases, respectively, on average across repetitions. Leading predictors included metaphyseal cortical comminution, posteromedial fragment presence, affected-column count, main articular fragment count, articular microfragmentation and depression. Exact-category accuracy was 53.3% for OT-TPSDS, 31.8% for individual experts and 39.0% for aggregated experts (difference versus aggregated experts, 14.3 percentage points; 95% CI, 2.1-26.1). Underestimation occurred in 24.8%, 57.3% and 52.0%, respectively, although prolonged procedures tended to be underestimated by the model. PD-TPSDS predictions correlated with observed operative time (ρ = 0.73). Performance was comparable across prespecified sensitivity analyses. Conclusion The two models provide complementary preoperative estimates that may support surgical planning and resource allocation alongside clinical judgement. Neither directly measures intraoperative technical difficulty. Independent, prospective multicentre validation, including contemporaneous operating-surgeon assessments of technical difficulty, is required before routine clinical implementation.",
+    "open_access": false,
+    "publication_types": [
       "Journal Article"
     ],
     "paper_type": "original",
@@ -1030,6 +1312,27 @@
       "Journal Article"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.injury.2026.114013",
+    "title": "Epidemiology of musculoskeletal injury across amateur and professional squash: A cross-sectional survey with regression analysis.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Godson M, Edwards L.",
+    "published_date": "2026-12-20",
+    "doi": "10.1016/j.injury.2026.114013",
+    "pmid": "43233625",
+    "url": "https://doi.org/10.1016/j.injury.2026.114013",
+    "abstract": "Objectives To analyse prevalence and incidence of musculoskeletal injury in amateur and professional squash. Subsequently, to identify and quantify risk factors associated with injury, to inform the development of robust injury prevention and rehabilitation strategies in squash ahead of its inaugural Olympic Games. Methods A quantitative, cross-sectional and prospective study. Data analysis was descriptive, with subsequent logistic regression to quantify injury risk. The bespoke online survey comprised four sections, to ascertain demographics, injury detail and risk factors, over the 10-week study period. Results Five-hundred-and-nineteen competitive squash players (mean age 40.42 years) completed the survey. Competitive standard ranged from amateur level to World Top 50. Overall injury prevalence was 40.27%, and incidence was 6.56/1000 playing hours. Injuries were largely chronic, and tendon injuries were the most prevalent. Injury risk increased with age over 35 years, lower competitive standard and completing cooldowns. Conclusion Professionals may carry lower injury risk due to superior physical conditioning. Novel evidence implying that lunging and pivoting are the most common injury mechanisms should support healthcare professionals to develop robust injury prevention and rehabilitation protocols. Further longitudinal research which uses an international consensus for injury surveillance is recommended, to more accurately quantify injury risk.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -1575,6 +1878,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.ijotn.2026.101348",
+    "title": "Multidimensional profiling in chronic low back pain: A cross-sectional study.",
+    "journal": "International Journal of Orthopaedic and Trauma Nursing",
+    "journal_list": "A",
+    "authors": "Anselmo A, Cappadona I, Pagano M, Laudisio A, De Luca R, Russo F, Martello G, Cardile D, Quartarone A, Codispoto A, Calabrò RS, Corallo F.",
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.ijotn.2026.101348",
+    "pmid": "43233952",
+    "url": "https://doi.org/10.1016/j.ijotn.2026.101348",
+    "abstract": "Background context Chronic low back pain (CLBP) is a clinically complex condition involving biological, psychological, cognitive, behavioral, and contextual dimensions. Central sensitization is associated with increased clinical complexity, but multidimensional characterization of patients at the first clinical evaluation remains insufficiently explored. Purpose This study aimed to characterize multidimensional clinical profiles in patients with CLBP according to the presence of central sensitization. Study design/setting Cross-sectional study of patients with CLBP. Patient sample Sixty-nine patients with CLBP were classified according to the Central Sensitization Inventory (CSI) as presenting with central sensitization (WCS, n = 34; CSI ≥40) or without central sensitization (WoCS, n = 35; CSI Outcome measures Participants completed standardized assessments of pain catastrophizing (PCS), depressive symptoms (CES-D), anxiety symptoms (BAI), cognitive screening performance (MoCA), pain self-efficacy (PSEQ), and patient engagement (PHE-s). Ad hoc questionnaires assessed pain cause attribution (n = 46) and CLBP-related quality of life (n = 44). Methods Because most variables were non-normally distributed, continuous variables were summarized as medians and interquartile ranges and compared using Mann-Whitney U tests; categorical variables were compared using chi-square tests. Effect sizes were estimated using Cliff's delta with 95% confidence intervals obtained by bootstrap resampling. Results WCS patients were older than WoCS patients (median 58.0 vs. 50.0 years; p Conclusions Patients with CLBP presenting with central sensitization showed a distinct multidimensional profile involving greater psychological symptom burden, lower cognitive screening performance, and lower pain self-efficacy and patient engagement. A structured multidimensional assessment may provide a useful framework for characterizing clinical complexity and identifying patient needs at the first clinical evaluation. Given the cross-sectional design, these findings do not establish causal relationships or demonstrate effects on treatment outcomes. Longitudinal and intervention studies are needed to further evaluate the clinical utility of multidimensional assessment.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1371/journal.pone.0349989",
     "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
     "journal": "PLOS ONE",
@@ -1867,10 +2191,11 @@
     "pmid": "43206087",
     "url": "https://doi.org/10.1136/bcr-2025-269847",
     "abstract": "Heterotopic ossification (HO) is inappropriate bone formation in periarticular soft tissues, most commonly involving the hip or elbow after neurological injury or arthroplasty. Complete fusion of the native hip is rare and debilitating. This report describes the approach for hip fusion takedown to total hip arthroplasty (THA) in a patient with post-traumatic HO causing ankylosis. A male patient in his late 50s developed post-traumatic HO following open reduction and internal fixation of an acetabular fracture 37 years earlier. He presented with debilitating pain and restricted range of motion causing severe functional limitation. Examination demonstrated complete hip fusion, and radiographs confirmed ankylosis. The patient underwent surgical excision of HO, fusion takedown and dual mobility THA with postoperative radiotherapy. He achieved improved hip mobility and function. With careful planning, surgical expertise, prosthesis selection and postoperative management, hip function can be restored in patients with HO-related ankylosis.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
       "Journal Article",
-      "Case Reports"
+      "Case Reports",
+      "case-report"
     ],
     "paper_type": "case",
     "categories": [
@@ -2078,6 +2403,27 @@
       "Case Reports"
     ],
     "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1136/bmjsem-2026-003277",
+    "title": "Factors affecting the implementation and engagement of ACL injury prevention programmes for young sports players: a scoping review.",
+    "journal": "BMJ Open Sport & Exercise Medicine",
+    "journal_list": "A",
+    "authors": "Vee T, Sheehan KJ, Rehman Z, Room J, Jackson K, Kloskowska P, Godfrey E.",
+    "published_date": "2026-12-17",
+    "doi": "10.1136/bmjsem-2026-003277",
+    "pmid": "43236122",
+    "url": "https://doi.org/10.1136/bmjsem-2026-003277",
+    "abstract": "Objectives To synthesise factors influencing implementation and sustained engagement of ACL injury prevention programmes (IPPs) in grassroots youth sports, using behavioural science frameworks to inform future implementation strategies. Design Scoping review. Data sources Embase, MEDLINE, CINAHL, Scopus, Web of Science and SportDISCUS databases were searched. Grey literature was hand-searched. Eligibility criteria for selecting studies Peer-reviewed studies involving participants aged 10-25 years or relevant stakeholders (eg, coaches, teachers) reporting on factors affecting implementation and engagement of ACL IPPs. Results 14 studies (n=14) capturing the perspective of coaches (n=10), teachers (n=1), players (n=5) and national sport representatives (n=2) for grassroots sports settings in six countries were included. Reported implementation of ACL IPPs largely varied (7.5-58%). Mapping determinants to the Capability, Opportunity, Motivation-Behaviour (COM-B) and Theoretical Domains Framework (TDF) indicated that psychological capability (eg, knowledge, confidence, delivery skills) and reflective motivation (eg, perceived value, role responsibility) were the most prominent modifiable factors affecting implementation. Opportunity-related factors including time constraints, leadership endorsement and integration within existing warm-up routines, also shaped implementation. Factors differed across setting and age group of sports players, suggesting implementation strategies may require tailoring across grassroots youth sport contexts. Conclusion This scoping review synthesises multiple stakeholder perspectives and experiences on factors affecting implementation of ACL IPPs in youth grassroots sports, framed using the COM-B and TDF which may support the development of future, behaviourally informed implementation strategies.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "review",
     "categories": [
       "Other / Unclassified"
     ],
@@ -3133,6 +3479,7 @@
     "abstract": "Background Individuals who have undergone unilateral transtibial amputation are at elevated risk of knee osteoarthritis, which can be mechanically driven by chronically altered intraarticular cartilage contact mechanics. Bone-anchored limbs attach directly to the bone of the residual limb as an alternative to traditional socket prostheses. Although early evidence has shown that using a unilateral transtibial bone-anchored limb does not change knee reaction forces, the direct effects of bone-anchored limb use on intraarticular knee contact mechanics remain unknown. Questions/purposes (1) Does cartilage contact pressure, contact area, or pressure impulse change in the amputated limb knee during the stance phase of gait after 12 months of transtibial bone-anchored limb use? (2) Does cartilage contact pressure, contact area, or pressure impulse change in the sound limb knee during the stance phase of gait after 12 months of transtibial bone-anchored limb use? Methods Between November 2019 and September 2024, a total of 25 individuals underwent unilateral transtibial bone-anchored limb implantation in our clinic. Of this population, 11 patients were not included in this study as they had incomplete motion capture data sets, leaving 14 for analysis. These fourteen individuals (5 females and 9 males, mean ± SD age 52 ± 13 years, BMI 28.9 ± 4.7 kg/m2) were enrolled prior to their scheduled implantation surgeries. CT images of the residual limb and overground walking motion capture data were collected at two time points: before (in-socket prosthesis) and 12 months after bone-anchored limb implantation. Musculoskeletal knee contact models were developed for each participant at each time point. A concurrent optimization approach was used to estimate knee kinematics and muscle forces. Cartilage contact pressure in each compartment of the tibiofemoral joint in each limb was calculated as a function of overlap depth between the femoral and tibial cartilage surfaces using a nonlinear elastic foundation model. Mean contact pressure and contact area during stance phase were compared across time points using one-dimensional statistical parametric mapping with stance phase duration as a covariate. Mean contact pressure impulse in each half of stance phase was compared across time points using repeated-measures analysis of covariance with stance phase duration as the covariate, as well as Cohen d effect sizes. Based on previous research on knee osteoarthritis joint contact mechanics, an effect size of ≥ 0.95 was considered clinically meaningful. Results Mean ± SD contact pressure impulse in the amputated limb knee was not different after bone-anchored limb implantation in the lateral compartment during the first (1.0 ± 0.3 MPa*s versus 0.9 ± 0.1 MPa*s, mean difference -0.2 [95% confidence interval (CI) -0.4 to 0.1]; p = 0.21; Cohen d = -0.50) or second half of stance (1.2 ± 0.2 MPa*s versus 1.3 ± 0.3 MPa*s, mean difference 0.1 [95% CI -0.1 to 0.2]; p = 0.04; d = 0.15) or in the medial compartment during the first (1.4 ± 0.2 MPa*s versus 1.3 ± 0.2 MPa*s, mean difference -0.1 [95% CI -0.2 to 0.0]; p = 0.12; d = -0.29) or second half of stance (1.5 ± 0.2 MPa*s versus 1.6 ± 0.1 MPa*s, mean difference 0.1 [95% CI -0.1 to 0.2]; p = 0.35; d = 0.05). No differences in amputated limb knee mean contact pressure or contact area during stance phase were identified. In the sound limb knee, no differences in mean contact pressure impulse were observed after bone-anchored limb implantation in the lateral compartment during the first (1.4 ± 0.4 MPa*s versus 1.1 ± 0.2 MPa*s, mean difference -0.2 [95% CI -0.5 to 0.1]; p = 0.11; d = -0.32) or second half of stance (1.7 ± 0.4 MPa*s versus 1.5 ± 0.3 MPa*s, mean difference -0.1 [95% CI -0.4 to 0.2]; p = 0.49; d = -0.34) or in the medial compartment during the first (1.7 ± 0.4 MPa*s versus 1.7 ± 0.3 MPa*s, mean difference 0.0 [95% CI -0.2 to 0.2]; p = 0.39; d = 0.02) or second half of stance (1.7 ± 0.3 MPa*s versus 1.7 ± 0.3 MPa*s, mean difference 0.0 [95% CI -0.2 to 0.2]; p = 0.15; d = -0.03). Sound limb knee mean contact pressure and contact area were not different after bone-anchored limb implantation. Conclusion Dynamic knee cartilage contact pressure during the stance phase of walking was not changed 12 months after transtibial bone-anchored limb implantation compared with before implantation using a socket prosthesis. Clinical relevance These results indicate that asymmetric movement compensations driving sound limb knee overloading and amputated limb knee underloading in transtibial socket prosthesis users persist after 12 months of bone-anchored limb use. This may suggest that standardized rehabilitation beyond 12 months may be necessary for continued intervention targeting normalized knee loading. Future studies should examine knee cartilage pressure at further postsurgical time points and across other activities of daily living to expand knowledge of how transtibial bone-anchored limb use may alter long-term knee loading and osteoarthritis risk.",
     "open_access": false,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -3955,6 +4302,27 @@
     "pmid": "43184410",
     "url": "https://doi.org/10.1097/prs.0000000000013656",
     "abstract": "Background Lateral osteotomy is essential for bony vault correction in rhinoplasty, but conventional techniques may provide limited vector control in markedly deviated or asymmetric noses. We developed the reverse lateral osteotomy to facilitate controlled mobilization and midline realignment of the bony vault. Methods A retrospective review was performed of 44 patients who underwent rhinoplasty using the reverse lateral osteotomy technique between January 2021 and December 2024. The cohort included 37 females and 7 males with a mean age of 28.6 years. Thirty-three patients underwent primary rhinoplasty and 11 underwent revision rhinoplasty. Osteotomy planning involved a conventional osteotomy on the deviated side and a reverse lateral osteotomy on the contralateral side. Clinical outcomes were assessed through standardized postoperative photography and patient-reported satisfaction using a 5-point Likert scale at 12 months. Results All procedures were completed successfully without intraoperative complications. No cases of uncontrolled fracture, open roof deformity, postoperative instability, or revision related to osteotomy failure were observed. Mild edema and ecchymosis resolved within 10-14 days. At 1 year, 39 patients (88.6%) rated their outcomes as \"very good\" and 5 patients (11.4%) as \"good.\" The mean satisfaction score was 4.89 ± 0.32, significantly higher than the neutral midpoint value of 3 (p Conclusion Reverse lateral osteotomy is a safe, reproducible, and effective technique that enhances control of nasal bone mobilization and facilitates accurate correction of dorsal deviation. The technique demonstrated excellent clinical outcomes and high patient satisfaction, particularly in challenging primary and revision rhinoplasty cases.Level of Evidence: IV.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.3390/jimaging12120645",
+    "title": "A Late-Fusion Framework for the Longitudinal Detection of Spinal Cord MS Lesions from Heterogeneous Combinations of MRI Sequences.",
+    "journal": "Journal of Imaging",
+    "journal_list": "B",
+    "authors": "Padé L, Walsh R, Hussein BR, Kerbrat A, Combès B.",
+    "published_date": "2026-12-14",
+    "doi": "10.3390/jimaging12120645",
+    "pmid": "43238328",
+    "url": "https://doi.org/10.3390/jimaging12120645",
+    "abstract": "Detecting new multiple sclerosis (MS) lesions between consecutive spinal cord (SC) magnetic resonance imaging (MRI) examinations is challenging, particularly when the availability of MRI sequences varies between examinations. We developed a framework for detecting new SC MS lesions using longitudinal T2-weighted (T2w) and short-tau inversion recovery (STIR) MRI. Four pair-wise classifiers, trained on each possible baseline-follow-up sequence pair, enable different combinations of these sequences to be processed at inference without requiring a separate model for each sequence-availability pattern. On the cross-validation dataset (N = 63), using an intersection over union (IoU) threshold of 10% to define lesion detection, the method achieved a free-response receiver operating characteristic (FROC) score of 0.81, with lesion-wise sensitivities of 71.5% and 92.7% at 0.5 and 2.0 false positives per image (FPPI), respectively. On the independent evaluation dataset (N = 44), the FROC score was 0.73, with sensitivities of 60.5% and 81.6%, respectively. The method generates lesion candidates independently of baseline sequence availability and combines predictions from classifiers trained on available longitudinal sequence pairs. This enables the framework to accommodate different combinations of MRI sequences. Feature-based classification outperformed conventional lesion-overlap approaches, while fusion of all available classifiers achieved competitive performance without prior selection of available sequences.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
