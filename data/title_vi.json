@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-24T19:34:56+00:00",
+  "updated_at_utc": "2026-12-25T07:44:52+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6721,6 +6721,74 @@
     "doi:10.3389/fsurg.2026.1949316": {
       "en": "A CT-based mixed-reality navigation vs. the conventional freehand technique for acetabular component positioning in primary total hip arthroplasty: a retrospective comparative cohort study.",
       "vi": "Một phương pháp định vị dựa trên tính chất tổng hợp của CT phù hợp với phương pháp tự do sử dụng để định vị thành phần cơ bản trong toàn bộ môn nghệ thuật cơ bản: một nghiên cứu tương đối tổng hợp."
+    },
+    "doi:10.1080/02640414.2026.2782283": {
+      "en": "Structural and functional brain findings in chronic ankle instability: A systematic review.",
+      "vi": "Não bộ cấu trúc và chức năng tìm thấy trong trạng thái bất ổn kinh niên ở mắt cá chân: một sự xem xét hệ thống."
+    },
+    "doi:10.1111/os.70503": {
+      "en": "Multi-Point Fixation Using a Long-Screw Customized Acetabular Cup for Paprosky Type III Acetabular Defects in Revision Total Hip Arthroplasty.",
+      "vi": "Sự sửa chữa đa năng sử dụng một chiếc cúp Acecew có phong tục lâu dài tùy chỉnh cho loại Paprosky III Acetalar Defates in Revision total Hip Artroplasy."
+    },
+    "doi:10.1371/journal.pone.0363864": {
+      "en": "The direct cost of hospital harm in individuals with hip fracture: A cost-of-illness cohort study using administrative health data.",
+      "vi": "Chi phí trực tiếp của bệnh viện gây tổn thương cho cá nhân bị gãy xương hông: một nhóm nghiên cứu chi phí cho việc sử dụng dữ liệu sức khỏe hành chính."
+    },
+    "doi:10.1177/19386400261515765": {
+      "en": "The Outcomes of Surgical Management for Tarsal Coalition in Adults: A Systematic Review.",
+      "vi": "Kết quả của sự quản lý phẫu thuật cho sự kết hợp giữa người lớn ở Tarsal: Một cuộc kiểm tra hệ thống."
+    },
+    "doi:10.1177/21925682261521626": {
+      "en": "Symptom-specific Duration and Motor versus Pain Recovery after Surgery for Degenerative Cervical Myelopathy.",
+      "vi": "Triệu chứng thời gian đặc biệt và động cơ tự phục hồi cơn đau sau khi phẫu thuật cho bệnh thoái hóa tủy não."
+    },
+    "doi:10.1016/j.joca.2026.12.007": {
+      "en": "Stimulate to Relieve: Harnessing Bioelectronic Medicine in Osteoarthritis through Vagus Nerve Stimulation.",
+      "vi": "Kích thích cho Relieve: Harnessing Bimic Medicine in Osteoarthrtis thông qua thuật kích thích Vagus Nerve."
+    },
+    "doi:10.1177/21925682261520234": {
+      "en": "Evaluation of Paraspinal Muscle Quality Using Hounsfield Unit in Simple Elliptical Regions of Interest: Correlation With Magnetic Resonance Imaging-Based Intramuscular Fat Infiltration in Spine Surgery Patients.",
+      "vi": "Đánh giá chất lượng cơ bắp cận ung thư sử dụng đơn vị Haunsfield trong các khu vực hình bầu dục đơn giản: liên kết với đối tác từ thiện, tiếp cận chất béo trong nội gián tại bệnh nhân phẫu thuật Spine."
+    },
+    "doi:10.1177/19386400261514143": {
+      "en": "Advancing Minimally Invasive Surgery: A Novel Tension Band Technique for Hallux Valgus Correction.",
+      "vi": "Giải phẫu tâm lý tối thiểu: Một băng đảng giảm căng thẳng cho việc sửa chữa Hallux Valgus."
+    },
+    "doi:10.1097/corr.0000000000004236": {
+      "en": "What Is the Survivorship Free From Conversion to THA After Periacetabular Osteotomy for Hip Dysplasia and Acetabular Retroversion? A Four-decade Institutional Series.",
+      "vi": "Hệ thống sinh tồn còn lại là gì sau khi giải phẫu hip Dyslapsia và tái cấu trúc Acetatal?"
+    },
+    "doi:10.1097/corr.0000000000004249": {
+      "en": "CORR Insights®: Task-specific Humeral Head Translation Is Associated With Neuromuscular Recruitment Deficits in Multidirectional Shoulder Instability.",
+      "vi": "CORR Insights: Bản dịch đặc biệt Humeral Head Translation được liên kết với các biện pháp miễn dịch thần kinh trong đa phương thức gây ảnh hưởng."
+    },
+    "doi:10.1136/bmjsem-2026-003609": {
+      "en": "Between rehabilitation and play: coaches' experiences of supporting return to sport after ACL injury in community team sports.",
+      "vi": "Giữa việc phục hồi chức năng và trò chơi: những trải nghiệm của huấn luyện viên về hỗ trợ thể thao sau chấn thương ACL trong các môn thể thao cộng đồng."
+    },
+    "doi:10.1016/j.injury.2026.114016": {
+      "en": "180° Anterior-to-posterior access to the lateral tibial plateau: A novel approach using a distally based inverted U-shaped iliotibial band flap - A cadaveric technical note.",
+      "vi": "Một cách tiếp cận mới lạ bằng cách sử dụng một cái cánh quay ngược hình chữ U - một ghi chú kỹ thuật xác chết."
+    },
+    "doi:10.1016/j.injury.2026.114009": {
+      "en": "Predicting operative time and expert-perceived difficulty in tibial plateau fracture fixation: Development and internal validation.",
+      "vi": "Dự đoán thời gian hoạt động và sự khó khăn chuyên gia trong việc giải quyết gãy xương trên cao: sự phát triển và sự kết hợp nội bộ."
+    },
+    "doi:10.1016/j.injury.2026.114013": {
+      "en": "Epidemiology of musculoskeletal injury across amateur and professional squash: A cross-sectional survey with regression analysis.",
+      "vi": "Một cuộc khảo sát cắt ngang với phân tích hồi quy."
+    },
+    "doi:10.1016/j.ijotn.2026.101348": {
+      "en": "Multidimensional profiling in chronic low back pain: A cross-sectional study.",
+      "vi": "Phân tích đa chiều trong cơn đau lưng thấp kinh niên: một nghiên cứu phẫu thuật cắt ngang."
+    },
+    "doi:10.1136/bmjsem-2026-003277": {
+      "en": "Factors affecting the implementation and engagement of ACL injury prevention programmes for young sports players: a scoping review.",
+      "vi": "Các yếu tố ảnh hưởng đến việc thực hiện và đính hôn của chương trình phòng ngừa chấn thương ACL chương trình cho các cầu thủ thể thao trẻ: một bài phê bình."
+    },
+    "doi:10.3390/jimaging12120645": {
+      "en": "A Late-Fusion Framework for the Longitudinal Detection of Spinal Cord MS Lesions from Heterogeneous Combinations of MRI Sequences.",
+      "vi": "Một khung phát hiện gần đây của Spinal Corssions từ bộ kết hợp cộng sinh của chuỗi MRI."
     }
   }
 }
