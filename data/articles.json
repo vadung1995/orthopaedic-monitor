@@ -22,6 +22,48 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.jse.2026.12.028",
+    "title": "Preoperative Factors Associated with Poor Functional Outcomes After Arthroscopic Rotator Cuff Repair: Midterm Outcomes with Follow-up to 6 years.",
+    "journal": "Journal of Shoulder and Elbow Surgery",
+    "journal_list": "A",
+    "authors": "Sim K, Kejriwal R.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.jse.2026.12.028",
+    "pmid": "43240740",
+    "url": "https://doi.org/10.1016/j.jse.2026.12.028",
+    "abstract": "Background Arthroscopic rotator cuff repair (ARCR) consistently provides substantial improvement in shoulder function despite reported retear rates up to 40%. Structural healing after repair does not consistently correlate with patient-reported functional recovery, limiting the utility of imaging-defined success alone. Existing prognostic tools used to guide adjunct procedure decision making primarily estimate structural healing and do not reliably predict functional outcomes. This study aimed to identify preoperative factors associated with poor functional outcomes after ARCR. Methods This retrospective analysis of prospectively collected data included 126 patients undergoing ARCR between 2019 and 2023 for repairable posterosuperior tears with available preoperative MRI. The primary outcome was terminal American Shoulder and Elbow Surgeons (ASES) score, with poor functional outcome defined as ASES Results Of 126 patients, 116 had terminal ASES scores at mean follow-up of 39 months (range 24-73 months). Twenty-two (19.0%) patients had terminal ASES 28mm demonstrated limited discrimination (AUC 0.602). Symptomatic retears and reoperations occurred in 12 (9.5%) and 9 patients (7.1%) respectively. Conclusion Lower preoperative ASES score and greater tendon retraction were associated with poor functional outcome after ARCR. Preoperative ASES demonstrated the most consistent association across outcome definitions, whereas association with sex was less robust. These findings are exploratory and do not establish individual prognostic utility. Level of evidence Level III, Retrospective Cohort Comparison, Prognosis Study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.joca.2026.12.013",
+    "title": "Potholes in the pool: CHECK and the Osteoarthritis Initiative record tibial and femoral osteophytes differently despite a shared atlas.",
+    "journal": "Osteoarthritis and Cartilage",
+    "journal_list": "A",
+    "authors": "Sourougeon Y, Rahamimov O, Greenstein N, Balziano S, Ben-Zoor I, Prat D, Friedlander A, Thein R.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.joca.2026.12.013",
+    "pmid": "43240660",
+    "url": "https://doi.org/10.1016/j.joca.2026.12.013",
+    "abstract": "Objective We assessed whether margin-level radiographic osteophyte grades are equivalent in CHECK (Cohort Hip & Cohort Knee) and the Osteoarthritis Initiative (OAI), two cohorts graded using the same atlas and often pooled. Design For each compartment, the tibial:femoral ratio is the prevalence of a tibial-margin osteophyte divided by that of a femoral-margin osteophyte. Cohorts were compared with the ratio of these ratios (RoR), CHECK over OAI. We then examined whether differences could be explained by disease stage, eligibility for osteophyte grading, reader variation, or acquisition geometry. We re-read the baseline films of 100 randomly sampled participants per cohort, blinded to cohort. In an exploratory analysis, we estimated the order in which six features first became abnormal. Results We analysed 1,896 CHECK knees from 962 participants and 5,723 OAI knees from 2,950 participants, one record per knee with observed baseline osteophyte grades. The RoR was 4.45 (95% CI 3.64-5.71) medially and 4.19 (3.54-5.08) laterally. In knees at Kellgren-Lawrence grade 0-1 at baseline, with the OAI's eligibility rule for osteophyte grading reconstructed through 96 months in both cohorts, the RoR was 1.28 (0.85-2.03) medially and 3.46 (2.46-4.99) laterally. At baseline, the between-reading ratio of the OAI test-retest readings was 0.98 (95% CI 0.83-1.12) medially and 0.94 (0.76-1.18) laterally. Moving beam angle or intermargin distance from its 5th to its 95th percentile changed the OAI's tibial:femoral ratio by 0.82- to 1.04-fold. In our re-read, the RoR was 1.09 (0.60-2.26) medially and 0.49 (0.29-0.77) laterally, compared with 4.69 (2.83-10.75) and 4.22 (2.49-8.33) from each cohort's readers in the same compartments. The log Bayes factor for different orders in the two cohorts was 2.02. Conclusions CHECK and the OAI recorded tibial and femoral osteophytes differently despite a shared atlas. The lateral difference remained across stage and eligibility restrictions, whereas the medial difference was smaller in knees at Kellgren-Lawrence grade 0-1. In our re-read, the medial difference attenuated, and the lateral difference reversed. Which cohort's grades are correct remains undetermined. Margin-level equivalence should be checked directly before such grades are pooled.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1111/os.70503",
     "title": "Multi-Point Fixation Using a Long-Screw Customized Acetabular Cup for Paprosky Type III Acetabular Defects in Revision Total Hip Arthroplasty.",
     "journal": "Orthopaedic Surgery",
@@ -43,6 +85,70 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.acra.2026.12.001",
+    "title": "Improved Automated Detection of Knee Menisci and Ligamentous Injuries on MRI Using Privileged Anatomical Information.",
+    "journal": "Academic Radiology",
+    "journal_list": "B",
+    "authors": "Riahi F, Shahrezaee M, N Asl A, Hassanzadeh M, Kargar J, K Mobin H, Gerami R.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.acra.2026.12.001",
+    "pmid": "43241147",
+    "url": "https://doi.org/10.1016/j.acra.2026.12.001",
+    "abstract": "Rationale and objectives Most knee magnetic resonance imaging (MRI) classifiers learn from examination-level labels alone. We evaluated whether anatomical masks used only during training improve knee MRI classification, which components contribute, and how training variability and endpoint definitions affect interpretation. Materials and methods Five-fold patient-disjoint analyses of prospectively enrolled patients compared anterior cruciate ligament (ACL), posterior cruciate ligament (PCL), and meniscal classifiers against expert MRI labels. A seven-arm ablation, three paired training seeds, meniscal reference-class analyses, and frozen external ensembles assessed discrimination using area under the receiver operating characteristic curve (AUROC). Results Original AUROC differences with versus without supervision were 0.109 (95% confidence interval, 0.077-0.144) for ACL, 0.021 (-0.001-0.042) for PCL, 0.163 (0.114-0.215) medially, and 0.071 (0.038-0.107) laterally. The full framework showed no demonstrated advantage over spatial-only or fixed-weight supervision. Three-seed gains ranged from 0.034 to 0.143 for ACL and 0.064 to 0.092 medially. Including signal-only cases as nontear controls reduced original supervised tear-detection AUROC to 0.828 medially and 0.779 laterally. The original KneeMRI ACL difference was 0.090 (0.065-0.116). RSNA provided limited, partly report-labeled meniscal evidence; PCL remained externally untested. External probabilities were miscalibrated. Conclusion Anatomical supervision improved agreement with expert MRI labels under the studied conditions; the full machinery added no demonstrated benefit. Effect sizes depended on training seed and endpoint. Independent validation, local recalibration, and reader studies remain necessary.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.bone.2026.118222",
+    "title": "Health-related quality of life, utility, and related measures among adults with hypophosphatasia: A systematic literature review.",
+    "journal": "BONE",
+    "journal_list": "A",
+    "authors": "Nagase FI, Cheung A, McMullen S, Walker S, Friesen M, Dahir KM, Rush ET, Maru B.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.bone.2026.118222",
+    "pmid": "43240780",
+    "url": "https://doi.org/10.1016/j.bone.2026.118222",
+    "abstract": "Background Hypophosphatasia (HPP) is characterized by deficient bone and dental mineralization and highly variable extra-skeletal presentation. This study summarized health-related quality of life (HRQoL) impacts and utilities among adults with HPP. Methods A systematic review following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines was conducted in Medline, Embase, and Northern Light databases to identify studies reporting HRQoL and utilities in adults with HPP between 2010 and 2025. Data from eligible studies were summarized according to types of HRQoL impacts. Results Of 1580 records screened, 29 studies met inclusion criteria. Standardized measures assessed general HRQoL, most commonly 36- or 12-Item Short-form Survey (SF-36/-12; n = 9 studies), Brief Pain Inventory (BPI; n = 5), and Health Assessment Questionnaire-Disability Index (HAQ-DI; n = 5). Ranges in SF-36/12 Physical and Mental Component Summary scores were 25.2-36.6 and 41.2-51.3, respectively, indicating poorer HRQoL, especially physical, than the general population. HAQ-DI scores were 0.2-0.7, indicating greater disability than the general population. Pain was reported in 18 studies; bone (n = 4), muscle (n = 2), and joint (n = 1) pain were common. Three studies assessed health-state utilities, with values as low as -0.01 in the most severe adult health state, indicating a substantial HRQoL decrement. Conclusions Evidence suggests adults with HPP experience substantial impacts in physical functioning, pain, and disability although studies varied by design and sample size. Lack of validated instruments for HPP may also impact findings. These findings highlight the need for measures that consider the full range of disease burden in HPP beyond skeletal symptoms, and interventions that deliver sustained improvements.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.knee.2026.104730",
+    "title": "Clinical outcomes after combined anterior cruciate and medial collateral ligament reconstruction using quadriceps tendon and semitendinosus autografts: A retrospective case series with minimum 2-year follow up.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Civinini A, Pettinari F, Muro AD, Civinini R, Matassi F.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.knee.2026.104730",
+    "pmid": "43240441",
+    "url": "https://doi.org/10.1016/j.knee.2026.104730",
+    "abstract": "Background Combined anterior cruciate ligament (ACL) and medial collateral ligament (MCL) injuries remain challenging, and the optimal graft strategy for simultaneous reconstruction continues to be debated. The purpose of this study was to evaluate clinical and stability outcomes after simultaneous ACL and MCL reconstruction using a quadriceps tendon autograft for the ACL and an ipsilateral semitendinosus autograft for the MCL. Methods Prospectively collected data from 49 consecutive patients (29 males, 20 females; mean age 36.8 years) undergoing simultaneous ACL-MCL reconstruction were retrospectively analyzed. Outcomes included the International Knee Documentation Committee (IKDC) subjective score, Lysholm score, Tegner activity level, range of motion, KT-2000 arthrometer assessment, and valgus stress radiographs. Mean follow up was 42 months. Results Mean medial knee opening decreased from 8.2 ± 1.1 mm to 0.74 ± 0.92 mm, and mean KT-2000 side-to-side difference from 8.4 ± 1.6 mm to 0.7 ± 0.9 mm (both P 0.05). No graft rupture or revision surgery occurred. Conclusion In this case series, combined ACL-MCL reconstruction using quadriceps tendon and semitendinosus autografts was associated with significant improvements in anterior, valgus, and anteromedial rotatory stability, with favorable functional outcomes at a mean follow up of 42 months.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1371/journal.pone.0363864",
     "title": "The direct cost of hospital harm in individuals with hip fracture: A cost-of-illness cohort study using administrative health data.",
     "journal": "PLOS ONE",
@@ -53,8 +159,9 @@
     "pmid": "43231695",
     "url": "https://doi.org/10.1371/journal.pone.0363864",
     "abstract": "Background In Canada, hip fractures are a growing health system concern and economic burden. Although the direct costs of initial hip fracture care are well documented, the incremental financial impact of hospital harm during hip fracture treatment and recovery is largely unknown. Methods We conducted a cost-of-illness study of \"hospital harm\" in individuals hospitalized post-hip fracture in Ontario, Canada from April 1, 2008 to March 31, 2022. Hospital harm is a potentially preventable, unintended occurrence of harm experienced during hospitalization. This study used health administrative databases to assess direct costs for hospital, continuing care, physician, medication, and other health services in 2021 Canadian dollars for the index hospitalization, and the post-acute period (1-year after hospital discharge). Generalized linear models were used to assess the association between hospital harm and costs. Results A total of 137,780 individuals were included in the study, with 19.0% experiencing hospital harm. Across the study period, the total incremental cost associated with harm was $610,637,409. Total costs for individuals with harm were 31% greater compared to those without harm (adjusted cost ratio (ACR): 1.31, CI: 1.30-1.32), with 59% greater acute care costs (ACR: 1.59, CI: 1.58-1.60) and 14% greater post-acute care costs (ACR: 1.14, CI: 1.13-1.16). All cost categories, except for medication costs, were significantly higher for those who experienced harm compared to those that did not experience harm. Conclusion Hospital harm in individuals with hip fracture is associated with substantial additional health system costs during both acute and post-acute periods, underscoring the value of harm prevention strategies within inpatient settings.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -172,6 +279,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.knee.2026.104724",
+    "title": "Normative values of anterior laxity and internal-external rotational knee joint laxity in healthy young adults.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Jelen M, Weber D, Kejžar N, Vauhnik R.",
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.knee.2026.104724",
+    "pmid": "43240443",
+    "url": "https://doi.org/10.1016/j.knee.2026.104724",
+    "abstract": "Background DYNEELAX® reference values for knee laxity are lacking. This study estimated reference intervals and within-examiner repeatability in healthy young adults. Methods In this cross-sectional study, 112 healthy adults (56 women, 56 men; aged 19-29 years) underwent testing of one randomly selected knee. One examiner performed two consecutive measurements. Anterior laxity was measured at 134, 150, and 200 N; internal and external rotation at 3 and 5 N·m. Reference intervals were calculated from the two-measurement mean using log-transformed data. Repeatability was assessed using intraclass correlation coefficients (ICC), standard error of measurement (SEM), minimal detectable change (MDC), and Bland-Altman limits of agreement. Results The 95 % reference intervals for anterior laxity were 1.58-4.79 mm (134 N), 1.84-5.07 mm (150 N), and 2.97-6.35 mm (200 N). For internal rotation, intervals were 1.24-13.24° (3 N·m) and 3.08-18.93° (5 N·m); for external rotation, 2.21-18.86° and 3.85-27.00°, respectively. Single-measurement ICCs were 0.877-0.958; two-measurement mean ICCs were 0.935-0.978. SEMs were 0.25-0.31 mm for anterior and 0.83-1.06° for rotational laxity; MDCs were 0.70-0.86 mm and 2.31-2.93°, respectively. The upper 95 % limit of agreement for external rotation at 5 N·m was 3.26°, the only value exceeding the MCID. Conclusions These estimates are specific to healthy adults aged 19-29 years tested by one examiner under standardised conditions; they do not establish inter-examiner reliability or values for other populations or protocols. They may support the interpretation of DYNEELAX® measurements in similarly aged healthy adults.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1177/19417381261512581",
     "title": "Mindfulness in Orthopaedic Surgery and the Emerging Role of AI-Delivered Interventions.",
     "journal": "Sports Health",
@@ -254,6 +382,27 @@
       "Journal Article"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.knee.2026.104728",
+    "title": "Distal superficial medial collateral ligament avulsions are rarely isolated lesions: Injury patterns and radiological features of this underestimated lesion.",
+    "journal": "The Knee",
+    "journal_list": "A",
+    "authors": "Adravanti FM, Bini L, Lucidi GA, Mok YR, Zaffagnini S, Grassi A.",
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.knee.2026.104728",
+    "pmid": "43240442",
+    "url": "https://doi.org/10.1016/j.knee.2026.104728",
+    "abstract": "Background Tibial avulsions of the superficial medial collateral ligament (sMCL) represent an underreported injury, frequently associated with high-energy trauma and concomitant knee lesions. When the pes anserinus tendons interpose between the torn ligament ends, a 'Stener-like' lesion occurs, which may prevent healing and lead to persistent valgus instability. This study aimed to analyze the associated lesions, injury patterns, and radiological features of distal sMCL avulsions in a single-center cohort. Methods In this retrospective study, the surgical records of a tertiary orthopedic center were reviewed to identify patients who underwent tibial reinsertion of the sMCL between January 2021 and December 2025. Demographics, injury mechanism, concomitant lesions and magnetic resonance imaging (MRI) pattern according to the Taketomi classification were recorded. Results Thirty-three patients (mean age 22.3 ± 11.4 years) were included. Excluding meniscal tears, concomitant injuries were present in 31 patients (93.9%), including anterior cruciate ligament (ACL) rupture in 27 (81.8%). On MRI (n = 30), nine lesions were classified as Taketomi type I, 20 as type II, and one as type III; two lesions classified as type I on MRI were found to be type II intraoperatively. Twenty-five patients (75.8%) underwent surgery within 1 month from injury, while eight (24.2%) underwent surgery after conservative treatment for persistent valgus instability. Conclusions Distal sMCL avulsions are rarely isolated injuries. In this surgical series, they were mostly associated with ACL rupture and frequently presented as Stener-like lesions, which may be underestimated on MRI. Comparative studies with clinical outcomes are needed to define surgical indications.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -662,8 +811,9 @@
     "pmid": "43236089",
     "url": "https://doi.org/10.1136/bmjsem-2026-003609",
     "abstract": "During on-field rehabilitation (OFR) and return to sport (RTS) after anterior cruciate ligament (ACL) injury, athletes are progressively reintegrated into sport-specific training and coaches become more involved in supporting participation. In community sport settings, where access to medical support may be limited, little is known about how coaches experience and manage this role. Understanding coaches' perspectives may help identify barriers and support needs influencing RTS practices in community sports. This qualitative study aimed to explore team-based ball sport coaches' experiences, thoughts and behaviours related to supporting athletes during OFR and RTS following ACL injury. Five online focus group discussions were conducted with 26 coaches from football, floorball, handball and basketball. Data were analysed using conventional content analysis. The analysis resulted in three main categories: experiencing responsibility and uncertainty in decisions during RTS, practical and relational coaching strategies in RTS, and structural and organisational conditions shaping RTS coaching. Coaches described being positioned between rehabilitation and sport, where responsibility for decisions related to training progression, load management and match participation shifted to them as involvement with clinician-led rehabilitation decreased. This was associated with uncertainty and perceived lack of competence, particularly in the absence of guidance or support. To manage this responsibility and uncertainty, coaches applied experience-based strategies, including gradual on-field progression, cautious match reintegration and ongoing dialogue with athletes to maintain motivation and belonging. These approaches were shaped by structural conditions such as access to physiotherapy support, organisational resources and communication between healthcare-based and sport-based support. Limited support increased reliance on individual judgement and contributed to variability in RTS practices. These findings highlight the challenges coaches face when supporting athletes during OFR and RTS after ACL injury and underscore the need for structured support, clear communication and closer integration between clinician-led rehabilitation and the sport environment in community sport settings.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -1415,6 +1565,27 @@
     "pmid": "43216678",
     "url": "https://doi.org/10.1016/j.jse.2026.12.022",
     "abstract": "Background Recent literature demonstrates that the medial ulnar collateral ligament (UCL) can create a partial avulsion fracture of the medial epicondyle. The radiographic outcomes of the proximal UCL avulsion fracture remain unclear. The purpose of this study is to describe the radiographic outcomes of proximal UCL avulsion fractures managed nonoperatively. Methods Patient records over a 10-year period (2012 to 2022) from a single institution were retrospectively reviewed. Current procedural terminology (CPT) and international classification of diseases (ICD) 9 & 10 codes were used to identify patients with an acute proximal UCL avulsion fracture. Data collected included demographics, mechanisms of injury, associated injuries, initial displacement on injury radiographs, immobilization time, length of follow-up, and union status at final follow-up. Results Twenty-six patients (89% male, 11% female) with a proximal UCL avulsion fracture of the medial epicondyle and a mean age of 11.8 years (±1.6) met the inclusion criteria. Baseball pitching was the most common injury mechanism (73%). Twenty-one patients (81%) had evidence of complete or near-complete union at the time of final radiographs. In the union/uniting group, the mean initial displacement was 1.69 mm (±0.73, range 0.5 - 3.1), while the nonunion group had mean initial displacement of 4.24 mm (±0.78, range 3.6 - 5.4) (p Conclusion Radiographic nonunion of proximal UCL avulsion fractures occurred with displacement > 3.5 mm. Further studies are required to correlate clinical outcomes with union status. Level of evidence Level IV, Case Series, Treatment Study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.ejrad.2026.113395",
+    "title": "Prevalence of normal variants of the labrum in clinical shoulder MRI of children, adolescents and young adults.",
+    "journal": "European Journal of Radiology",
+    "journal_list": "B",
+    "authors": "Schinnerl C, Heimer J, Falkowski AL, Guggenberger R, Marth T, Sutter R, Fischer TS.",
+    "published_date": "2026-12-19",
+    "doi": "10.1016/j.ejrad.2026.113395",
+    "pmid": "43240242",
+    "url": "https://doi.org/10.1016/j.ejrad.2026.113395",
+    "abstract": "Purpose To evaluate the prevalence and age-related distribution of normal variants of the anterosuperior glenoid labrum in children, adolescents, and young adults using shoulder MRI and to clarify whether these entities represent congenital variants or developmental/posttraumatic findings. Materials and methods In this retrospective multicenter study, shoulder MRI examinations of patients aged 3.7-27 years, between the years 2019 and 2024 were reviewed. Two musculoskeletal radiologists independently assessed the presence of a sublabral recess, sublabral foramen, a proposed fusion variant and the Buford complex. Cases with anterosuperior labral pathology, prior surgery, or severe artifacts were excluded. Logistic regression models were used to evaluate age-related associations, with additional analyses adjusting for MR arthrography status and study site. Results A total of 330 patients were included (median age, 20.4 years; 62.7% male). No anatomical variant was identified in 205/330 patients (62.1%). A sublabral recess was observed in 40/330 (12.1%), a sublabral foramen in 41/330 (12.4%), a Buford complex in 17/330 (5.2%), and a fusion variant in 27/330 (8.2%). The sublabral recess demonstrated a significant non-linear association with age (p = 0.012), whereas the fusion variant demonstrated a significant inverse association with age (OR per year 0.89, p = 0.004). Both associations remained statistically significant after adjustment for MR arthrography status and study site (p = 0.030 and p Conclusion The sublabral recess and fusion variant demonstrated significant age-related associations, even after adjustment for MR arthrography status and study site. The higher prevalence of the fusion variant in younger patients suggests a potential developmental origin. No statistically significant age-related associations were identified for the sublabral foramen or Buford complex.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -2419,8 +2590,9 @@
     "pmid": "43236122",
     "url": "https://doi.org/10.1136/bmjsem-2026-003277",
     "abstract": "Objectives To synthesise factors influencing implementation and sustained engagement of ACL injury prevention programmes (IPPs) in grassroots youth sports, using behavioural science frameworks to inform future implementation strategies. Design Scoping review. Data sources Embase, MEDLINE, CINAHL, Scopus, Web of Science and SportDISCUS databases were searched. Grey literature was hand-searched. Eligibility criteria for selecting studies Peer-reviewed studies involving participants aged 10-25 years or relevant stakeholders (eg, coaches, teachers) reporting on factors affecting implementation and engagement of ACL IPPs. Results 14 studies (n=14) capturing the perspective of coaches (n=10), teachers (n=1), players (n=5) and national sport representatives (n=2) for grassroots sports settings in six countries were included. Reported implementation of ACL IPPs largely varied (7.5-58%). Mapping determinants to the Capability, Opportunity, Motivation-Behaviour (COM-B) and Theoretical Domains Framework (TDF) indicated that psychological capability (eg, knowledge, confidence, delivery skills) and reflective motivation (eg, perceived value, role responsibility) were the most prominent modifiable factors affecting implementation. Opportunity-related factors including time constraints, leadership endorsement and integration within existing warm-up routines, also shaped implementation. Factors differed across setting and age group of sports players, suggesting implementation strategies may require tailoring across grassroots youth sport contexts. Conclusion This scoping review synthesises multiple stakeholder perspectives and experiences on factors affecting implementation of ACL IPPs in youth grassroots sports, framed using the COM-B and TDF which may support the development of future, behaviourally informed implementation strategies.",
-    "open_access": false,
+    "open_access": true,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "review",
@@ -3187,7 +3359,7 @@
   },
   {
     "id": "doi:10.1016/j.joca.2026.12.003",
-    "title": "Synovial TRAP5b as a biomarker of bone-driven pain independent of interleukin-6 and matrix metalloproteinase-3 in knee osteoarthritis: a single-center cross-sectional study.",
+    "title": "Synovial TRAP5b as a biomarker of bone-driven pain independent of interleukin-6 and matrix metalloproteinase-3 in knee osteoarthritis: A single-center cross-sectional study.",
     "journal": "Osteoarthritis and Cartilage",
     "journal_list": "A",
     "authors": "Aso K, Sugimura N, Wada H, Deguchi S, Ikeuchi M.",
@@ -5465,7 +5637,7 @@
     "doi": "10.1016/j.joca.2026.12.001",
     "pmid": "43166821",
     "url": "https://doi.org/10.1016/j.joca.2026.12.001",
-    "abstract": "Objective To determine whether clinically significant weight loss (≥5% of body weight) is associated with slower 2-year knee cartilage structural deterioration, using the Cartilage Thickness Score (CTh-Score). Method A retrospective propensity-score-matched cohort study was conducted using Osteoarthritis Initiative study data. Weight loss was defined as ≥5%; stable weight as Results A total of 643 wtloss participants were matched to 1286 stable-weight controls; all absolute standardized mean differences were Conclusions Clinically significant weight loss was associated with slower knee cartilage structural progression over 2 years when assessed using the CTh-Score, whereas no clear association was observed with conventional structural measures. These findings suggest that weight management is associated with more favorable cartilage structural outcomes and highlight the CTh-Score as a sensitive endpoint for detecting structural change.",
+    "abstract": "Objective To determine whether clinically significant weight loss (≥5% of body weight) is associated with slower 2-year knee cartilage structural deterioration, using the Cartilage Thickness Score (CTh-Score). Method A retrospective propensity-score-matched cohort study was conducted using Osteoarthritis Initiative study data. Weight loss was defined as ≥5%; stable weight as Results A total of 643 weight-loss participants were matched to 1286 stable-weight controls; all absolute standardized mean differences were Conclusions Clinically significant weight loss was associated with slower knee cartilage structural progression over 2 years when assessed using the CTh-Score, whereas no clear association was observed with conventional structural measures. These findings suggest that weight management is associated with more favorable cartilage structural outcomes and highlight the CTh-Score as a sensitive endpoint for detecting structural change.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
