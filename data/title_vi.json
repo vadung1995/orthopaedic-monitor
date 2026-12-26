@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-25T19:22:30+00:00",
+  "updated_at_utc": "2026-12-26T07:23:27+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6039,8 +6039,8 @@
       "vi": "Tổng cộng Ankle Artroplasty (ATA) trong chứng bệnh thiếu máu mạch của sông Giô - đanh: Một cuộc kiểm tra hệ thống của báo cáo kết quả và giới hạn của bằng chứng hiện tại."
     },
     "doi:10.1016/j.joca.2026.12.003": {
-      "en": "Synovial TRAP5b as a biomarker of bone-driven pain independent of interleukin-6 and matrix metalloproteinase-3 in knee osteoarthritis: a single-center cross-sectional study.",
-      "vi": "Synoval TPEP5b như là một dấu hiệu sinh học của cơn đau xương độc lập với interleukin-6 và ma trận metalloprotinase-3 trong viêm khớp đầu gối: một nghiên cứu cắt ngang trung tâm."
+      "en": "Synovial TRAP5b as a biomarker of bone-driven pain independent of interleukin-6 and matrix metalloproteinase-3 in knee osteoarthritis: A single-center cross-sectional study.",
+      "vi": "Synoval TPEP5b như là một dấu hiệu sinh học của cơn đau xương độc lập với interleukin-6 và ma trận metalloprotinase-3 trong viêm khớp xương đầu gối: một nghiên cứu trực tràng."
     },
     "doi:10.1007/s00402-026-06594-9": {
       "en": "Suture ruptures in hand extensor tendons: a retrospective analysis of incidence and risk factors.",
@@ -6789,6 +6789,38 @@
     "doi:10.3390/jimaging12120645": {
       "en": "A Late-Fusion Framework for the Longitudinal Detection of Spinal Cord MS Lesions from Heterogeneous Combinations of MRI Sequences.",
       "vi": "Một khung phát hiện gần đây của Spinal Corssions từ bộ kết hợp cộng sinh của chuỗi MRI."
+    },
+    "doi:10.1016/j.jse.2026.12.028": {
+      "en": "Preoperative Factors Associated with Poor Functional Outcomes After Arthroscopic Rotator Cuff Repair: Midterm Outcomes with Follow-up to 6 years.",
+      "vi": "Các yếu tố trước khi giải phẫu kết hợp với các kết quả hàm số nghèo sau khi Arthroscopic Cuff fix: Trung tâm xử lý kết quả với tăng lên 6 năm."
+    },
+    "doi:10.1016/j.joca.2026.12.013": {
+      "en": "Potholes in the pool: CHECK and the Osteoarthritis Initiative record tibial and femoral osteophytes differently despite a shared atlas.",
+      "vi": "Hang ổ trong hồ bơi: Kiểm tra và giám định viêm gan cực tím và hệ thống xương đùi khác nhau mặc dù có chung một loại thuốc an thần."
+    },
+    "doi:10.1016/j.acra.2026.12.001": {
+      "en": "Improved Automated Detection of Knee Menisci and Ligamentous Injuries on MRI Using Privileged Anatomical Information.",
+      "vi": "Phát hiện tự động bằng phát hiện đầu gối Menisci và Ligamentous Injuries trên MRI sử dụng thông tin phân tích đặc biệt."
+    },
+    "doi:10.1016/j.bone.2026.118222": {
+      "en": "Health-related quality of life, utility, and related measures among adults with hypophosphatasia: A systematic literature review.",
+      "vi": "Chất lượng sức khỏe liên quan đến cuộc sống, tiện ích, và các biện pháp liên quan giữa những người trưởng thành với chứng giảm cân: một bài phê bình văn học có hệ thống."
+    },
+    "doi:10.1016/j.knee.2026.104730": {
+      "en": "Clinical outcomes after combined anterior cruciate and medial collateral ligament reconstruction using quadriceps tendon and semitendinosus autografts: A retrospective case series with minimum 2-year follow up.",
+      "vi": "Kết quả y tế sau khi kết hợp các dây chằng nội thất và dây chuyền phụ trợ được tái tạo bằng cách sử dụng quadriceps gânon và semitendinosus tự động: một loạt các trường hợp hồi tưởng với tối thiểu 2 năm tiếp theo."
+    },
+    "doi:10.1016/j.knee.2026.104724": {
+      "en": "Normative values of anterior laxity and internal-external rotational knee joint laxity in healthy young adults.",
+      "vi": "Giá trị định hướng của sự lỏng lẻo nội bộ và sự co giãn đầu gối bên trong ở những người trẻ khỏe mạnh."
+    },
+    "doi:10.1016/j.knee.2026.104728": {
+      "en": "Distal superficial medial collateral ligament avulsions are rarely isolated lesions: Injury patterns and radiological features of this underestimated lesion.",
+      "vi": "Cơn co thắt da ngoài da hiếm khi là những tổn thương độc lập: các mẫu tổn thương và đặc điểm ngoại vi của tổn thương này."
+    },
+    "doi:10.1016/j.ejrad.2026.113395": {
+      "en": "Prevalence of normal variants of the labrum in clinical shoulder MRI of children, adolescents and young adults.",
+      "vi": "Các biến thể bình thường của phòng thí nghiệm trong chụp cộng hưởng từ vai của trẻ em, thanh thiếu niên và thanh thiếu niên."
     }
   }
 }
