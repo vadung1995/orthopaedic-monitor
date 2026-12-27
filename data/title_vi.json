@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-26T18:12:05+00:00",
+  "updated_at_utc": "2026-12-27T07:24:05+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6821,6 +6821,46 @@
     "doi:10.1016/j.ejrad.2026.113395": {
       "en": "Prevalence of normal variants of the labrum in clinical shoulder MRI of children, adolescents and young adults.",
       "vi": "Các biến thể bình thường của phòng thí nghiệm trong chụp cộng hưởng từ vai của trẻ em, thanh thiếu niên và thanh thiếu niên."
+    },
+    "doi:10.1016/j.jsurg.2026.104316": {
+      "en": "Learning Surgical Ergonomics: Education Strategies and a Proposed Longitudinal Framework for Residency: A Scoping Review.",
+      "vi": "Học ngành phẫu thuật Ergonomics: Giáo dục Strategies và một khung Proposudinal Proposudal làm việc cho phòng chống: Một bản tóm tắt."
+    },
+    "doi:10.1111/os.70493": {
+      "en": "Intraoperative Real-Time Dynamic Calibration Technique of Sacroiliac Screws: Rapid Acquisition of Standard Entry Position Images by Body Surface Markers Combined With CT Templates.",
+      "vi": "Hoạt động tích hợp thời gian-thời gian thực cân bằng công nghệ của các vít Sacroliac: định vị nhanh chóng các ảnh vị trí tiêu chuẩn của các mục tiêu bởi các biểu tượng bề mặt cơ thể được kết hợp với mẫu CT."
+    },
+    "doi:10.1111/os.70499": {
+      "en": "Guidewire-Guided Cannulated Screw Push-Out Technique for a Buried Broken Syndesmotic Screw.",
+      "vi": "Hệ thống dẫn đường có thể điều khiển máy đẩy ra Technique để tìm một cái vít âm dương bị gãy."
+    },
+    "doi:10.1111/os.70495": {
+      "en": "Graft-Free Fusion With 3D-Printed Porous Tantalum Cages: Prospective Preliminary Results Across Spinal Fusion Procedures.",
+      "vi": "Sự tham gia tự do với 3D in Tarous Tatatalum Cages: kết quả ban đầu triển vọng xuyên suốt Spinal Fusion Procedures."
+    },
+    "doi:10.1016/j.jsurg.2026.104307": {
+      "en": "Cross-application Into General Surgery Among Surgical Subspecialty Residency Applicants: A National Analysis.",
+      "vi": "Xâm nhập chéo vào phòng phẫu thuật tổng hợp giữa các phòng phẫu thuật thuộc bộ phận phục hồi chức năng: phân tích quốc gia."
+    },
+    "doi:10.1136/bcr-2025-271486": {
+      "en": "Cervical spinal cord infarction following cocaine-associated use: management strategies for improved outcomes.",
+      "vi": "Sự nhồi máu tủy sống theo cách sử dụng cocaine: chiến lược quản lý để cải thiện kết quả."
+    },
+    "doi:10.1016/j.ejrad.2026.113430": {
+      "en": "Incremental yield of distal forearm assessment at dual-energy X-ray absorptiometry (DXA): Densitometric reclassification in 11,215 patients.",
+      "vi": "Kết quả của việc tách rời cánh tay ở phòng thí nghiệm tia X 2 năng lượng (DXA): phân loại lại trong 11,215 bệnh nhân."
+    },
+    "doi:10.1016/j.injury.2026.114022": {
+      "en": "Functional recovery potential in fit older adults with hip fracture: a nationwide registry-based cohort study.",
+      "vi": "Khả năng phục hồi chức năng trong phù hợp với những người lớn tuổi bị gãy xương hông: một nghiên cứu về quân đội quốc gia."
+    },
+    "doi:10.1016/j.ejrad.2026.113419": {
+      "en": "PF-MRI index: A novel semiquantitative MRI-based scoring system for characterizing MRI changes after superselective embolization in chronic plantar fasciitis.",
+      "vi": "Chỉ số PF-MRI: một hệ thống chụp cộng hưởng từ bán thống để ký hiệu thay đổi chụp cộng hưởng từ sau khi bị nghẽn mạch cực mạnh trong viêm phổi cơ bắp mãn tính."
+    },
+    "doi:10.1016/j.ejrad.2026.113434": {
+      "en": "Is study quality associated with the reported performance of MRI-based AI for bone tumors? A systematic review and meta-analysis.",
+      "vi": "Liệu chất lượng nghiên cứu có liên quan đến các báo cáo hoạt động của AI dựa trên MRI cho khối u xương? một bài phê bình có hệ thống và phân tích dị ứng."
     }
   }
 }
