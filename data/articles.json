@@ -1,5 +1,132 @@
 [
   {
+    "id": "doi:10.1016/j.jsurg.2026.104316",
+    "title": "Learning Surgical Ergonomics: Education Strategies and a Proposed Longitudinal Framework for Residency: A Scoping Review.",
+    "journal": "Journal of Surgical Education",
+    "journal_list": "B",
+    "authors": "Golamarzialasl R, Ramin S.",
+    "published_date": "2026-12-25",
+    "doi": "10.1016/j.jsurg.2026.104316",
+    "pmid": "43241697",
+    "url": "https://doi.org/10.1016/j.jsurg.2026.104316",
+    "abstract": "Objective Work-related musculoskeletal symptoms and ergonomic problems are common during surgical training, yet ergonomics remains inconsistently incorporated into residency education. This scoping review mapped the literature on surgical ergonomics education, training, assessment, prevention, and implementation; characterized educational and preventive strategies and their outcomes; and synthesized the evidence into a proposed longitudinal framework for residency training. Methods PubMed and Google Scholar were searched using complementary strategies. After screening, deduplication, and evidence auditing, 117 unique publications constituted the evidence map, with 28 publications examined in greater full-text depth. Because of substantial heterogeneity in study designs, interventions, and outcomes, findings were synthesized descriptively. Results Musculoskeletal symptoms were frequently reported during surgical training, whereas previous formal ergonomics education was limited. Educational interventions generally improved knowledge, awareness, or risk recognition. Simulation and structured practice, individualized feedback, physical preventive interventions, and environmental strategies demonstrated improvements in selected ergonomic-performance, physiologic, workload, or musculoskeletal outcomes. Objective technologies enabled quantification of posture, muscle activation, movement, and ergonomic exposure, although measurement itself did not establish ergonomic competence. Evidence for sustained behavioral change, transfer into clinical practice, and prevention of long-term work-related musculoskeletal disorders remained limited. Conclusions The literature supports treating ergonomics as a trainable component of surgical practice rather than solely as an occupational-health concern. The available evidence suggests a progression from foundational education to structured practice, objective assessment and individualized feedback, clinical integration, and longitudinal reinforcement. We therefore propose a five-stage longitudinal framework for residency training. The framework is an evidence-informed structure for prospective evaluation rather than a validated curriculum.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1111/os.70493",
+    "title": "Intraoperative Real-Time Dynamic Calibration Technique of Sacroiliac Screws: Rapid Acquisition of Standard Entry Position Images by Body Surface Markers Combined With CT Templates.",
+    "journal": "Orthopaedic Surgery",
+    "journal_list": "A",
+    "authors": "Xiong S, Kong W, Qiu Z, Chen H, Xiong L.",
+    "published_date": "2026-12-25",
+    "doi": "10.1111/os.70493",
+    "pmid": "43242109",
+    "url": "https://doi.org/10.1111/os.70493",
+    "abstract": "Objective Accurate visualization of the anterior sacral cortex is essential for safe percutaneous iliosacral screw placement. Differences between the anterior sacral tangent (AST) orientations of S1 and S2 may complicate acquisition and interpretation of segment-specific inlet views. To characterize S1 and S2 AST angles and describe a body-surface marker-CT template workflow for obtaining segment-specific intraoperative tangent views to assist iliosacral screw placement. Methods Lateral sacral radiographs from 500 adults were retrospectively reviewed. Three blinded orthopedic observers independently measured the S1 and S2 AST angles relative to the longitudinal body axis, and their measurements were averaged for analysis. The proposed workflow was illustrated using one clinical case. Intraoperative lateral fluoroscopy was used to identify the AST direction of each target segment, which was transferred to a body-surface reference for initial C-arm positioning. C-arm angulation was then adjusted by comparing the fluoroscopic anterior sacral contour with the patient-specific preoperative axial CT template. S1 and S2 tangent views were obtained separately to assess the anterior cortical boundary during guidewire and screw placement, alongside conventional outlet and lateral projections. Results The mean AST angle was 56.74° ± 8.99° for S1 (range: 27.40°-83.46°) and 50.38° ± 8.66° for S2 (range: 29.40°-73.76°), with a significant paired difference (t = 13.867; p Conclusion S1 and S2 AST angles showed a significant mean difference, supporting separate consideration of their anterior cortical orientations during fluoroscopic planning. The body-surface marker-CT template workflow provides a practical approach to segment-specific tangent-view acquisition, but its reproducibility and clinical effectiveness require further evaluation.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1111/os.70499",
+    "title": "Guidewire-Guided Cannulated Screw Push-Out Technique for a Buried Broken Syndesmotic Screw.",
+    "journal": "Orthopaedic Surgery",
+    "journal_list": "A",
+    "authors": "Kang JM, Jo JM, Goh TS.",
+    "published_date": "2026-12-25",
+    "doi": "10.1111/os.70499",
+    "pmid": "43242111",
+    "url": "https://doi.org/10.1111/os.70499",
+    "abstract": "Objective Removal of buried broken syndesmotic screws can be technically challenging, particularly when the retained fragment is located within the tibia. Conventional extraction may require circumferential trephination, additional bone removal, or specialized extraction devices. The aim of this study was to describe the surgical steps and technical feasibility of a guidewire-guided cannulated screw push-out technique for removing buried tibial intraosseous fragments of broken cannulated syndesmotic screws. Methods An 18-year-old patient underwent tricortical syndesmotic fixation using two 4.5-mm cannulated cancellous screws for a distal tibiofibular syndesmosis injury. Two syndesmotic screws subsequently broke within the tibial intraosseous portion. During revision surgery, a guidewire was passed through the screw lumen and advanced through the medial tibial cortex. After removal of the lateral fragment, a small medial cortical opening was created over the guidewire, and a long 4.5-mm cannulated screw was advanced from the fibular side along the original trajectory to push the retained fragment medially. Results Both buried screw fragments were successfully extruded through predrilled medial cortical openings and retrieved from the medial side. Circumferential trephination and specialized broken-screw extraction devices were not required. The guidewire maintained coaxial alignment between the pusher screw and the retained fragment throughout the procedure. Conclusion The guidewire-guided cannulated screw push-out technique provides a simple alternative for removal of intraosseous broken cannulated syndesmotic screws when the screw lumen remains patent. It uses standard cannulated screw instrumentation and may limit unnecessary bone removal while avoiding specialized extraction devices.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1111/os.70495",
+    "title": "Graft-Free Fusion With 3D-Printed Porous Tantalum Cages: Prospective Preliminary Results Across Spinal Fusion Procedures.",
+    "journal": "Orthopaedic Surgery",
+    "journal_list": "A",
+    "authors": "Zhou X, Wang B, Peng S, Feng X, Song Y, Liang H, Zhao K, Li S, Hua W, Wang K, Yang C.",
+    "published_date": "2026-12-25",
+    "doi": "10.1111/os.70495",
+    "pmid": "43242322",
+    "url": "https://doi.org/10.1111/os.70495",
+    "abstract": "Objective To evaluate the safety, efficacy, and radiological outcomes of an independently developed non-window-type 3D-printed porous tantalum cage (3D-pTa cage) in various spinal fusion procedures, including multiple cervical and lumbar interbody fusion techniques. Methods This prospective clinical trial enrolled 23 patients undergoing spinal fusion surgery. All patients received patient-specific 3D-pTa cages implantation. Functional outcomes (VAS, NDI, and ODI) and radiological parameters (disc space height, DSH) were assessed preoperatively and at 3, 6, and 12 months postoperatively. Implant positioning, subsidence, and fusion status were evaluated using plain radiography and CT. Results Significant improvements (a > 50% reduction) were observed in both VAS and ODI (or NDI) scores across cervical and lumbar cohorts, with sustained relief throughout the follow-up period. At the latest follow-up, the average VAS of the lumbar spine group reduced from 5.8 ± 0.9 pre-operatively to 2.7 ± 1.0, while the ODI decreased from 50.4 ± 7.6 to 19.7 ± 5.8. DSH remained stable postoperatively, with no significant cage subsidence observed. No implant migration, pseudarthrosis, or any other failure was reported. Representative cases shown demonstrated successful fusion and symptom resolution across different surgical approaches. Conclusion The 3D-pTa cage demonstrated favorable biomechanical compatibility, osteointegrative capacity, and clinical safety across a spectrum of spinal fusion procedures. Its bone-inductive properties and anatomical conformity may reduce reliance on bone grafts and accelerate fusion, offering a promising alternative to traditional interbody devices.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jsurg.2026.104307",
+    "title": "Cross-application Into General Surgery Among Surgical Subspecialty Residency Applicants: A National Analysis.",
+    "journal": "Journal of Surgical Education",
+    "journal_list": "B",
+    "authors": "Ramrakhiani NS, Tao LA, Koss M, Kim EA.",
+    "published_date": "2026-12-25",
+    "doi": "10.1016/j.jsurg.2026.104307",
+    "pmid": "43241694",
+    "url": "https://doi.org/10.1016/j.jsurg.2026.104307",
+    "abstract": "Objective To quantify cross-application rates into categorical and preliminary general surgery among applicants to surgical subspecialty residencies and characterize differences across specialties and applicant groups. Design Retrospective cross-sectional analysis using publicly available Electronic Residency Application Service (ERAS®) Statistics Reports from the Association of American Medical Colleges (AAMC). Data were evaluated for the 2022 to 2026 application cycles. Applicants were grouped by academic background: U.S. MD seniors/graduates (MD), DO seniors/graduates (DO), and international medical graduates (IMGs). Setting National ERAS data from the United States. Participants Applicants to integrated thoracic surgery, integrated vascular surgery, integrated plastic surgery, otolaryngology, neurosurgery, orthopedic surgery, and urology residency programs. Across the available application cycles, 21,746 applicant-cycle observations were evaluated, including 15,383 MD (70.7%), 2788 DO (12.8%), and 3575 IMG (16.4%) observations. Results Cross-application to categorical general surgery was common across all surgical subspecialties and applicant groups, with substantial variation by specialty. Preliminary general surgery demonstrated lower rates but similar patterns. Among MD applicants, integrated thoracic surgery and integrated vascular surgery demonstrated the highest categorical general surgery cross-application rates at 95.0% and 57.5%, respectively. Integrated plastic surgery MD applicants demonstrated an intermediate rate of 35.4%. Rates were lower among MD applicants to neurosurgery (9.9%), otolaryngology (9.1%), orthopedic surgery (7.9%), and urology (7.3%). Across nearly all specialties evaluated, DO and IMG applicants exhibited higher cross-application rates than their MD counterparts. Cross-application patterns were generally stable over the study period. Conclusions Cross-application to general surgery is common among applicants to competitive surgical subspecialties and varies substantially by specialty and applicant type. Applicants to integrated thoracic, vascular, and plastic surgery demonstrated the highest rates of cross-application to categorical general surgery, consistent with the availability of independent training pathways after general surgery in these fields. DO and IMG applicants demonstrated higher rates of cross-application than MD applicants. By quantifying these national patterns, our findings provide benchmarks for applicant advising and generate hypotheses regarding how training pathway structure and perceived match risk may shape application behavior.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1136/bcr-2025-271486",
+    "title": "Cervical spinal cord infarction following cocaine-associated use: management strategies for improved outcomes.",
+    "journal": "BMJ Case Reports",
+    "journal_list": "B",
+    "authors": "Murthy Y, Rodriguez-Villar S.",
+    "published_date": "2026-12-25",
+    "doi": "10.1136/bcr-2025-271486",
+    "pmid": "43241935",
+    "url": "https://doi.org/10.1136/bcr-2025-271486",
+    "abstract": "This report focuses on a clinical case of spinal cord infarction secondary to cocaine-induced vasospasm and discusses management strategies that optimise patient recovery in an intensive care setting. A male in his early 20s presented to the emergency department with progressive upper limb weakness, cervical spinal tenderness and respiratory distress 48 hours after polysubstance ingestion, including cocaine. Initial CT was unremarkable, but MRI revealed a pencil-shaped hyperintensity from C3 to C7, consistent with anterior spinal artery infarction. He required intubation for progressive respiratory failure and was managed with mean arterial pressure (MAP) augmentation, high-dose aspirin and lumbar drainage to reduce intraspinal pressure. Over 7 days, strict MAP control (>85 mmHg) was maintained. A tracheostomy was placed on day 3 for prolonged ventilatory support. By day 23, gradual neurological recovery was observed, including return of limited left-hand movement and improvement in bilateral lower limb power. At discharge (day 46), he had near-complete lower limb recovery and partial upper limb function restoration.Cocaine-induced vasospasm leading to anterior spinal cord infarction is an under-recognised but potentially devastating phenomenon. Management strategies that optimise spinal cord perfusion through targeted MAP augmentation, lumbar cerebrospinal fluid drainage and early neurorehabilitation appear to improve neurological outcomes. Further research is warranted to refine these protocols.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1080/02640414.2026.2782283",
     "title": "Structural and functional brain findings in chronic ankle instability: A systematic review.",
     "journal": "Journal of Sports Sciences",
@@ -85,6 +212,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.ejrad.2026.113430",
+    "title": "Incremental yield of distal forearm assessment at dual-energy X-ray absorptiometry (DXA): Densitometric reclassification in 11,215 patients.",
+    "journal": "European Journal of Radiology",
+    "journal_list": "B",
+    "authors": "Rizzo S, Mattiussi F, Camponovo C, D'Ecclesiis O, Pagnamenta A, Curti M, Rezzonico E, Grande FD.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.ejrad.2026.113430",
+    "pmid": "43241659",
+    "url": "https://doi.org/10.1016/j.ejrad.2026.113430",
+    "abstract": "Objectives To quantify the incremental densitometric yield of routine one-third radius measurement at dual-energy X-ray absorptiometry (DXA) over lumbar spine and femoral neck assessment, and to identify clinical factors associated with reduced bone mineral density. Materials and methods This retrospective single-center study included adults who underwent DXA of the lumbar spine, femoral neck and one-third radius between 2013 and 2024. Patients aged ≥ 50 years were classified using T-scores and those aged Results Among 9,923 patients aged ≥ 50 years, adding the forearm reclassified 1,461 (14.7%) into a more severe category: 370 (3.7%) from normal to low bone mass and 1,091 (11.0%) from osteopenia to osteoporosis (p Conclusion Routine one-third radius assessment reclassified about one in seven patients aged ≥ 50 years, mainly older women moving from osteopenia to osteoporosis, often close to diagnostic thresholds. Whether this translates into treatment modification or fracture reduction remains to be established.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.acra.2026.12.001",
     "title": "Improved Automated Detection of Knee Menisci and Ligamentous Injuries on MRI Using Privileged Anatomical Information.",
     "journal": "Academic Radiology",
@@ -122,6 +270,27 @@
       "Journal Article"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.injury.2026.114022",
+    "title": "Functional recovery potential in fit older adults with hip fracture: a nationwide registry-based cohort study.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Brunink EM, Achterberg WP, van Dam van Isselt EF, Hegeman JH, Willems HC, Dutch Hip Fracture Audit Group.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.injury.2026.114022",
+    "pmid": "43241637",
+    "url": "https://doi.org/10.1016/j.injury.2026.114022",
+    "abstract": "Aims Hip fractures are considered an injury of frail, multimorbid older adults, yet a considerable number of patients have no major comorbidities and were functionally independent before the fall. Recovery research has largely focused on the overall, frailer population, leaving it unclear whether fit older adults regain their independence. Methods Retrospective cohort study using national registry data from the Dutch Hip Fracture Audit (2016-2024). We included complete cases with a combined fulfilment of: age ≥ 60 years, community-dwelling without home care, pre-fracture Katz-ADL score 0-1 (fully or near-fully independent), Fracture Mobility Score (FMS) 1-2 (no mobility limitations or mobile outdoors with one aid), and ASA score I-II. Follow-up occurred at a single time point between 10 and 16 weeks. Insufficient functional recovery at follow-up was defined as no longer living at home and/or an increase of ≥ 2 points on the Katz-ADL scale and/or an increase of ≥ 2 points in FMS. Associated factors were identified with logistic regression. Results Of 10,345 patients, 85.6% lived at home without home care at follow-up; 84.1% of those Katz-ADL0 pre-fracture regained full independence; and 44.8% returned to FMS1. At follow-up, 3397 (32.8%) had insufficient functional recovery, associated with higher age, female sex, ASA II (vs I), dementia, higher Katz-ADL, lower FMS score, and per- or subtrochanteric fractures. After adjustment for these baseline characteristics, prolonged hospital stay and in-hospital complications were associated with insufficient recovery as well. Conclusion Even among the fittest older adults with hip fractures, one in three does not functionally recover sufficiently. This challenges the assumption that pre-fracture fitness guarantees good recovery and identifies factors that may inform targeted post-acute care strategies. Dedicated research is needed to determine whether recovery potential is genuinely limited or left unexploited by current care.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -279,6 +448,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.ejrad.2026.113419",
+    "title": "PF-MRI index: A novel semiquantitative MRI-based scoring system for characterizing MRI changes after superselective embolization in chronic plantar fasciitis.",
+    "journal": "European Journal of Radiology",
+    "journal_list": "B",
+    "authors": "Tonkaz M, Bekci T, Erkal D, Tonkaz G.",
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.ejrad.2026.113419",
+    "pmid": "43241660",
+    "url": "https://doi.org/10.1016/j.ejrad.2026.113419",
+    "abstract": "Purpose To evaluate longitudinal MRI changes in chronic plantar fasciitis using a novel semiquantitative magnetic resonance imaging-based plantar fasciitis severity index (PF-MRI Index) following superselective embolization and to assess its association with clinical outcomes. Materials and methods This retrospective single-center study included 25 patients with treatment-refractory chronic plantar fasciitis who underwent superselective embolization of the medial calcaneal artery (MCA) using imipenem/cilastatin, with baseline and 3-month follow-up MRI. The PF-MRI Index was used to assess intrafascial high-signal intensity (HSI), perifascial edema (PE), and calcaneal bone marrow edema (CBME) (0-2 points each; total score, 0-6). Plantar fascial thickness (PFT) was measured separately. Clinical outcomes were assessed using the visual analog scale (VAS) and Foot Function Index (FFI). Baseline-to-follow-up comparisons and reliability analyses were performed. Results VAS decreased from 7.88 ± 0.60 to 2.56 ± 0.87, and FFI decreased from 57.39 ± 3.69 to 20.28 ± 4.00 (both p Conclusion Significant clinical and MRI changes were observed at 3-month follow-up after superselective embolization in patients with chronic plantar fasciitis. The PF-MRI Index provides a reproducible framework for the structured semiquantitative assessment of longitudinal MRI changes after embolization.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.knee.2026.104724",
     "title": "Normative values of anterior laxity and internal-external rotational knee joint laxity in healthy young adults.",
     "journal": "The Knee",
@@ -313,6 +503,27 @@
     "open_access": false,
     "publication_types": [
       "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.ejrad.2026.113434",
+    "title": "Is study quality associated with the reported performance of MRI-based AI for bone tumors? A systematic review and meta-analysis.",
+    "journal": "European Journal of Radiology",
+    "journal_list": "B",
+    "authors": "Başal Ö, Karakas F, Aydin A, Simsek SA, Cuocolo R, Ozkan K.",
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.ejrad.2026.113434",
+    "pmid": "43241657",
+    "url": "https://doi.org/10.1016/j.ejrad.2026.113434",
+    "abstract": "Purpose To synthesize the diagnostic performance of MRI-based artificial intelligence (AI) models for bone tumors across clinical tasks and to examine whether risk of bias and validation strategy are associated with reported performance. Method PubMed/MEDLINE, Embase, Scopus, and Web of Science were searched to June 2026. Sensitivity and specificity were pooled with bivariate random-effects models when at least three comparable studies reported complete 2 × 2 data. Reported study-level AUCs were pooled within task categories with random-effects models, and univariable, adjusted, and within-task meta-regression examined task, validation type, QUADAS-2 risk of bias, and model family. Each study contributed one model, selected by a prespecified hierarchy. Results Thirty-eight studies (41 model arms) were included. For chondroid tumor grading (k = 3), pooled sensitivity and specificity were 0.81 (95% CI 0.66-0.90) and 0.89 (0.62-0.97); for benign-malignant classification (k = 3), they were 0.87 (0.73-0.94) and 0.86 (0.62-0.96). Pooled study-level AUC was 0.83 (0.64-0.93; k = 4) for chondroid grading, 0.87 (0.73-0.94; k = 6) for benign-malignant classification, and 0.88 (0.79-0.94; k = 6) for tumor-to-tumor differential diagnosis. Prediction intervals were wide (e.g., 0.45-0.98 for benign-malignant classification). Thirty-four of 38 studies (89%) were at high or unclear risk of bias. Reported AUCs did not differ significantly between studies at high risk of bias and other studies (0.92 vs 0.88; p = 0.46), with or without adjustment for task or validation type. Only 12 of 41 model arms (29%) were externally validated, and the four externally validated studies in the AUC analysis reported AUCs of 0.78-0.94. Conclusion MRI-based AI models show moderate-to-high discrimination for bone tumor classification. However, most studies were at high or unclear risk of bias, prediction intervals were wide, and external validation was scarce, so current estimates are likely optimistic. Reported performance was not clearly associated with risk of bias, but this between-study analysis had little power and cannot exclude such an effect. Prospective multicenter validation is required before clinical use.",
+    "open_access": false,
+    "publication_types": [
       "Journal Article"
     ],
     "paper_type": "review",
