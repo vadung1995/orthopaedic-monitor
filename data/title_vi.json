@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-27T18:30:52+00:00",
+  "updated_at_utc": "2026-12-28T08:19:53+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6861,6 +6861,54 @@
     "doi:10.1016/j.ejrad.2026.113434": {
       "en": "Is study quality associated with the reported performance of MRI-based AI for bone tumors? A systematic review and meta-analysis.",
       "vi": "Liệu chất lượng nghiên cứu có liên quan đến các báo cáo hoạt động của AI dựa trên MRI cho khối u xương? một bài phê bình có hệ thống và phân tích dị ứng."
+    },
+    "doi:10.1177/21925682261521387": {
+      "en": "Surgical Versus Non-surgical Management of Thoracolumbar Burst Fractures in Neurologically Intact Patients: Comparative Analysis Using MCID in AO Spine PROST.",
+      "vi": "Phòng phẫu thuật đối đầu với chương trình quản lý không phẫu thuật Thoracolumbar Burst Fracts trong khoa thần kinh bệnh nhân: phân tích đối chiếu sử dụng MCID trong AO Spine ProST."
+    },
+    "doi:10.1016/j.jse.2026.12.031": {
+      "en": "SHOULDER PROPRIOCEPTION AFTER ARTHROSCOPIC BANKART REPAIR VERSUS OPEN LATARJET PROCEDURE FOR ANTERIOR SHOULDER INSTABILITY: A RETROSPECTIVE COMPARATIVE COHORT STUDY.",
+      "vi": "Lẽ ra phải có bằng chứng sau khi kết thúc vụ bắt cócSCOPIC BANKART khai trương tòa nhà."
+    },
+    "doi:10.1016/j.bone.2026.118231": {
+      "en": "Risperidone aggravates mandibular bone loss with alterations in osteocyte clock signaling and IP3R1-associated calcium homeostasis in a schizophrenia-like model.",
+      "vi": "Xương của Risperidone bị tổn thương nghiêm trọng với sự thay đổi trong đồng hồ osete và IP3R1 có liên quan đến calcium trong một mô hình tâm thần phân liệt giống như bệnh tâm thần phân liệt."
+    },
+    "doi:10.1016/j.jse.2026.12.032": {
+      "en": "Projected Reductions in Medicare Expenditures from Total Shoulder Arthroplasty Migration to Ambulatory Surgery Centers: A Financial Modeling Analysis of the 2024 CMS Policy Change.",
+      "vi": "Dự án rút lui trong chương trình y tế Expenditures từ Tổng bộ sách Shoulder Artroplasy Di cư đến Trung tâm Giải phẫu Giải phẫu Giải phẫu Abubulotion: Một phân tích về tài chính về sự thay đổi chính sách 2024 CNS."
+    },
+    "doi:10.1016/j.bone.2026.118230": {
+      "en": "Pediatric reference values for uncarboxylated osteocalcin and sclerostin in healthy children and adolescents.",
+      "vi": "Các giá trị tham khảo khoa nhi cho việc không dùng chất osteocalcin và sclerostin trong trẻ em khỏe mạnh và thanh thiếu niên."
+    },
+    "doi:10.1016/j.jse.2026.12.029": {
+      "en": "Patients Younger than 50-years-old Undergoing Shoulder Arthroplasty: Complications, Reoperations, and Revisions.",
+      "vi": "Bệnh nhân Younger hơn 50 tuổi, Thiếu niên 15 tuổi, Vaier Artroplasy: sự hợp tác, tái hợp, và Revisions."
+    },
+    "doi:10.1016/j.jse.2026.12.030": {
+      "en": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing.",
+      "vi": "An toàn y tế và an toàn của Percitic Corticosteroid Inpers in Rotator Cuff fix: một phân tích gộp được thắt chặt bởi Inuping Timing."
+    },
+    "doi:10.1016/j.injury.2026.114043": {
+      "en": "Monocortical retrograde superior ramus/anterior column screws have a high rate of loosening in fragility fractures of the pelvis: a retrospective cohort study.",
+      "vi": "Các vít cột trước đơn sắc cao cấp / trước có tỷ lệ nới lỏng trong xương chậu vỡ ra rất nhiều: một nghiên cứu hồi tưởng của quân đội."
+    },
+    "doi:10.1016/j.injury.2026.114015": {
+      "en": "Orthoplastic service model implementation is associated with improved outcomes in microvascular extremity reconstruction.",
+      "vi": "Mô hình dịch vụ chỉnh hình được liên kết với kết quả cải thiện trong việc tái tạo vi mạch đầu tiên."
+    },
+    "doi:10.1016/j.injury.2026.114030": {
+      "en": "Three-dimensional CT-based quantification of remaining normal bone tissue is associated with fracture healing time after pathologic fracture of unicameral bone cysts.",
+      "vi": "Sự định lượng dựa trên chụp cắt lớp 3 chiều của mô xương bình thường liên quan đến thời gian chữa lành gãy xương sau khi gãy xương đơn bào."
+    },
+    "doi:10.1097/corr.0000000000004247": {
+      "en": "Enhanced Fixation Surfaces Have No Benefit on Acetabular Cup Survivorship in Primary THA: A Registry-based Comparative Study.",
+      "vi": "Những bề mặt sửa chữa tăng cường không có lợi ích gì cho việc sống sót trong trận cúp Acetabitic trong một cuộc nghiên cứu về sự so sánh dựa trên lịch sử."
+    },
+    "doi:10.1097/corr.0000000000004257": {
+      "en": "CORR Insights®: Do Upper-limb Shortening Procedures That Preserve Hand Function in Patients With Large Upper-limb Sarcomas Improve Functional and Patient-reported Outcomes Compared With Amputation?",
+      "vi": "Thực hiện các thủ tục giảm giá trên có bảo tồn Hàm Tay trong Bệnh nhân với Sarse trên cao cải thiện hàm và kết quả bệnh nhân so sánh với Aputation?"
     }
   }
 }
