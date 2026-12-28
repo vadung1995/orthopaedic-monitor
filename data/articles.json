@@ -1,5 +1,174 @@
 [
   {
+    "id": "doi:10.1177/21925682261521387",
+    "title": "Surgical Versus Non-surgical Management of Thoracolumbar Burst Fractures in Neurologically Intact Patients: Comparative Analysis Using MCID in AO Spine PROST.",
+    "journal": "Global Spine Journal",
+    "journal_list": "A",
+    "authors": "Sadiqi S, Dandurand C, Joaquim AF, Bransford RJ, Tee JW, Benneker LM, Spiegl U, Vaccaro AR, Oner FC.",
+    "published_date": "2026-12-26",
+    "doi": "10.1177/21925682261521387",
+    "pmid": "43242721",
+    "url": "https://doi.org/10.1177/21925682261521387",
+    "abstract": "Study DesignProspective observational multicenter cohort study.ObjectiveTo compare achievement of minimal clinically important difference (MCID) in AO Spine PROST (Patient Reported Outcome Spine Trauma) scores between surgically and non-surgically treated patients.MethodsThis study included neurologically intact adults (18-65 years) with acute AO Spine type A3 or A4 TL burst fractures (T10-L2). Participants completed the PROST at discharge and during follow-up at 6-weeks, 3-months, 6-months, 1-year, and 2-years. Cross-sectional analyses compared the proportion of patients reaching MCID at each time point, while time-to-event analyses assessed differences in time to MCID within one year (primary endpoint) and two years (secondary endpoint). Multivariable Cox regression models were adjusted for demographic and clinical covariates.ResultsNinety-four English- or Dutch-speaking patients were eligible for cross-sectional analyses. Of these, 87 patients (57.5% male; mean age 41.6 years) were included in time-to-event analyses. Within one year, 89.7% achieved a clinically meaningful improvement in PROST scores, with no significant difference between surgical and non-surgical groups (median time to MCID: 42.0 (95% CI: 40.0-67.0) vs. 49.0 (95% CI: 42.0-57.0) days, p =0.43). Multivariable Cox models confirmed no treatment-related differences (hazard ratio 1.24, 95% CI: 0.61-2.50). Similar findings were observed at two years.ConclusionsBoth surgical and non-surgical management resulted in comparable functional recovery trajectories in neurologically intact TL burst fracture patients. Findings should be interpreted in the context of the nonrandomized design and the restriction to English- and Dutch-speaking participants.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jse.2026.12.031",
+    "title": "SHOULDER PROPRIOCEPTION AFTER ARTHROSCOPIC BANKART REPAIR VERSUS OPEN LATARJET PROCEDURE FOR ANTERIOR SHOULDER INSTABILITY: A RETROSPECTIVE COMPARATIVE COHORT STUDY.",
+    "journal": "Journal of Shoulder and Elbow Surgery",
+    "journal_list": "A",
+    "authors": "Yavuz AD, Öz S, Şahin K, Bilsel K, Kapıcıoğlu M.",
+    "published_date": "2026-12-26",
+    "doi": "10.1016/j.jse.2026.12.031",
+    "pmid": "43243146",
+    "url": "https://doi.org/10.1016/j.jse.2026.12.031",
+    "abstract": "Hypothesis and/or background Joint proprioception is a key dynamic component of shoulder stability. Theoretically, restoring native anatomy is critical for normal sensorimotor function. However, comparative data evaluating postoperative proprioception after the non-anatomical open Latarjet procedure versus arthroscopic Bankart repair are limited. This study comparatively evaluated postoperative proprioception and clinical outcomes between arthroscopic Bankart repair (Group I) and open Latarjet procedure (Group II) for anterior shoulder instability. We hypothesized that Group I (anatomy-preserving) would yield superior proprioceptive recovery compared with Group II (anatomy-altering). Methods This retrospective cohort study evaluated 52 patients (27 in Group I, 25 in Group II) treated between 2015 and 2023 with planned minimum follow-up of 12 months. Joint position sense was assessed using the laser-pointer-assisted Active Relocation Test (ART). Horizontal (X) and vertical (Y) target deviation error distances (cm) of operated and healthy contralateral shoulders were measured. Secondary outcomes included range of motion (ROM), apprehension, Visual Analog Scale (VAS), Subjective Shoulder Value (SSV), Constant, Rowe, and Western Ontario Shoulder Instability Index (WOSI) scores. Results The preoperative number of dislocations was significantly higher in group II (10.9±7.04 vs. 5.78±6.38) (P = .0006). In the postoperative ART proprioception error measurements, no statistically significant difference was detected between the groups (P = .627 for horizontal, P = .594 for vertical) and within the groups (operated vs. contralateral shoulder) (P > .05). No significant difference was found between the two groups regarding ROM values and functional scores (VAS, Constant, SSV, Rowe, WOSI) (P > .05). However, the postoperative apprehension test was positive in 4 patients (without apparent re-dislocation episode) in group I, whereas it was not detected in any patient in group II (P = .045). Discussion and/or conclusion Contrary to our initial hypothesis, both procedures successfully regained shoulder proprioception and joint position sense comparable to the level of the contralateral shoulders, without significant difference between treatment groups, and with similar and highly successful clinical and functional outcomes. Given the retrospective design, baseline differences in instability severity, and the absence of established measurement error thresholds for ART, these findings suggest that, in appropriately selected patients, alteration of native anatomy through the Latarjet procedure does not appear to compromise proprioceptive recovery, and that surgical decision-making should primarily be guided by established clinical and osseous stability parameters rather than proprioceptive concerns.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.bone.2026.118231",
+    "title": "Risperidone aggravates mandibular bone loss with alterations in osteocyte clock signaling and IP3R1-associated calcium homeostasis in a schizophrenia-like model.",
+    "journal": "BONE",
+    "journal_list": "A",
+    "authors": "Lin X, Cui Y, Ma K, Chen W, Liu H, Li M.",
+    "published_date": "2026-12-26",
+    "doi": "10.1016/j.bone.2026.118231",
+    "pmid": "43243140",
+    "url": "https://doi.org/10.1016/j.bone.2026.118231",
+    "abstract": "Background Long-term risperidone (RIS) administration has been associated with reduced bone mass and increased fracture risk; however, its effects on jawbone homeostasis remain unclear. This study explored whether RIS aggravates jawbone loss and osteocyte apoptosis by disrupting circadian clock and IP3R1-mediated endoplasmic reticulum (ER)-mitochondrial calcium (Ca 2+ ) signaling. Methods A schizophrenia-like female mouse model was developed using dizocilpine (MK-801), followed by RIS treatment. The REV-ERB antagonist SR8278 was applied for intervention. Circadian clock activity, organellar Ca 2+ homeostasis, ER stress, energy metabolism, and apoptosis were assessed in MLO-Y4 osteocyte-like cells. Results In female mice with continuous MK-801 exposure, compared with MK-801 alone, RIS inhibited bone formation-related phenotypes, enhanced bone resorption, and aggravated osteocyte apoptosis. Mechanistically, RIS further disrupted circadian clock and altered Bmal1 circadian expression dynamics. RIS decreased Itpr1/IP3R1 expression, causing ER Ca 2+ retention and insufficient mitochondrial Ca 2+ uptake, triggering ER stress, mitochondrial dysfunction and impaired energy metabolism. Enhancing cholinergic receptor-PLC-IP3 signaling restored Ca 2+ balance, while IP3 inhibition replicated RIS-induced damage. SR8278 reversed circadian disturbances, improved IP3R1 expression, Ca 2+ coupling, and energy metabolism, mitigating osteocyte apoptosis and mandibular loss. Conclusion In the schizophrenia-like setting, RIS disrupts the osteocyte circadian clock-IP3R1 axis, impairs Ca 2+ coupling and induces apoptosis and bone remodeling dysfunction. Targeting REV-ERBα/BMAL1-IP3R1 may offer potential therapeutic strategies.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jse.2026.12.032",
+    "title": "Projected Reductions in Medicare Expenditures from Total Shoulder Arthroplasty Migration to Ambulatory Surgery Centers: A Financial Modeling Analysis of the 2024 CMS Policy Change.",
+    "journal": "Journal of Shoulder and Elbow Surgery",
+    "journal_list": "A",
+    "authors": "Ortiz SL, Propp B, Persaud SG, Fu MC, Taylor SA, Dines DM, Gulotta LV, Brusalis CM.",
+    "published_date": "2026-12-26",
+    "doi": "10.1016/j.jse.2026.12.032",
+    "pmid": "43243143",
+    "url": "https://doi.org/10.1016/j.jse.2026.12.032",
+    "abstract": "Background The 2024 Center for Medicare & Medicaid Services (CMS) policy adding total shoulder arthroplasty (TSA) to the Ambulatory Surgery Centers (ASCs) approved procedure list enables facility payment migration from Hospital Outpatient Departments (HOPDs) to ASCs. The purpose of this study was to model the projected Medicare cost savings secondary to the migration of TSA from HOPDs to ASCs under the 2024 CMS policy change, using literature-informed migration scenarios and a hospital recapture sensitivity analysis to reflect the range of plausible financial outcomes. Methods Publicly available CMS reimbursement and utilization data were used to perform a financial modeling analysis. HOPD and ASC facility payments for CPT 23472 (Total Shoulder Arthroplasty) were obtained from the 2024 Outpatient Prospective Payment System (OPPS) Addendum B and ASC payment files. Baseline utilization was estimated at 93,167 TSA services from the 2023 Medicare Physician & Other Practitioners dataset. Four migration scenarios (10, 25, 38, 50%) were modeled using prior arthroplasty policy transition data, with recapture sensitivity analyses (0, 25, 50%) reflecting varying hospital ASC ownership. Results The 2024 HOPD facility payment for CPT 23472 was $17,756.28 versus $13,992.24 in the ASC setting, with a per-case difference of $3,764.04. Without recapture, projected aggregate Medicare cost savings ranged from $35.1M (10% migration) to $175.3M (50%). At 25% and 50% recapture, hospital facility revenue loss was $26.3M-$131.5M and $17.5M-$87.7M, respectively. Increasing recapture through greater hospital ASC participation proportionally reduced the projected hospital's net revenue loss across all scenarios. Conclusions When TSA is performed at an ASC instead of an HOPD, aggregate Medicare facility payments are reduced by $3,764.04 per case, which may lead to up to $175.3M savings to the healthcare system annually compared to TSAs performed strictly at HOPDs. Through ASC ownership or partnership, hospitals may offset a portion of revenue lost when cases migrate to ASCs. This analysis serves as a prediction model to help understand the cost savings to Medicare and the incentive structure governing site of care decision making pertaining to total shoulder arthroplasty. Level of evidence Level IV; Economic Study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.bone.2026.118230",
+    "title": "Pediatric reference values for uncarboxylated osteocalcin and sclerostin in healthy children and adolescents.",
+    "journal": "BONE",
+    "journal_list": "A",
+    "authors": "Gunapalasingham G, Madsen JOB, Damm JA, Jensen VH, Pociot F, Heideman MS, Shou AJ, Wedderkopp N, Jørgensen NR, Johannesen J.",
+    "published_date": "2026-12-26",
+    "doi": "10.1016/j.bone.2026.118230",
+    "pmid": "43243139",
+    "url": "https://doi.org/10.1016/j.bone.2026.118230",
+    "abstract": "Objective To establish Age- and sex-specific reference intervals of uncarboxylated-osteocalcin (γ 0 OC), the γ 0 OC/osteocalcin ratio, and sclerostin in healthy children and adolescents, and to examine associations with insulin-related metabolic dysregulation, including insulin sensitivity (SPISE), insulin resistance (HOMA-IR), fasting insulin and metabolic syndrome (MetS). Participants 505 Danish children and adolescents aged 7-17 years (228 girls, 277 boys). Main outcome measures Plasma concentrations of γ 0 OC were measured using an enzyme-linked immunosorbent assay (ELISA), and sclerostin was measured using an electrochemiluminescence immunoassay on the Meso Scale Discovery (MSD) platform. Total osteocalcin (OC), the γ 0 OC/OC ratio, and their associations with Tanner stage, anthropometry, HOMA-IR, SPISE, fasting insulin, and MetS were assessed using univariate and multivariable adaptive regression splines. Results Girls had higher mean plasma concentrations of γ 0 OC (p = 0.002) and γ 0 OC/OC ratio than boys (p 0 OC and the γ 0 OC/OC ratio in girls at 11-13 years, while boys exhibited more heterogeneous age-related patterns. Plasma Sclerostin levels peaked in early adolescence in both sexes but were consistently higher in boys. γ 0 OC z-score was positively associated with pubertal (p 0 OC/OC ratio was positively associated with increased HOMA-IR (p Conclusions We provide age- and sex-specific reference intervals for γ 0 OC and sclerostin, enabling comparisons across populations. Absolute γ 0 OC primarily reflects pubertal maturation; the γ 0 OC/OC ratio appears to be a more sensitive marker of insulin-related metabolic dysregulation, including MetS, in children and adolescents. Sclerostin does not appear to be associated with insulin sensitivity.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jse.2026.12.029",
+    "title": "Patients Younger than 50-years-old Undergoing Shoulder Arthroplasty: Complications, Reoperations, and Revisions.",
+    "journal": "Journal of Shoulder and Elbow Surgery",
+    "journal_list": "A",
+    "authors": "Baird MD, Anderson ML, You D, Vazquez-Lloret A, Yu KE, Marigi EM, Morrey ME, Barlow JD, Sanchez-Sotelo J, Sperling JW.",
+    "published_date": "2026-12-26",
+    "doi": "10.1016/j.jse.2026.12.029",
+    "pmid": "43243144",
+    "url": "https://doi.org/10.1016/j.jse.2026.12.029",
+    "abstract": "Hypothesis The indications and accessibility of shoulder arthroplasty (SA) continue to expand with favorable long-term outcomes. However, when critically evaluating the literature, this data is not as applicable to younger patients who are typically far more active and present with different needs in the near term and with respect to implant longevity. The purpose of this study was to determine the survivorship, complication and revision rates of shoulder arthroplasty when performed in patients younger than 50 years of age. Methods Adult patients who underwent SA between 2010 and 2020 when they were under the age of 50 and had been followed for a minimum of 2 years were identified within our institutional Total Joint Registry database. There were 149 primary SAs in 138 patients with a mean age of 41 years. These included 51 hemiarthroplasties (HA), 80 anatomic total shoulder arthroplasties (aTSA), and 18 reverse total shoulder arthroplasties (rTSA). 78 shoulders (52%) had undergone at least one prior procedure on their shoulder before arthroplasty. The mean follow up was 6 years, and 31 shoulders had been followed for over 10 years. Results The overall reoperation rate was 17% (n = 26). Revision SA alone had been performed in 13% (n = 20) of shoulders while 3% (n = 5) had undergone one arthroscopic procedure after arthroplasty and one had undergone subscapularis repair at an outside institution. The revision rate was 22% for HA (n=11), and 11% for aTSA (n=9), and no rTSAs had been revised. The mean time to revision was 5.5 years for HA and 6.4 years for aTSA. Deep infection occurred in 5 shoulders (3%), but 2 of those shoulders represented the second stage of two-stage reimplantation due to known infection at the time of their index SA. Conclusion Shoulder arthroplasty for patients under 50 can lead to acceptable mid-term implant survivorship, despite this cohort likely presenting with increased demands as well as the majority already having undergone prior surgery. In this cohort, revision of HA is more common than revision of aTSA at mid-term follow up.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.jse.2026.12.030",
+    "title": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing.",
+    "journal": "Journal of Shoulder and Elbow Surgery",
+    "journal_list": "A",
+    "authors": "Chen H, Zhang C, Cheng X, Zhang H, Chen Z.",
+    "published_date": "2026-12-26",
+    "doi": "10.1016/j.jse.2026.12.030",
+    "pmid": "43243145",
+    "url": "https://doi.org/10.1016/j.jse.2026.12.030",
+    "abstract": "Purpose To comprehensively compare clinical outcomes and evaluate the effects of preoperative, intraoperative and postoperative corticosteroid injections (CIs) in rotator cuff repair (RCR). Methods Medline (PubMed), Embase, and Web of Science were searched from inception to April 2026. Two independent reviewers extracted data. Risk of bias was assessed using Cochrane RoB 2; evidence certainty was graded via GRADE. Primary outcomes included the Constant score, American Shoulder and Elbow Surgeons (ASES) score, Visual Analogue Scale (VAS) for pain, range of motion (ROM), and retear rate. Analyses were performed with RevMan 5.4.0. Heterogeneity was quantified using I 2 , guiding fixed- or random-effects model selection. Sensitivity analysis, subgroup analysis by injection timing, and publication bias assessment were conducted. Results Thirteen trials were included. Neither ASES (6 studies) nor Constant (8 studies) scores differed significantly between the CI and control (RCR alone) groups, and subgroup analyses by injection timing revealed no significant differences. For VAS (6 studies), the CI group demonstrated significantly better pain relief overall. Subgroup analysis revealed no significant difference with intraoperative injection, whereas postoperative injection yielded substantial pain reduction. ROM outcomes (5 studies) showed no intergroup differences in forward flexion, external rotation, or internal rotation; postoperative injection did not improve flexion or external rotation. Retear rate (7 studies) did not differ significantly between groups, and all subgroup analyses by timing remained nonsignificant. Conclusion Perioperative administration of CIs combined with RCR cannot improve overall shoulder function or joint ROM, and it does not alter the risk of tendon retear. Only postoperative CIs effectively relieve postoperative pain, while intraoperative CIs demonstrate no obvious analgesic effect.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.injury.2026.114043",
+    "title": "Monocortical retrograde superior ramus/anterior column screws have a high rate of loosening in fragility fractures of the pelvis: a retrospective cohort study.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Michelet A, Jaksic C, Morello V, Gamulin A.",
+    "published_date": "2026-12-25",
+    "doi": "10.1016/j.injury.2026.114043",
+    "pmid": "43243038",
+    "url": "https://doi.org/10.1016/j.injury.2026.114043",
+    "abstract": "Background contemporary pelvic fracture fixation techniques increasingly rely on minimally invasive percutaneous procedures minimizing surgical trauma and physiological stress. The aim of this retrospective cohort study was to evaluate a series of monocortically inserted retrograde superior pubic ramus/anterior column screws, focusing on secondary backing off of the screws along their axis (loosening) within the first 12 post-operative weeks, time to bone healing, and screw positioning within the bone corridor. Methods a series of consecutive patients aged ≥ 16-years treated with a monocortical retrograde superior pubic ramus/anterior column screw for a pelvic fracture between 2014 and 2025 were identified from the institutional database. Available radiographic images were reviewed to measure secondary backing off of the screws during the first 12 post-operative weeks. Clinical records and post-operative radiographic images were assessed to determine fracture healing time and screw positioning. Results secondary backing off of the screws during the first 12 post-operative weeks was observed in 7/80 screws (7/62 patients). Unadjusted analysis revealed a significantly higher risk of loosening in screws used for low-energy fragility fracture of the pelvis (FFP; 6/16 screws, 37.5%; no revision) compared with those used for high-energy pelvic ring injuries (PRI; 1/53 screws, 1.9%; 1 revision) and acetabular fractures (0/10 screws). Mean clinical fracture healing time was 121 ± 75 days (range 24-343) and mean radiological healing time was 149 ± 65 days (range 47-314). Overall, 12.2% of the screws were partially or entirely outside the bone corridor: 3.3% were intra-articular within the acetabulum and required revision; 7.8% were entirely extra-osseous and 1.1% protruded less than 50% of their diameter along the superior pelvic ramus, but none required revision. Conclusion monocortical retrograde superior pubic ramus/anterior column screws used for FFP fixation may be associated with a high rate of secondary displacement (37.5%), although this does not appear to necessitate screw revision in most cases. In contrast, loosening rates appear low in younger patients with high-energy PRI and in patients with acetabular fractures. Clinical and radiological fracture healing can be expected within 4-5 months. Nevertheless, this technique remains technically demanding with relevant risks of extra-osseous screw breaching and intra-articular protrusion.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jsurg.2026.104316",
     "title": "Learning Surgical Ergonomics: Education Strategies and a Proposed Longitudinal Framework for Residency: A Scoping Review.",
     "journal": "Journal of Surgical Education",
@@ -469,6 +638,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.injury.2026.114015",
+    "title": "Orthoplastic service model implementation is associated with improved outcomes in microvascular extremity reconstruction.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Phan NT, Nguyen AK, Avery AH, Haran O, Fries CA, Karia R, Alderete JF, Berner JE.",
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.injury.2026.114015",
+    "pmid": "43243040",
+    "url": "https://doi.org/10.1016/j.injury.2026.114015",
+    "abstract": "Introduction The orthoplastic surgery model has transformed the care of patients requiring combined osseus and soft tissue reconstruction, though implementation can be technically challenging and resource intensive. In September 2024, a new orthoplastic service line was introduced at UT San Antonio to expand access to complex reconstruction, standardize open fracture management, along with implementing a structured free flap protocol for acute trauma, osteomyelitis, sarcoma, and diabetic foot. Methodology We performed a STROBE-compliant observational study comparing outcomes before and after implementation. Pre-implementation data (September 2019-August 2024) were collected retrospectively, while post-implementation data were collected prospectively, beginning in September 2024 to February 2026. Primary outcomes included number of combined operations with orthopaedics, total and partial flap loss, infective complications, and hospital length of stay. Results Fifty-one patients were treated before implementation and 139 afterwards. Baseline demographic and referring specialties were comparable between groups. Following implementation, the proportion of free flaps performed combined with an orthopaedic procedure increased significantly (70.8% vs 31.1%, p Discussion Establishment of a dedicated orthoplastic service line was associated with improved outcomes in complex extremity reconstruction. Potential contributors include standardized perioperative protocols, fellowship-trained microsurgeons, and closer collaboration with orthopaedic surgery to expedite fracture management. This model may be reproducible in other major trauma and tertiary referral centres seeking to improve reconstructive outcomes.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.knee.2026.104724",
     "title": "Normative values of anterior laxity and internal-external rotational knee joint laxity in healthy young adults.",
     "journal": "The Knee",
@@ -754,6 +944,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.injury.2026.114030",
+    "title": "Three-dimensional CT-based quantification of remaining normal bone tissue is associated with fracture healing time after pathologic fracture of unicameral bone cysts.",
+    "journal": "Injury",
+    "journal_list": "A",
+    "authors": "Luo T, Zhao J, Mo Z.",
+    "published_date": "2026-12-22",
+    "doi": "10.1016/j.injury.2026.114030",
+    "pmid": "43243039",
+    "url": "https://doi.org/10.1016/j.injury.2026.114030",
+    "abstract": "Background Pathological fracture is a common complication of unicameral bone cysts (UBCs). However, fracture healing time varies considerably among patients, and the underlying determinants remain incompletely understood. Previous studies have primarily evaluated treatment efficacy and fracture risk. This study aimed to investigate the association between the proportion of preserved normal bone tissue within the affected bone segment and fracture healing time, and to compare the incremental explanatory value of the local bone reserve index (LBRI) with that of the conventional bone cyst index (BCI). Materials and methods This retrospective cohort study included patients with unicameral bone cyst (UBC)-related pathological fractures of the humerus or femur who underwent internal fixation between 2017 and 2025. Univariable analyses evaluated demographic, treatment-related, and imaging variables against fracture healing time. LBRI was defined as the proportion of residual normal bone tissue within the affected bone segment and calculated from computed tomography (CT) images using the Cavalieri principle. Multivariable linear regression models sequentially assessed the incremental explanatory value of LBRI and the conventional BCI. Subgroup analyses, sensitivity analyses, and bootstrap internal validation (5000 resamples) were also performed. Results A total of 59 patients were included, comprising 35 humeral fractures and 24 femoral fractures. Both univariate and multivariable analyses demonstrated a significant negative association between LBRI and fracture healing time (B = -25.046, p Conclusion Among patients with UBC-related pathological fractures treated with internal fixation, the extent of preserved normal bone tissue within the affected bone segment was independently associated with fracture healing time. Quantifying preserved normal bone tissue provided incremental explanatory information regarding interindividual variation in healing time, whereas the conventional BCI did not demonstrate comparable value. These findings suggest that the extent of preserved normal bone tissue may capture complementary information beyond that reflected by conventional measures of cyst size. Level of evidence Level III, prognostic study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jse.2026.12.027",
     "title": "Reverse Shoulder Arthroplasty for Massive Rotator Cuff Tear without Arthritis: Mid-Term Outcomes and Predictors of Clinically Significant Improvement.",
     "journal": "Journal of Shoulder and Elbow Surgery",
@@ -905,6 +1116,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1097/corr.0000000000004247",
+    "title": "Enhanced Fixation Surfaces Have No Benefit on Acetabular Cup Survivorship in Primary THA: A Registry-based Comparative Study.",
+    "journal": "Clinical Orthopaedics and Related Research",
+    "journal_list": "A",
+    "authors": "Kelly MP, Chang RN, Prentice HA, Fasig BH, Battenberg AK, Paxton EW.",
+    "published_date": "2026-12-22",
+    "doi": "10.1097/corr.0000000000004247",
+    "pmid": "43242695",
+    "url": "https://doi.org/10.1097/corr.0000000000004247",
+    "abstract": "Background Enhanced fixation cementless acetabular components utilize increased surface roughness and enhanced porosity to improve initial stability and bony ingrowth compared with conventional cups. These cups are also more expensive compared with conventional cups. There have been concerns over early radiolucent lines and loosening for certain designs of enhanced fixation cups. Recent review articles and worldwide registry data question their advantage compared with conventional cups. Therefore, we sought to leverage our organization's registry, with longitudinal collection of a real-world cohort of patients who have undergone THA and the implants they received, as well as validated revision outcomes, to evaluate these cups. Questions/purposes The present study sought to evaluate (1) whether there was a difference in acetabular component survivorship and risk of aseptic loosening of the acetabular component after primary THA using an enhanced versus conventional cup. Given that manufacturers utilize different fixation technologies, we also sought to evaluate (2) whether there was a difference in these outcomes in subgroup analyses of otherwise identical or very similar enhanced versus conventional cups from the same manufacturer. Methods Data from a US-based healthcare system's Total Joint Replacement Registry was used to conduct a retrospective, comparative registry-based study. This surveillance tool is an internal proprietary registry that collects information on all THAs performed in the healthcare system, ensuring 100% coverage. This longitudinally maintained registry gathers prespecified patient, procedure, surgeon, and hospital information as reported by the operating surgeon; additional data elements were supplemented from other organizational data sources, such as the integrated electronic health record. Adult patients who underwent primary elective THA for the diagnosis of osteoarthritis, rheumatoid arthritis, or osteonecrosis from January 1, 2004 to 2024 were identified, including 170,802 eligible THAs. Exclusions were made for THAs using cement or non-highly crosslinked polyethylene liners (12% [21,093]), THAs using cups designed for other specific case uses (such as difficult acetabular reconstructions and revision cups) (0.1% [92]), THAs using a femoral head of Results In adjusted analyses, a higher hazard of aseptic cup revision was observed for enhanced versus conventional cups (HR 1.58 [95% confidence interval (CI) 1.28 to 1.95]; p Conclusion In our study, enhanced fixation cups were associated with a higher risk of aseptic cup revision compared with conventional cups but no differences in cup revision for loosening. While one individual enhanced design outperformed its conventional counterpart, this conventional cup is no longer widely used, and additional study is needed to determine whether the improvement in cup revision risk observed with this specific enhanced cup holds when compared with more modern conventional cup counterparts. The present findings recommend against the routine use of enhanced fixation cups in primary THA. Future studies are needed to determine whether more durable fixation is realized at longer-term follow-up or whether there are any patient subgroups who may potentially benefit from enhanced fixation surfaces. Level of evidence Level III, therapeutic study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jse.2026.12.021",
     "title": "Direct versus Indirect Pectoralis Major Tendon Transfer for the Treatment of Medial Scapular Winging: A Systematic Review.",
     "journal": "Journal of Shoulder and Elbow Surgery",
@@ -1000,6 +1232,27 @@
     "doi": "10.1097/corr.0000000000004249",
     "pmid": "43237324",
     "url": "https://doi.org/10.1097/corr.0000000000004249",
+    "abstract": "",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1097/corr.0000000000004257",
+    "title": "CORR Insights®: Do Upper-limb Shortening Procedures That Preserve Hand Function in Patients With Large Upper-limb Sarcomas Improve Functional and Patient-reported Outcomes Compared With Amputation?",
+    "journal": "Clinical Orthopaedics and Related Research",
+    "journal_list": "A",
+    "authors": "El Abiad JM.",
+    "published_date": "2026-12-22",
+    "doi": "10.1097/corr.0000000000004257",
+    "pmid": "43243528",
+    "url": "https://doi.org/10.1097/corr.0000000000004257",
     "abstract": "",
     "open_access": false,
     "publication_types": [
