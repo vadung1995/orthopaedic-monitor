@@ -1,5 +1,70 @@
 [
   {
+    "id": "doi:10.1371/journal.pone.0361624",
+    "title": "Immediate orthotic effects of tibialis anterior electrical stimulation on gait parameters and lower-limb joint kinematics in patients with mild stroke-induced foot drop: A pilot study.",
+    "journal": "PLOS ONE",
+    "journal_list": "A",
+    "authors": "Shim H, Park J, Jang C, Yin H, Kong S, Kim J.",
+    "published_date": "2026-12-28",
+    "doi": "10.1371/journal.pone.0361624",
+    "pmid": "43250112",
+    "url": "https://doi.org/10.1371/journal.pone.0361624",
+    "abstract": "In this study, we quantitatively analyzed the immediate orthotic effects of tibialis anterior electrical stimulation on gait parameters, lower-limb joint kinematics, and gait symmetry in patients with mild stroke-induced foot drop. Five participants performed 10-m walking trials at a self-selected speed under no-stimulation (NG) and tibialis anterior stimulation (EG) conditions. Lower-limb kinematics were captured using three-dimensional motion analysis with reflective markers, and gait events (heel strike and toe-off) were used to define gait cycles and phases. Spatiotemporal parameters, sagittal-plane joint angles, and asymmetry indices were averaged across repeated trials and compared between conditions. Because of the small pilot sample, we emphasized effect sizes and individual responses rather than statistical significance. On the affected side, step length increased (0.48 to 0.52 m; d = 0.17) and ankle dorsiflexion at heel strike shifted in the intended direction (d = 0.14), whereas the remaining parameters showed small changes, and no difference was statistically significant. The knee asymmetry index decreased slightly (d = 0.12); the ankle asymmetry index was unstable owing to opposite-sign inter-limb angles and is interpreted with caution. Overall, tibialis anterior stimulation produced small immediate changes that varied among participants in this pilot cohort; larger studies are needed to establish its orthotic effects.",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1097/corr.0000000000004256",
+    "title": "CORR Insights®: How Does Hematopoietic Stem Cell Gene Therapy Affect Hip Dysplasia in Mucopolysaccharidosis Type I Hurler Syndrome? Radiological Outcomes at a Minimum 4-Year Follow-up.",
+    "journal": "Clinical Orthopaedics and Related Research",
+    "journal_list": "A",
+    "authors": "Tamai J.",
+    "published_date": "2026-12-28",
+    "doi": "10.1097/corr.0000000000004256",
+    "pmid": "43245358",
+    "url": "https://doi.org/10.1097/corr.0000000000004256",
+    "abstract": "",
+    "open_access": false,
+    "publication_types": [
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1177/19417381261508244",
+    "title": "Prevalence of Generalized Joint Hypermobility and Its Relationship to Injury in Competitive Swimmers.",
+    "journal": "Sports Health",
+    "journal_list": "A",
+    "authors": "Qi J, Lee S, Banerjee R, Hsu C.",
+    "published_date": "2026-12-27",
+    "doi": "10.1177/19417381261508244",
+    "pmid": "43244151",
+    "url": "https://doi.org/10.1177/19417381261508244",
+    "abstract": "Background Generalized joint hypermobility (GJH) has been linked to biomechanical advantages in sport and an elevated risk of musculoskeletal injury, yet its impact on swimming-related injuries is underexplored. This retrospective study aimed to investigate the prevalence of GJH in competitive swimmers and its association with swimming-specific injuries. Hypothesis Competitive swimmers with GJH would demonstrate a higher prevalence of swimming-related injuries. Study design Retrospective, observational, cross-sectional study. Level of evidence Level 3. Methods A total of 257 competitive swimmers (mean age 18.59 ± 3.09 years) completed the study. Participants self-reported demographic information (age, sex, years of training) and injury history. Hypermobility was assessed using the self-administered 9-point Beighton scale, with a score of ≥4 indicating hypermobility. Multivariable logistic regression was utilized to evaluate the associations between hypermobility and reported injury incidence, with subgroup analysis by injury location. Results The average Beighton score was 4.37 ± 2.74, and 62.3% of swimmers met the threshold for hypermobility. Hypermobility was not associated significantly with overall injury risk (odds ratio [OR], 1.55; 95% CI, 0.93-2.57; P = 0.09). However, GJH was significantly associated with a self-reported history of back injury (OR, 5.53; 95% CI, 1.62-18.89; P = 0.006). This association remained significant after adjustment for confounders (OR, 4.41; 95% CI, 1.26-15.40; P = 0.02). Conclusion GJH is highly prevalent among competitive swimmers and is independently associated with a self-reported history of back injury. These findings highlight the importance of recognizing hypermobility as a potential risk factor for lumbar spine injury in swimmers. Clinical relevance Recognition of hypermobility as a potential risk factor for lumbar spine injury may inform screening, training modification, and prevention strategies focused on trunk stability and spine loading. Future prospective studies are warranted to clarify causal mechanisms and guide targeted intervention approaches for swimmers with GJH.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1177/21925682261521387",
     "title": "Surgical Versus Non-surgical Management of Thoracolumbar Burst Fractures in Neurologically Intact Patients: Comparative Analysis Using MCID in AO Spine PROST.",
     "journal": "Global Spine Journal",
@@ -274,6 +339,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1002/ars2.70180",
+    "title": "ChatGPT Provides More Accurate Information on Anterior Cruciate Ligament Reconstruction in English Than in Non-English Languages.",
+    "journal": "Arthroscopy, Sports Medicine, and Rehabilitation",
+    "journal_list": "A",
+    "authors": "Muth SA, Galina JM, Wong CHJ, Sonnery-Cottet B, Debieux P, Moya-Angeler J, Kon E, Atzmon R, Chahla J, Pereira H, Khoury A, Monllau JC, Cavaignac E, Abu Frieh M, Pegreffi F, Wang J, Gilat R.",
+    "published_date": "2026-12-25",
+    "doi": "10.1002/ars2.70180",
+    "pmid": "43248560",
+    "url": "https://doi.org/10.1002/ars2.70180",
+    "abstract": "To assess the accuracy and readability of information provided by ChatGPT-4.5 in response to common patient questions for anterior cruciate ligament reconstruction in various languages, compared with English. Using prior validated methods, a Google search was performed to generate 10 commonly asked patient questions using the query \"anterior cruciate ligament reconstruction\" in English. Exclusion criteria included questions that did not have the terms \"ACL reconstruction\" or \"reconstructed ACL.\" The questions were translated into 7 other languages and input into ChatGPT-4.5, and responses and sources used to generate answers were recorded. Sources were assessed based on type and Journal of American Medical Association Benchmark Criteria score. Responses were evaluated for readability using universally accepted formulas, and medical accuracy was graded on a 5-point Likert scale by 15 fellowship-trained orthopaedic surgeons. When comparing English and all non-English medical accuracy scores, the mean English score was 3.43 ± 0.69 (n = 126) and the mean non-English score was 3.19 ± 0.69 (n = 174). The accuracy score was significantly greater in the English group compared with the non-English group (P = .003, 95% confidence interval: 0.08-0.40), but effect size was small (Cohen's d = 0.35, 95% confidence interval: 0.11-0.58). Responses in English, Arabic, French, and Portuguese all required a higher education reading level to comprehend. The type of website used by ChatGPT-4.5 for source information varied across languages. When comparing English and all non-English Journal of American Medical Association Benchmark Criteria scores, the mean English score was 2.47 ± 1.05 (n = 65) and non-English was 1.95 ± 1.09 (n = 355). The Journal of American Medical Association Benchmark Criteria score was significantly greater in the English compared with the non-English group (P < .001, 95% confidence interval: 0.25-0.81). ChatGPT-4.5 was generally able to provide accurate information about anterior cruciate ligament reconstruction across languages; however, English was observed to be significantly more accurate compared with all other languages combined, although the clinical significance remains unclear. Moreover, the sources used to generate non-English responses were generally of lower quality, and many languages required a high level of education to understand. By understanding the accuracy and readability of ChatGPT responses for anterior cruciate ligament reconstruction, surgeons can provide the best patient education tools and address sources of misinformation.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1136/bcr-2025-271486",
     "title": "Cervical spinal cord infarction following cocaine-associated use: management strategies for improved outcomes.",
     "journal": "BMJ Case Reports",
@@ -306,6 +392,28 @@
     "pmid": "43237240",
     "url": "https://doi.org/10.1080/02640414.2026.2782283",
     "abstract": "In this systematic review, we summarise structural and functional brain differences between adults with chronic ankle instability (CAI) and healthy controls, together with reported clinical associations. PubMed, Web of Science, Scopus, CINAHL and CENTRAL were searched from inception to 29 September 2026. Eligible English-language studies compared adults with CAI and healthy controls using neuroimaging or neurophysiological measures. Methodological quality was assessed using design-specific versions of the Newcastle-Ottawa Scale, and findings were synthesised narratively. Twenty-nine studies (25 cross-sectional and four case-control) reported 728 participants with CAI and 760 controls; participant overlap could not be excluded. Functional and structural outcomes were reported in twenty-two and eight studies, respectively, with one contributing to both. Differences involved cortical, subcortical, and cerebellar regions, with heterogeneous directions across tasks and measures. Some neural measures were associated with proprioception, balance, and self-reported function. Limited control of confounding and methodological heterogeneity constrains interpretation. The findings describe neural correlates of CAI without establishing injury-induced changes or causal mechanisms. Longitudinal and experimental studies are needed to clarify temporal relationships and clinical relevance. The review was funded by JSPS KAKENHI (22H03480) and retrospectively registered with INPLASY (INPLASY202690013).",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.ejrad.2026.113439",
+    "title": "Quantitative CT and related image analyses for body composition and skeletal assessment in type 2 diabetes mellitus: A narrative review.",
+    "journal": "European Journal of Radiology",
+    "journal_list": "B",
+    "authors": "Li Y, Liu Y, Zhang L, Zhao J.",
+    "published_date": "2026-12-24",
+    "doi": "10.1016/j.ejrad.2026.113439",
+    "pmid": "43243676",
+    "url": "https://doi.org/10.1016/j.ejrad.2026.113439",
+    "abstract": "Adults with type 2 diabetes mellitus (T2DM) have an increased risk of fragility fractures even when areal bone mineral density is normal or elevated. This narrative review examines the clinical value of axial quantitative computed tomography (QCT) and related image analyses for assessing body composition and skeletal health in T2DM. Calibrated QCT measures vertebral volumetric bone mineral density. On the same abdominal CT images, tissue segmentation delineates visceral fat, subcutaneous fat and skeletal muscle, while muscle attenuation provides additional information about muscle composition. CT estimates of liver and pancreatic fat have been associated with markers of insulin resistance, although absolute values depend on the measurement method. In selected cohorts undergoing coronary imaging, adding CT measures of hepatic steatosis or intrathoracic adiposity to models incorporating coronary imaging findings improved discrimination for cardiovascular events. Within vertebral bodies, regional analysis can reveal focal areas of low density despite a normal mean density. Finite element models combine bone geometry and density to estimate strength under specified loads. Whether these measures improve fracture prediction beyond clinical risk factors and dual-energy X-ray absorptiometry remains uncertain. Reviewing existing CT scans for vertebral fractures can identify skeletal fragility that densitometry alone may miss. Prospective studies should determine whether combining skeletal and body composition measures improves the selection of patients for further fracture risk evaluation.",
     "open_access": false,
     "publication_types": [
       "Review",
@@ -360,6 +468,52 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1002/jeo2.71044",
+    "title": "Patient-specific instrumentation in cadaveric multiligament knee reconstruction: Inter-tunnel relationships and limited accuracy of tunnel placement.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Fernández-Poch N, Fillat-Gomà F, Del-Mazo-Barbara L, Aldomà ÈV, Rovira TF, Mallorquín S, Coelho A, Gil-González S, Pelfort X.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71044",
+    "pmid": "43245933",
+    "url": "https://doi.org/10.1002/jeo2.71044",
+    "abstract": "To evaluate whether computed tomography (CT)-based three-dimensional planning combined with patient-specific instrumentation (PSI) can be used to reproduce preoperatively planned femoral tunnel configurations during multiligament knee reconstruction and to assess postoperative inter-tunnel relationships. Six femoral tunnels were planned in each of 10 human cadaveric knees using CT-based 3D planning, corresponding to the anterior cruciate ligament (ACL), posterior cruciate ligament (PCL), lateral collateral ligament, popliteus tendon, medial collateral ligament and posterior oblique ligament (POL). Tunnel trajectories were planned to avoid convergence while maintaining a minimum inter-tunnel distance of 2 mm. Patient-specific guides were designed and manufactured to reproduce the planned tunnel orientations intraoperatively. Following tunnel drilling, postoperative CT scans were superimposed onto the preoperative planning models. Tunnel reproduction was assessed by measuring angular and target-point deviation between planned and achieved tunnels. Postoperative tunnel relationships were also analyzed. Median angular deviation ranged from 5.56° to 10.41° across tunnels, while median target-point deviation ranged from 4.05 to 6.25 mm. No complete tunnel convergence was identified in any specimen despite maximum angular deviations of up to 22.99°. However, focal tunnel contact, reduced bone bridge thickness and one limited posterior cortical breach were observed, predominantly involving the POL. The highest median angular deviation was observed in the ACL, whereas the highest median target-point deviation occurred in the POL. The maximum angular deviation occurred in the PCL. Six femoral tunnels could be drilled with PSI without complete tunnel convergence in this cadaveric model, but the planned tunnel positions and trajectories were not reliably reproduced. Focal tunnel contact, reduced bone bridge thickness and one limited cortical breach were identified, indicating that tunnel safety cannot be assessed exclusively by the absence of complete tunnel convergence. Further improvements in guide design and surgical workflow are required before clinical application. N/A.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Digital Orthopaedics & Surgical Technology"
+    ],
+    "matched_keywords": [
+      "patient-specific instrumentation",
+      "preoperative planning"
+    ]
+  },
+  {
+    "id": "doi:10.1002/jeo2.71031",
+    "title": "Outcomes of total knee arthroplasty in obese patients with and without preoperative weight loss: A systematic review.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Verdier N, Boutaud B, Bernard JP, Magendie J, ELSAN.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71031",
+    "pmid": "43245874",
+    "url": "https://doi.org/10.1002/jeo2.71031",
+    "abstract": "To synthesize, critically appraise and evaluate the available evidence comparing outcomes following primary total knee arthroplasty (TKA) in obese patients who achieved preoperative weight loss (WL) versus those who did not reduce weight prior to surgery. This systematic review was conducted according to Preferred Reporting Items for Systematic Reviews and Meta-Analysis guidelines. Medline and Embase were searched in March 2026, and studies were included if they compared outcomes (infections, revisions, wound-related complications, readmissions and reoperations) of obese patients (body mass index ≥ 30 kg/m2) with WL (any intervention) versus without WL prior to TKA. Quantitative synthesis or meta-analysis was not performed due to high heterogeneity; instead, findings were synthesized as per guidelines for Synthesis Without Meta-analysis (SWiM). Seven studies met the inclusion criteria, with 9403 obese patients who had WL and 52,525 obese patients who had no WL prior to TKA. Seven studies compared infection rates; four revealed identical rates among WL and no-WL patients, while three revealed greater rates in WL patients (1.5%-2.9% vs. 1.0%; 3.9 vs. 2.6%; 5.0%-6.9% vs. 3.5%). Five studies compared revision rates; only one revealed identical rates among WL and no-WL patients, while three revealed greater rates in WL patients (7.7% vs. 6.6%; 2.9-4.2% vs. 2.2% and 2.0% vs. 0.0%). Only one study reported lower revision rates in WL patients (0.0% vs. 2.6%). No consistent differences were observed in other complications. The literature reports conflicting trends regarding the benefits of WL in obese patients prior to TKA, with some studies reporting identical or higher rates of postoperative infections and revisions in obese patients who lost weight, compared with obese patients who maintained their baseline weight. Given the substantial heterogeneity in WL definitions, modalities and timing as well as the methodological limitations of available evidence, further prospective studies are needed to establish an association between preoperative WL and postoperative outcomes following TKA. Level III.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1111/os.70503",
     "title": "Multi-Point Fixation Using a Long-Screw Customized Acetabular Cup for Paprosky Type III Acetabular Defects in Revision Total Hip Arthroplasty.",
     "journal": "Orthopaedic Surgery",
@@ -370,6 +524,27 @@
     "pmid": "43237321",
     "url": "https://doi.org/10.1111/os.70503",
     "abstract": "Objectives When addressing acetabular reconstruction in cases of severe bone defects classified as Paprosky Type IIIA and IIIB, ensuring prosthetic stability remains a formidable challenge. This study aims to report the minimum 2-year outcomes of the long screw-customized acetabular cup system based on the multi-point fixation strategy in patients with Paprosky Type III acetabular defects. Methods This retrospective case series identified 55 consecutive patients who underwent revision total hip arthroplasty using a customized porous acetabular cup for Paprosky Type III acetabular defects between January 2019 and December 2023. Fifty-three patients completed a minimum clinical and radiographic follow-up of 2 years. All 55 patients were included in the postoperative complication and Kaplan-Meier survivorship analyses. The two patients who died before 2 years were censored in the survivorship analysis. The primary survivorship endpoint was all-cause failure of the acetabular construct, defined as the first occurrence of either all-cause revision of the acetabular construct or radiographic structural failure. Results Among the 53 patients who completed a minimum follow-up of 2 years, the mean follow-up duration was 38 months (range, 25-60 months). The mean Harris Hip Score improved from 49.5 ± 11.6 preoperatively to 82.1 ± 10.2 at the latest follow-up, while the mean Oxford Hip Score improved from 23.3 ± 8.6 to 44.1 ± 7.3 (both p Conclusion In this preliminary observational series, a low revision rate was observed over short-to-medium-term follow-up. However, the absence of a concurrent control group and the limited follow-up duration preclude conclusions regarding comparative effectiveness or long-term durability. Confirmation in matched comparative cohorts with longer-term surveillance is required.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1002/jeo2.71053",
+    "title": "Meniscal tissue quality and tear chronicity in work-related knee injuries: Arthroscopic, magnetic resonance imaging and histopathological findings.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Ulbrich L, Somberg O, Kusnik T, Baron D, Weckheuer C, Dogan C, Königshausen M, Schildhauer TA, Rosteius T.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71053",
+    "pmid": "43246036",
+    "url": "https://doi.org/10.1002/jeo2.71053",
+    "abstract": "Accurate differentiation between traumatic and degenerative meniscal lesions is important for treatment planning and medico-legal assessment of work-related injuries. This study evaluated the relationship between magnetic resonance imaging (MRI)-based tear chronicity, intraoperative tissue-quality assessment and corresponding histopathological findings in patients with work-related knee injuries. Patients undergoing arthroscopic meniscal surgery between 2018 and 2022 with available preoperative MRI, intraoperative documentation and histopathological analysis were included. MRI was assessed for tear characteristics and chronicity. Intraoperative tissue quality was graded using a modified International Society of Arthroscopy, Knee Surgery and Orthopaedic Sports Medicine (ISAKOS) assessment. Histopathological degeneration was graded using a modified Pauli classification, while histological tear age was assessed using established criteria. The primary analysis compared intraoperative tissue quality with histopathological degeneration, whereas the secondary analysis compared MRI-based chronicity with histological tear age. Associations were assessed using Spearman's ρ and agreement using quadratically weighted Cohen's κ. Sixty-three patients (64 menisci) were included (mean age 45.5 ± 11.9 years; 65% male). Intraoperative tissue-quality assessment showed a significant association with histopathological degeneration (ρ = 0.60; p < 0.001), with moderate agreement (κ = 0.53). Among 51 specimens with homogeneous histological tear-age patterns, no statistically significant association was observed between MRI-assessed chronicity and histopathological tear age (ρ = 0.26; p = 0.067), with low agreement (κ = 0.17). Histological features of more than one tear-age stage coexisted in 20.3% of specimens. In a sensitivity analysis including all 64 menisci, the association was further attenuated (ρ = 0.05; p = 0.706). Intraoperative tissue-quality assessment corresponded with histopathological meniscal degeneration, whereas MRI-based chronicity showed limited correspondence with histological tear age. Heterogeneous histological tear-age patterns illustrate the complexity of meniscal pathology. These findings support an integrated and clinically contextualized assessment, particularly when traumatic and degenerative components must be considered in work-related injuries. Level III.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -412,6 +587,27 @@
     "pmid": "43241147",
     "url": "https://doi.org/10.1016/j.acra.2026.12.001",
     "abstract": "Rationale and objectives Most knee magnetic resonance imaging (MRI) classifiers learn from examination-level labels alone. We evaluated whether anatomical masks used only during training improve knee MRI classification, which components contribute, and how training variability and endpoint definitions affect interpretation. Materials and methods Five-fold patient-disjoint analyses of prospectively enrolled patients compared anterior cruciate ligament (ACL), posterior cruciate ligament (PCL), and meniscal classifiers against expert MRI labels. A seven-arm ablation, three paired training seeds, meniscal reference-class analyses, and frozen external ensembles assessed discrimination using area under the receiver operating characteristic curve (AUROC). Results Original AUROC differences with versus without supervision were 0.109 (95% confidence interval, 0.077-0.144) for ACL, 0.021 (-0.001-0.042) for PCL, 0.163 (0.114-0.215) medially, and 0.071 (0.038-0.107) laterally. The full framework showed no demonstrated advantage over spatial-only or fixed-weight supervision. Three-seed gains ranged from 0.034 to 0.143 for ACL and 0.064 to 0.092 medially. Including signal-only cases as nontear controls reduced original supervised tear-detection AUROC to 0.828 medially and 0.779 laterally. The original KneeMRI ACL difference was 0.090 (0.065-0.116). RSNA provided limited, partly report-labeled meniscal evidence; PCL remained externally untested. External probabilities were miscalibrated. Conclusion Anatomical supervision improved agreement with expert MRI labels under the studied conditions; the full machinery added no demonstrated benefit. Effect sizes depended on training seed and endpoint. Independent validation, local recalibration, and reader studies remain necessary.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1002/jeo2.71041",
+    "title": "High patient-acceptable symptom state at minimum 2-year follow-up after medial meniscus posterior root repair with centralisation for the extruded meniscus.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Hanson JA, Clark SC, Kang LS, Hayden AC, Hevesi M, Smith PA, Krych AJ.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71041",
+    "pmid": "43245893",
+    "url": "https://doi.org/10.1002/jeo2.71041",
+    "abstract": "Meniscus centralisation is a procedure to minimise meniscus extrusion and the progression of osteoarthritis (OA); however, limited data exist on outcomes of this technique. The purpose of this study was to examine patient-reported and radiographic outcomes of patients who underwent medial meniscus posterior root repair with concomitant meniscus centralisation. Patients undergoing medial meniscus posterior root repair with meniscus centralisation at a single institution were retrospectively reviewed. Preoperative magnetic resonance imaging (MRI) and pre and postoperative radiographs were used to assess radiographic outcomes with the Kellgren-Lawrence classification being used to grade OA. Patient-reported outcome measures (PROMs) including International Knee Documentation Committee (IKDC) score, Knee Injury and Osteoarthritis Outcome Score, Joint Replacement (KOOS, Jr) and Visual Analogue Scale (VAS) pain at rest and with use were collected both preoperatively and at a minimum follow-up of 2 years. Patient acceptable symptom state (PASS) thresholds were utilised to evaluate subjective outcomes. Parametric data were evaluated using a paired t-test and chi-squared test. Nonparametric data were evaluated using a Wilcoxon rank-sum test and a Fisher's exact test. A total of 30 patients (24 female, 6 male) with a mean age of 50.2 ± 10.4 years were included at a mean postoperative follow-up of 3.2 ± 0.7 years. The average preoperative meniscus extrusion on MRI was 3.2 mm. Patients demonstrated significant improvements from preoperative to final follow-up in VAS pain at rest (2.2-1.2, p = 0.026), VAS pain with use (7.3-2.9, p < 0.001), IKDC (46.3-62.3, p = 0.008) and KOOS, Jr (59.0-85.1, p ≤ 0.001). Ninety per cent of patients (27/30) achieved a VAS PASS, and 83% (25/30) achieved a KOOS, Jr PASS. The mean satisfaction was 8.9 out of 10 with 77% (23/30) of patients stating that they were much better than before surgery. At final follow-up, no patients demonstrated radiographic OA progression, and no patients underwent revision meniscus surgery or conversion to total knee arthroplasty. Medial meniscus posterior root repair with centralisation demonstrates reproducible outcomes, with patients achieving significant patient-reported improvements, preserved joint integrity and low rates of subsequent surgery at a minimum 2-year follow-up. The majority of patients achieved PASS on evaluated PROMs and experienced a high rate of satisfaction postoperatively. Level IV.",
     "open_access": false,
     "publication_types": [
       "Journal Article"
@@ -466,6 +662,48 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1002/jeo2.71030",
+    "title": "Football-related anterior cruciate ligament ruptures over 14 years: Stable injury profiles, increasingly documented concomitant injuries and evolving surgical management.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Heinz L, Nührenbörger C, Magosch A, Mouton C, Seil R.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71030",
+    "pmid": "43245886",
+    "url": "https://doi.org/10.1002/jeo2.71030",
+    "abstract": "The evolution of patient, injury and treatment characteristics of football-related anterior cruciate ligament (ACL) injuries were assessed in a longitudinal retrospective study at a specialized referral centre for sports medicine. Data were obtained from an ongoing hospital-based registry with prospective standardized data collection. Football-related ACL injuries recorded from March 2011 to December 2024 were grouped into three periods: 2011-2015, 2016-2020 and 2021-2024. Patient characteristics, such as sex, age, previous ACL reconstruction and contralateral ACL injury, as well as injury side, month and mechanism, treatment pathway, associated ligament, meniscal and cartilage injuries, graft choice, lateral extra-articular tenodesis (LET) and meniscal procedures were analysed. Overall, 1036 ACL injuries in 952 patients were included, with 865 treated surgically. Most affected males and involved non-contact mechanisms. At the time of injury, female players were significantly younger than male players, with females being more frequently represented in the 15- to 19-year age group and males in the 30- to 34-year age group. Patient characteristics, injury patterns and overall treatment pathways remained largely stable over time. However, associated ligament and bimeniscal injuries increased significantly, and approximately four out of five had at least one associated injury from 2016 onward. The use of quadriceps tendon (QT) grafts, LET and meniscal repair increased, while meniscectomy became less frequent. Over more than a decade, football-related ACL injuries showed a largely stable general profile, alongside substantial changes in associated injury patterns and surgical management. The findings demonstrate an increase in the reported prevalence of concomitant injuries, although it remains unclear whether this reflects a true increase in injury complexity or improved diagnostic recognition. A clear shift toward the use of QT grafts, LET and meniscal preservation was also observed. These findings provide an important benchmark for future investigations evaluating the impact of evolving concepts in football-related ACL injuries. Level IV, retrospective comparative cohort study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1002/jeo2.71038",
+    "title": "Combined all-inside ankle and subtalar arthroscopy for anatomic repair of the anterior talofibular and calcaneofibular ligaments: A cadaveric feasibility study.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Ahn JH, Lee SH, Lim GH, Chung WC, Lee J, Jeong S, Kim YE.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71038",
+    "pmid": "43245896",
+    "url": "https://doi.org/10.1002/jeo2.71038",
+    "abstract": "This study developed a combined all-inside ankle and subtalar arthroscopic technique for simultaneous anatomic suture capture and repair of the anterior talofibular ligament (ATFL) and calcaneofibular ligament (CFL) in a cadaveric model, evaluating its feasibility, anchor-position accuracy and adjacent-structure safety profile. Fifteen fresh-frozen cadaveric specimens were studied: Three were used for iterative technique development and 12 underwent the finalised combined technique. ATFL suture capture was performed via ankle arthroscopy, and CFL suture capture was conducted via subtalar arthroscopy using a four-phase protocol including mandatory direct peroneal tendon visualisation as a safety checkpoint. Sequential knotless soft anchors were placed at the fibular obscure tubercle for the CFL and approximately 3 mm proximal for the ATFL. Two independent, blinded surgeons performed open anatomic dissection to confirm suture capture, measure anchor position relative to predefined anatomic targets, and assess injury to adjacent structures. Full-thickness ATFL and CFL suture capture was confirmed in all 12 main-series specimens. Mean absolute deviations from the predefined surgical targets were 0.62 ± 0.75 and 0.65 ± 0.77 mm for the CFL and ATFL anchor insertion sites, respectively. Interrater reliability was excellent for both CFL and ATFL measurements (intraclass correlation coefficient, 0.95 and 0.91, respectively). Repaired ligament tension was intact in 11 of 12 specimens; in 1 specimen both anchors pulled out during tensioning. No adjacent-structure injury (peroneal tendon, sural nerve, or chondral) was observed in any of the 12 specimens. In the cadaveric model, combined all-inside ankle and subtalar arthroscopy was technically feasible for direct anatomic capture of the ATFL and CFL, with anchors placed consistently at their anatomic targets. Direct peroneal tendon visualisation was incorporated as a safety checkpoint, and no tendon injury occurred after technique standardisation. Further clinical and biomechanical validation is warranted. NA, cadaveric study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.knee.2026.104730",
     "title": "Clinical outcomes after combined anterior cruciate and medial collateral ligament reconstruction using quadriceps tendon and semitendinosus autografts: A retrospective case series with minimum 2-year follow up.",
     "journal": "The Knee",
@@ -481,6 +719,70 @@
       "Journal Article"
     ],
     "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1002/jeo2.71019",
+    "title": "Bone marrow aspirate concentrate injections for the treatment of knee osteoarthritis: A systematic review and meta-analysis.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Boffa A, Stuani R, Bensa A, Orazi S, Filardo G.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71019",
+    "pmid": "43245869",
+    "url": "https://doi.org/10.1002/jeo2.71019",
+    "abstract": "To investigate the clinical efficacy of intra-articular bone marrow aspirate concentrate (BMAC) injections and to compare their clinical outcomes with placebo and other injectable treatments for knee osteoarthritis (OA). A systematic review was conducted on three databases (PubMed, Web of Science and Cochrane). The meta-analysis was performed at two follow-ups: ≤3 and ≥6 months. For each outcome, the pooled effect sizes were analysed considering their minimal clinically important difference (MCID). The risk of bias was assessed with RoB 2 for randomised controlled trials, ROBINS-I for comparative studies and JBI checklist for case series, while the certainty of evidence was evaluated according to GRADE guidelines. Thirty-five articles on 1858 BMAC-treated patients (55.7% females, 44.3% males) were included in the systematic review, while 11 were included in the meta-analysis. An increasing publication trend was documented over time. The mean volume of BMAC injected was 9.8 ± 5.5 mL, while the mononuclear cell dose ranged from 0.7 × 106 to 661 × 106 cells. BMAC demonstrated a greater pain reduction at ≥6 months versus placebo/OA controls (mean difference [MD] = 0.76), without statistical significance (p = 0.080). BMAC showed statistical superiority versus HA at ≤3 months (VAS pain MD = 0.97, p = 0.010), and versus PRP at ≤3 months (VAS pain MD = 2.58, p < 0.001; IKDC MD = 4.43, p = 0.038) and at ≥6 months (IKDC MD = 4.47, p < 0.001), exceeding the MCID only for VAS pain at 3 months. No differences were documented versus adipose-derived products. The certainty of evidence was overall low or very low. There is growing clinical evidence exploring the use of intra-articular BMAC as an injectable treatment for knee OA, although with no evidence of clinically relevant benefits versus placebo, nor with respect to other injectable treatments. The heterogeneity in BMAC-related characteristics and reported outcomes, together with an overall low study level, suggests the need for further high-quality research to establish clear clinical recommendations on BMAC injectable use for knee OA patients. Level IV.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1002/jeo2.71049",
+    "title": "Bone marrow aspirate concentrate and stromal vascular fraction display distinct profiles and differentially modulate osteoarthritic synovial fibroblast inflammation in vitro.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Rossi N, Taiana MM, De Luca P, Lauro R, Nebuloni A, Lo Pinto M, Scilabra SD, Kon E, Mangiavini L, Ragni E, de Girolamo L.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71049",
+    "pmid": "43245981",
+    "url": "https://doi.org/10.1002/jeo2.71049",
+    "abstract": "Despite the growing recognition of synovial inflammation as a key player in osteoarthritis (OA), the synovial effects of orthobiologic treatments remain poorly investigated. This study characterised and compared the cellular, extracellular vesicles (EVs) and proteomic profiles of bone marrow aspirate concentrate (BMAC) and stromal vascular fraction (SVF) obtained from patients undergoing regenerative medicine procedures for knee OA, and evaluated their effects in an in vitro model of OA-patients fibroblast-like synoviocytes (FLS). Cellularity, EVs concentration (Nanoparticle tracking analysis), morphology (Transmission electron microscopy) and their surface signatures (flow cytometry) were assessed in BMAC and SVF samples. Soluble proteomes were mapped via mass spectrometry. Human OA-patients FLS were treated with BMAC or SVF in a transwell co-culture system. Gene expression of 84 inflammation-related mediators was analysed after 48 h by quantitative reverse transcription polymerase chain reaction. BMAC exhibited significantly higher cellularity and EVs concentrations, displaying a hematopoietic/platelet-associated phenotype, while SVF-EVs were enriched in stromal/perivascular markers. Proteomics revealed 881 differentially expressed proteins. BMAC was enriched in lipid transport and coagulation networks, whereas SVF was enriched in structural adhesion and wound healing players. On pathologic FLS, both treatments shared an anti-inflammatory core, downregulating key chemokines (CCL11, CCL13, CXCL16), tumor necrosis factor (TNF) superfamily members and BMP4. However, BMAC uniquely suppressed major joint-destruction and immune-activation drivers (Interleukin-6 [IL6], IL18, IL15, IL23A, TNFSF11). Conversely, SVF exclusively upregulated the master anti-inflammatory decoy receptor IL1RN. Although both orthobiologics are associated with inflammation-modulatory effects on pathological FLS, BMAC was linked to a broader transcriptional profile, whereas SVF was associated with a more selective set of pathways. Because unfractionated preparations were evaluated, these transcriptomic changes reflect collective activity of the whole clinical matrix rather than isolated action of individual EV or soluble protein fractions. These findings highlight biological differences between BMAC and SVF and suggest that they may address different components of OA pathology. N/A.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1002/jeo2.71054",
+    "title": "A more distal initial femoral tunnel position might be associated with excessive migration after primary double-bundle anterior cruciate ligament reconstruction.",
+    "journal": "Journal of Experimental Orthopaedics",
+    "journal_list": "A",
+    "authors": "Goto K, Honda E, Sameshima S, Inagawa M, Matsuo K, Shiota J, Takagi H, Sanada T.",
+    "published_date": "2026-12-24",
+    "doi": "10.1002/jeo2.71054",
+    "pmid": "43245877",
+    "url": "https://doi.org/10.1002/jeo2.71054",
+    "abstract": "Although femoral tunnels may migrate anteriorly and proximally after double-bundle anterior cruciate ligament reconstruction (DB-ACLR) using hamstring autografts, the factors associated with excessive tunnel migration and its clinical relevance remain unclear. This study aimed to identify factors associated with excessive migration and to evaluate its association with 2-year clinical outcomes. This retrospective cohort study included 120 of 232 patients who underwent DB-ACLR between 2021 and 2022 and had three-dimensional computed tomography at 1 week and 1 year postoperatively. Femoral tunnel positions for the anteromedial (AM) and posterolateral tunnels were assessed using the quadrant method. Excessive migration was defined as ≥10% displacement of the AM centre in either the vertical or horizontal direction. Post hoc sensitivity analyses were performed using continuous migration measures to assess the robustness of the findings. Patients were categorized into excessive migration and non-excessive migration groups. Demographic variables were compared, and multivariate logistic regression analysis was performed. Clinical outcomes at 2 years-including the Knee injury and Osteoarthritis Outcome Score, the Anterior Cruciate Ligament-Return to Sport after Injury scale and side-to-side difference in anterior laxity-were assessed. All 42 cases of excessive migration met the threshold in the vertical direction. A more distal initial AM tunnel position was associated with excessive migration in multivariable logistic regression (odds ratio, 1.07; 95% confidence interval, 1.01-1.14; p = 0.033), whereas the horizontal position was not. Neither association was significant in the post hoc sensitivity analyses. No significant differences were found in 2-year clinical outcomes between groups. A more distal AM tunnel position was associated with excessive femoral tunnel migration in the primary analysis, but this association was not confirmed in post hoc sensitivity analyses using continuous migration outcomes. No statistically significant differences in 2-year clinical outcomes were observed between patients with and without excessive migration. Level III, retrospective cohort study.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -1159,6 +1461,28 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.70352/scrj.cr.26-0847",
+    "title": "Delayed Pneumothorax Associated with an Intrathoracic Bony Projection during Rib Fracture Healing: A Case Report.",
+    "journal": "Surgical Case Reports",
+    "journal_list": "B",
+    "authors": "Nakatsukasa T, Miyazaki T, Uemura E, Doi R, Shimoyama K, Obata T, Ichikawa H, Itakura A, Tasaki O, Matsumoto K.",
+    "published_date": "2026-12-22",
+    "doi": "10.70352/scrj.cr.26-0847",
+    "pmid": "43246131",
+    "url": "https://doi.org/10.70352/scrj.cr.26-0847",
+    "abstract": "Delayed pneumothorax after blunt chest trauma is recognized, but presentation as late as 42 d after injury is unusual. We report a case with serial CT demonstrating a sharply pointed, inwardly displaced rib fragment by day 9 and surrounding callus by day 42, when pneumothorax developed; thoracoscopy confirmed a corresponding pulmonary laceration. A 47-year-old man sustained fractures of the left fifth through tenth ribs, a minimal left pneumothorax, and a C4 fracture dislocation with cervical spinal cord injury and tetraplegia. Initial CT showed no definite pulmonary laceration or rib fragment threatening the lung. The rib fractures were initially managed nonoperatively. Follow-up CT on day 9, obtained without new symptoms, showed an inwardly displaced fragment of the left eighth rib. Because neither pneumothorax nor ongoing air leakage was present, conservative management was continued in the expectation that the protrusion might diminish during healing. On day 42, a new left pneumothorax developed. CT demonstrated a persistent intrathoracic bony projection with surrounding callus, although further fragment displacement from day 9 could not be established. After chest drainage, the air leak ceased, but surgery was selected because the persistent projection was considered a potential cause of recurrent lung injury. Video-assisted thoracoscopic surgery was performed on day 45, on the same day as cholecystectomy under general anesthesia. A sharp bony projection corresponded anatomically to a 2-cm laceration in segment 9 of the left lower lobe. The fracture site showed substantial callus and no detectable fragment mobility. The projection was removed and smoothed without rib fixation, and the lung laceration was sutured and reinforced. The chest drain was removed on POD 3, and no recurrent pneumothorax was observed during 1 month of follow-up. An inwardly displaced rib fragment that retains a sharp intrathoracic contour during callus formation may cause pulmonary injury unusually late after trauma, even when the fracture site appears mechanically stable. Comparison of clinically indicated CT examinations and thoracoscopic findings can help identify this uncommon mechanism; the present case does not justify routine serial CT surveillance of all rib fractures.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jse.2026.12.020",
     "title": "Cost-Effectiveness of Operative versus Nonoperative Treatment of Olecranon Fractures in Elderly Patients.",
     "journal": "Journal of Shoulder and Elbow Surgery",
@@ -1670,6 +1994,29 @@
       "Journal Article"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.7717/peerj.21971",
+    "title": "Kinesio tape versus dynamic tape: effects on ankle and knee biomechanics during a side-cutting task in young adult males.",
+    "journal": "PeerJ",
+    "journal_list": "B",
+    "authors": "Lim J, Choi W, Yang Y, Kim S, Yi C.",
+    "published_date": "2026-12-21",
+    "doi": "10.7717/peerj.21971",
+    "pmid": "43245909",
+    "url": "https://doi.org/10.7717/peerj.21971",
+    "abstract": "Elastic ankle taping is widely used to limit injurious ankle motion, yet the two most commonly used elastic tapes, Kinesio tape (KT) and dynamic tape (DT), are thought to act through different mechanisms (proprioceptive versus mechanical) and have rarely been compared during multidirectional tasks. This study compared the effects of KT and DT, relative to a non-taped control condition, on ankle and knee joint biomechanics during a side-cutting task. In a single-group, repeated-measures design, 28 physically active young adult males (23.8 ± 2.7 years) performed a 45° side-cutting task under three conditions (control, KT, DT) in randomized order. Peak ankle and knee joint angles and external moments in the sagittal, frontal, and transverse planes were analyzed during the deceleration phase using repeated-measures analysis of variance (ANOVA) with Bonferroni-corrected pairwise comparisons and effect sizes. The entire stance-phase waveforms were additionally analyzed using one-dimensional statistical parametric mapping (SPM1D). DT reduced the peak ankle inversion angle relative to the control condition (mean difference 0.915°; corrected p = 0.016; Cohen's dz = 0.57), a difference that exceeded the minimal detectable change of the measurement (MDC95 = 0.77°), whereas KT did not alter ankle kinematics. Differences in the external ankle dorsiflexion moment and the external knee adduction moment were small and did not remain significant after correction for multiple comparisons. SPM1D revealed no sustained between-condition differences across the stance-phase waveforms for any joint angle or moment. During an anticipated side-cutting task in healthy young males, dynamic tape produced a modest, mechanically plausible reduction in peak ankle inversion, whereas Kinesio tape did not. Because the effects were small and temporally localized and did not extend across the movement, these findings should be regarded as exploratory; they do not, by themselves, support claims of injury prevention or knee protection, and confirmation with electromyography, unanticipated tasks, and both sexes is warranted.",
+    "open_access": false,
+    "publication_types": [
+      "Comparative Study",
+      "IM",
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -2556,6 +2903,27 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.ijotn.2026.101349",
+    "title": "Efficacy of a novel ERAS Dual-Track nursing protocol on postoperative recovery following clavicle fracture management: A retrospective cohort study.",
+    "journal": "International Journal of Orthopaedic and Trauma Nursing",
+    "journal_list": "A",
+    "authors": "Li H, Shao Z, Wang D.",
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.ijotn.2026.101349",
+    "pmid": "43243769",
+    "url": "https://doi.org/10.1016/j.ijotn.2026.101349",
+    "abstract": "Background Enhanced Recovery After Surgery (ERAS) protocols have demonstrated benefits across various surgical specialties, yet their application in orthopaedic trauma nursing for upper extremity fracture management remains poorly characterized. Methods A single-center retrospective cohort study was conducted at a tertiary teaching hospital. Medical records of 246 patients with clavicle fractures admitted between January 2022 and December 2023 were reviewed. Patients were assigned by ward (Ward A: ERAS Dual-Track protocol, n = 128; Ward B: conventional nursing care, n = 118). After excluding 9 patients lost to follow-up, 124 ERAS and 113 control patients were analyzed. Primary outcomes included VAS pain scores, hospital length of stay, and Constant-Murley shoulder function scores. Secondary outcomes included complication rates, time to first ambulation, satisfaction, and nursing adherence. Results The ERAS group demonstrated lower VAS pain scores from postoperative day 3 (p Conclusion The ERAS Dual-Track nursing protocol was associated with improved pain control, functional recovery, and patient satisfaction alongside reduced complications and hospital stay following clavicle fracture management.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jbiomech.2026.113747",
     "title": "Effects of an 8-week intervention on cutting technique and peak knee abduction moments during 180° and 90° cutting maneuvers in female University soccer and basketball athletes.",
     "journal": "Journal of Biomechanics",
@@ -2808,6 +3176,28 @@
     "publication_types": [
       "Case Reports",
       "case-report"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.artd.2026.102203",
+    "title": "Treatment of Recurrent Hip Dislocation Following Total Hip Arthroplasty Using Cerclage Augmentation.",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Maney A, Magee AJ, Kelly S, Providence B, McCadden A.",
+    "published_date": "2026-12-17",
+    "doi": "10.1016/j.artd.2026.102203",
+    "pmid": "43249108",
+    "url": "https://doi.org/10.1016/j.artd.2026.102203",
+    "abstract": "Total hip arthroplasty (THA) is a commonly performed surgery for degenerative hip disease. As a result of increased utilization, there has been further recognition of postoperative complication, especially postoperative joint instability. Patient, implant, and surgical risk factors contribute to instability, and revision THA itself is a predictor of recurrent dislocation. Although many dislocations can be initially managed with closed reduction and bracing, soft tissue trauma sustained during dislocations increases the likelihood of recurrence. When nonoperative management and traditional operative approaches fail, alternative surgical techniques such as cerclage constructs or synthetic restraints have been described. We present a case of refractory THA complications treated with a FiberTape cerclage to restore joint stability.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
     ],
     "paper_type": "case",
     "categories": [
@@ -3470,6 +3860,27 @@
       "Journal Article"
     ],
     "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.artd.2026.102241",
+    "title": "Hemiarthroplasty in Geriatric Femoral Neck Fracture Patients With Type II Diabetes: Lower Complication Rates Associated With Preoperative Glucagon Like Peptide-1 Receptor Agonist Utilization.",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Vasudevan RS, Slevin J, Alfonso C, Seddio AE, Grauer JN, Rubin LE.",
+    "published_date": "2026-12-16",
+    "doi": "10.1016/j.artd.2026.102241",
+    "pmid": "43249144",
+    "url": "https://doi.org/10.1016/j.artd.2026.102241",
+    "abstract": "Hip hemiarthroplasty (HA) is commonly performed for geriatric femoral neck fractures (FNFx). Type 2 diabetes mellitus (DM2) is a risk factor for inferior postoperative outcomes; however, glucagon-like peptide-1 receptor agonists (GLP-1RAs) have been shown to potentially lower the risk for elective orthopaedic surgeries. The effect of GLP-1RAs on outcomes for geriatric FNFx patients with DM2 undergoing HA has not been established. A total of 33,027 patients ≥60 years with DM2 undergoing HA for FNFx from 2015 to Q1 2023 were identified in the PearlDiver M170 database. Patients who utilized GLP-1RAs within 1 year preoperatively were matched 1:1 to nonusers based on age, sex, Elixhauser Comorbidity Index, end-organ diabetes complications, obesity, metformin use, insulin use, and sodium-glucose cotransporter 2 inhibitor use (n = 386 patients per group). Ninety-day events, including severe (sepsis, surgical site infection, venous thromboembolism, cardiac events) and minor (pneumonia, urinary tract infection, transfusion, acute kidney injury, gastroparesis) were assessed using multivariable logistic regression. On multivariable analysis, GLP-1RA use was associated with the following: sepsis (odds ratio [OR]: 0.63, P = .044), emergency department visits (OR: 0.59, P .05). GLP-1RA use within 1 year preoperatively among DM2 patients undergoing HA was associated with significantly reduced medical, infectious, and cardiovascular events. A prospective study is needed to determine whether GLP-1RAs should be included in geriatric fracture preventive care pathways.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
     "categories": [
       "Other / Unclassified"
     ],
@@ -4841,6 +5252,28 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.3389/fsurg.2026.1943446",
+    "title": "Contemporary lateral extra-articular tenodesis in high-risk anterior cruciate ligament reconstruction: indications, surgical principles, and clinical evidence.",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Zhao G, Yin H, Zheng Y.",
+    "published_date": "2026-12-14",
+    "doi": "10.3389/fsurg.2026.1943446",
+    "pmid": "43249912",
+    "url": "https://doi.org/10.3389/fsurg.2026.1943446",
+    "abstract": "Young and highly active patients remain vulnerable to graft rupture and residual anterolateral rotatory instability after anterior cruciate ligament reconstruction (ACLR), particularly when multiple risk factors coexist. Lateral extra-articular tenodesis (LET) has therefore re-emerged as a selective adjunct to intra-articular reconstruction. This narrative clinical review summarizes contemporary evidence regarding iliotibial band-based LET, with emphasis on terminology, anterolateral anatomy, biomechanical rationale, evidence-informed indications, surgical variables, clinical outcomes, complications, rehabilitation, and long-term joint health. LET should be distinguished from anterolateral ligament reconstruction; both are lateral extra-articular procedures, but they use different grafts, pathways, and fixation principles. A properly performed LET supplements control of tibial internal rotation and anterolateral rotatory subluxation, improves the pivot shift, and may reduce load transmitted to the intra-articular graft under selected loading conditions. The strongest randomized evidence currently concerns LET combined with hamstring autograft ACLR in young patients at high risk of failure. High-grade pivot shift, return to high-risk pivoting sport, generalized ligamentous laxity or knee hyperextension, revision ACLR, and multiple coexisting failure-related factors strengthen a consideration of LET. Increased posterior tibial slope, meniscal deficiency, small graft size, and previous contralateral ACL injury may contribute to the cumulative risk profile but should not automatically be treated as isolated indications. Contemporary modified Lemaire-type LET emphasizes preservation of the distal iliotibial band attachment, passage deep to the fibular collateral ligament, coordinated femoral fixation, low graft tension, and fixation with the tibia in neutral rotation. Available evidence supports lower graft or composite clinical failure and improved rotational stability in selected high-risk populations; patient-reported function and return to sport are separate outcomes with less consistent incremental benefit. Fear of reinjury and psychological readiness warrant assessment, but LET-specific evidence remains limited. LET is best considered a risk-adapted adjunct to high-quality ACLR. Long-term symptomatic osteoarthritis prevention and universal superiority of a particular construct or fixation method remain unestablished.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1177/23259671261470802",
     "title": "Comparative Biomechanical Effects of SuturePatch Augmentation in Superior Capsule Reconstruction for Irreparable Supraspinatus and Infraspinatus Tendon Tears.",
     "journal": "Orthopaedic Journal of Sports Medicine",
@@ -4861,6 +5294,50 @@
       "Other / Unclassified"
     ],
     "matched_keywords": []
+  },
+  {
+    "id": "doi:10.3389/fsurg.2026.1870972",
+    "title": "Clinical and functional outcomes of the \"Back Door\" technique using greater tuberosity osteotomy for neglected locked anterior shoulder dislocation.",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Prasetia R, Hananto JE, Purwana SZB, Izdihar I, Pravitha CA, Priambudi S, Pradana FH.",
+    "published_date": "2026-12-14",
+    "doi": "10.3389/fsurg.2026.1870972",
+    "pmid": "43249624",
+    "url": "https://doi.org/10.3389/fsurg.2026.1870972",
+    "abstract": "Neglected anterior shoulder dislocation presents significant surgical challenges owing to chronic soft-tissue contracture and distorted anatomy. This study evaluated the clinical and radiographic outcomes of a posterior-access reduction technique using greater tuberosity (GT) osteotomy, which is designed to facilitate reduction while preserving the anterior stabilizing structures. This single-arm case series included 11 patients (12 shoulders) with locked anterior shoulder dislocation of >4 weeks duration treated with GT osteotomy between December 2023 and October 2025. Demographics, radiographic findings, range of motion (ROM), and functional outcomes, including the Visual Analog Scale (VAS), Disabilities of the Arm, Shoulder, and Hand (DASH), and American Shoulder and Elbow Surgeons (ASES) scores, were recorded. The minimum follow-up period was three months. All shoulders achieved successful reduction and maintained glenohumeral congruity. The mean VAS score improved from 7.3 ± 1.7 preoperatively to 1.9 ± 0.9 at 6 months postoperatively (p < 0.001). The DASH score decreased from 81.1 ± 8.5 to 34.3 ± 21.9, whereas the ASES score increased from 16.4 ± 6.5 to 65.7 ± 25.4 at 6 months (both p < 0.001). Significant improvements were also observed in shoulder range of motion at 6 months, including forward flexion (40.0° to 123.9°) and abduction (32.1° to 106.8°) (all p < 0.001). Exploratory 12-month follow-up data (n = 3) demonstrated continued improvement in rotational movements. Radiographic evaluation confirmed union of the greater tuberosity in all cases. GT osteotomy provides a reproducible and effective posterior-access technique for neglected locked anterior shoulder dislocation, enabling safe reduction, adhesion release, and humeral head defect management, while preserving anterior stabilizing structures.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.artd.2026.102239",
+    "title": "Clinical Measurement Accuracy of an Artificial Intelligence-Assisted Computed Tomography-Based Navigation System for Cup Orientation, Leg-Length Discrepancy, and Offset in Total Hip Arthroplasty.",
+    "journal": "Arthroplasty Today",
+    "journal_list": "A",
+    "authors": "Masada Y, Tetsunaga T, Yamada K, Okuda R, Yamamoto T, Matsumoto S, Tetsunaga T, Okazaki Y, Hiranaka T, Ozaki T.",
+    "published_date": "2026-12-14",
+    "doi": "10.1016/j.artd.2026.102239",
+    "pmid": "43248933",
+    "url": "https://doi.org/10.1016/j.artd.2026.102239",
+    "abstract": "An artificial intelligence (AI)-assisted computed tomography (CT)-based navigation system supports preoperative planning for total hip arthroplasty. This study evaluated the accuracy of intraoperative measurements obtained using the AI-assisted CT-based navigation system for cup orientation, leg length discrepancy (LLD), and offset, and preoperative planning time. This retrospective study included 90 patients undergoing 105 total hip arthroplasties with an AI-assisted CT-based navigation system. After exclusions, cup orientation accuracy was assessed in 100 hips and LLD and offset accuracy in 78 hips. Preoperative planning time was recorded in 70 cases. Intraoperative measurements obtained using AI-assisted CT-based navigation system were compared with postoperative CT-based measurements using ZedHip. Absolute errors and proportions within predefined thresholds were calculated. Mean preoperative planning time was 11.86 ± 3.66 min. Mean absolute errors were 1.73 ± 1.42° for radiographic inclination and 1.79 ± 1.43° for radiographic anteversion. Errors were within 5° in 98.0% and 97.0% of hips, respectively, and within 10° in all hips. Mean absolute error was 2.43 ± 2.30 mm for LLD, with 93.6% and 97.4% within 5 and 10 mm, respectively. For offset, mean absolute error was 2.34 ± 1.80 mm, with 97.4% and 98.7% within 5 and 10 mm, respectively. The AI-assisted CT-based navigation system demonstrated clinically acceptable intraoperative measurement accuracy for cup orientation, LLD, and offset compared with postoperative CT-based measurements. AI-assisted preoperative planning was completed in approximately 12 min; however, its potential workflow benefits require validation in future comparative studies.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Digital Orthopaedics & Surgical Technology"
+    ],
+    "matched_keywords": [
+      "preoperative planning"
+    ]
   },
   {
     "id": "doi:10.1016/j.jse.2026.12.008",
@@ -5263,6 +5740,7 @@
     "abstract": "Purpose Autosomal dominant osteopetrosis (ADO) is characterized by impaired bone quality and increased fracture risk, but the relationship between skeletal disease burden and physical function is poorly characterized. We evaluated physical performance and self-reported physical function in adults with ADO and examined whether greater skeletal disease burden was associated with worse function. Methods Cross-sectional data from 48 adults with ADO were compared with 144 age- and sex-matched controls and normative reference data. Performance was assessed using gait speed, grip strength, five-times sit-to-stand (5×-STS), STS power, and six-minute walk distance (6MWD). Function was assessed using the SF-36 Physical Function (PF) and PROMIS PF. Within ADO, disease burden was characterized by lifetime fractures and bone mineral density (BMD), and associations with performance/function were assessed. Results Greater fractures were associated with poorer performance/function for all outcomes except grip strength (rho = -0.38 to -0.55, all q ≤ 0.02). Similar inverse associations were observed with BMD, with the strongest associations between spine BMD and SF-36 and PROMIS PF (rho = -0.61 to -0.68, all q ≤ 0.001). Compared with matched controls, participants with ADO had slower gait, longer 5×-STS time, lower STS power, shorter 6MWD, and lower SF-36 PF and PROMIS PF (all p Conclusions In adults with ADO, greater skeletal disease burden was consistently associated with worse performance and function. These relationships indicate presence of a functional impairment that varies with the skeletal phenotype, providing support for incorporating standardized functional measures in clinical care and future therapeutic trials.",
     "open_access": false,
     "publication_types": [
+      "research-article",
       "Journal Article"
     ],
     "paper_type": "original",
@@ -5725,6 +6203,49 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.3389/fsurg.2026.1958953",
+    "title": "Technical determinants of medial meniscus posterior root repair: suture configuration, fixation strategy, and functional healing.",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Xu S, Pang Y, Xiang G, Zhang K, Sun T.",
+    "published_date": "2026-12-11",
+    "doi": "10.3389/fsurg.2026.1958953",
+    "pmid": "43247033",
+    "url": "https://doi.org/10.3389/fsurg.2026.1958953",
+    "abstract": "Medial meniscus posterior root tear (MMPRT) repair has moved from simple restoration of root continuity toward repair constructs that aim to restore meniscal tension, hoop-stress transmission, and extrusion control. Although transtibial pullout repair remains the reference technique, persistent medial meniscal extrusion (MME), suture cutout, nonanatomic reduction, construct elongation, lax healing, and rehabilitation-related displacement continue to limit structural restoration. This review organizes current evidence around the technical determinants of repair quality. These determinants include the suture-meniscus interface, anatomic reduction, tibial tunnel position, fixation tension, fixation pathway length, local anchor-based fixation, anatomic and nonanatomic all-inside repair, extrusion-control augmentation, and postoperative protection. Time-zero biomechanical strength does not necessarily translate into better clinical healing. We propose that repair success should be assessed through complementary measures of morphological integrity, mechanical stability, extrusion control, clinical outcomes, and long-term joint preservation. Future studies should move beyond comparisons of named techniques and should evaluate how specific construct variables influence dynamic extrusion, repair laxity, cartilage preservation, and long-term joint survival.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.3389/fsurg.2026.1992279",
+    "title": "Short-term observational outcomes of unicondylar knee arthroplasty versus total knee arthroplasty in highly-selected elderly patients with medial compartment osteoarthritis and unconventional morphological features.",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Shi H, Yu S, Xiao X, Wang S, Zhao L, Dai S, Wen Z, Yu T.",
+    "published_date": "2026-12-11",
+    "doi": "10.3389/fsurg.2026.1992279",
+    "pmid": "43247265",
+    "url": "https://doi.org/10.3389/fsurg.2026.1992279",
+    "abstract": "Unicondylar knee arthroplasty (UKA) and total knee arthroplasty (TKA) represent primary surgical interventions for end-stage medial compartment knee osteoarthritis. With evolving surgical techniques, UKA has been increasingly considered for patients presenting with unconventional morphological features that historically were managed with TKA. Short-term comparative evidence regarding safety and efficacy between UKA and TKA in this heterogeneous, non-classic patient population remains inconclusive. This study aimed to compare short-term clinical outcomes between the two procedures among strictly screened patients with diverse unconventional morphological characteristics. In this single-centre retrospective cohort study, 87 consecutive eligible patients undergoing knee arthroplasty (46 UKA, 41 TKA) between 2020-2023 were enrolled. Eligible patients exhibited at least one unconventional morphological feature: varus deformity >15°, flexion contracture >15°, anterior cruciate ligament injury, or severe patellofemoral osteoarthritis. Baseline demographics, perioperative metrics, postoperative complications, change-from-baseline visual analogue scale (VAS) pain scores, range of motion, Hospital for Special Surgery (HSS) scores, Knee injury and Osteoarthritis Outcome Score (KOOS), and patient satisfaction were compared. The pre-specified primary outcome was two-year VAS pain score. Propensity-score matching (PSM) and inverse-probability-of-treatment-weighting (IPTW) were performed as sensitivity analyses to mitigate measured baseline confounding. Compared with TKA, UKA was associated with shorter operative time, less intraoperative blood loss, shorter hospital stays, and a lower rate of mild perioperative complications within the short-term follow-up. At the 2-year follow-up, the UKA group achieved lower pain score (VAS: 0.8 ± 0.7 vs. 1.2 ± 0.9, P = 0.011) and superior functional recovery (HSS: 86.1 ± 4.8 vs. 80.5 ± 5.3, P < 0.001). No revision or implant failure occurred in either group during the limited 2-year observation, however, this zero-event finding cannot support long-term implant-survivorship comparison. TKA achieved more substantial correction of severe coronal varus malalignment. Within this strictly-selected short-term observational cohort, UKA was associated with favorable peri-operative profiles and short-term functional outcomes compared with TKA. These preliminary findings cannot support generalized expansion of UKA indications for patients with unconventional morphological features. Rigorous individualized preoperative risk assessment remains essential. Large-scale multicentre long-term studies are warranted.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.jbiomech.2026.113736",
     "title": "SPEED-UP: artificial intelligence for easy detection of gait alterations in those with chronic ankle instability.",
     "journal": "Journal of Biomechanics",
@@ -5740,6 +6261,28 @@
       "Journal Article"
     ],
     "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.tcr.2026.101510",
+    "title": "Reverse apple-bite fracture: A rare pattern of posteromedial tibial plateau fracture-dislocation with PCL avulsion.",
+    "journal": "Trauma Case Reports",
+    "journal_list": "A",
+    "authors": "Gonçalves Filho GM, Marchan F, Pires RE, Fogagnolo F.",
+    "published_date": "2026-12-11",
+    "doi": "10.1016/j.tcr.2026.101510",
+    "pmid": "43249061",
+    "url": "https://doi.org/10.1016/j.tcr.2026.101510",
+    "abstract": "Posteromedial tibial plateau rim fractures are uncommon injuries typically associated with ligamentous ruptures, most often involving the anterior cruciate ligament. An even rarer pattern is their association with posterior cruciate ligament (PCL) injury. We report two cases of knee fracture-dislocation characterized by a posteromedial rim fracture associated with PCL avulsion, a pattern we describe as a \"reverse apple-bite fracture.\" Both cases resulted from a hyperextension-valgus trauma mechanism and presented with significant displacement of the osteochondral fragment. In one case, medial collateral ligament injury and anterior displacement of the fragment were observed. Diagnosis was established using radiographs and computed tomography, with MRI performed in one case. Surgical management consisted of open reduction and internal fixation of the posteromedial fragment and repair of the PCL avulsion with screws. Functional outcomes were satisfactory, with mild residual limitations at mid- to long-term follow-up. These cases highlight the importance of early recognition of this rare injury pattern and its association with ligamentous structures, as prompt surgical management may reduce the risk of chronic instability and degenerative joint changes.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
     "categories": [
       "Other / Unclassified"
     ],
@@ -5806,6 +6349,70 @@
       "Journal Article"
     ],
     "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.3389/fsurg.2026.1928002",
+    "title": "Orthogonal dual-plate fixation with autologous iliac bone grafting and platelet-rich plasma for humeral shaft nonunion: a retrospective case series.",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Zhong Z, Teng L, Liu DH, Zhong G.",
+    "published_date": "2026-12-11",
+    "doi": "10.3389/fsurg.2026.1928002",
+    "pmid": "43247991",
+    "url": "https://doi.org/10.3389/fsurg.2026.1928002",
+    "abstract": "Humeral shaft nonunion after previous surgery may require revision of both fixation and local biological support. This study describes outcomes after orthogonal dual-plate fixation combined with autologous iliac bone grafting and platelet-rich plasma (PRP). This retrospective case series included 13 patients admitted between June 2019 and June 2022 for treatment of humeral shaft nonunion. Operative characteristics, union, complications, and preoperative and final-follow-up Neer shoulder, Mayo Elbow Performance Score (MEPS), and Disabilities of the Arm, Shoulder and Hand (DASH) scores were summarized descriptively. There was no control group. The mean age was 31.4 years (range, 18-65). Mean operative time was 128.6 min, and mean recorded blood loss was 410.5 mL. All 13 patients achieved reported union at a mean of 7.8 months (range, 5-11), with mean follow-up of 16.0 months among the 12 patients with ascertainable durations (range, 12-20). No implant loosening, implant breakage, or refracture was reported after the index revision. One patient had a wound infection with implant exposure. One radial nerve deficit was present before revision, and one developed postoperatively; recovery was reported in both. Mean Neer scores were 71.31 before surgery and 88.46 at final follow-up; corresponding MEPS values were 70.38 and 86.15, and DASH values were 26.03 and 14.49. Union and favorable functional trends were observed after this combined revision procedure in a small, selected case series. These findings do not establish superiority over single-plate fixation with bone grafting or an independent benefit of PRP. Controlled studies are required to determine the contribution of each treatment component.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.3389/fsurg.2026.1991187",
+    "title": "Non-dominant extremity involvement is associated with inter-side sensory differences at postoperative evaluation after tendon repair.",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Çalışkan Uçkun A, Kalındamar U, Özdemir N, Öztürk Öterbülbül B, Önel Y, İnce B, Akçay Ş, Yener Ö.",
+    "published_date": "2026-12-11",
+    "doi": "10.3389/fsurg.2026.1991187",
+    "pmid": "43247590",
+    "url": "https://doi.org/10.3389/fsurg.2026.1991187",
+    "abstract": "Digital sensory differences may be detected during postoperative evaluation in patients with isolated tendon injuries, even when preoperative clinical sensory examination is normal. This study aimed to evaluate digital sensory function after isolated flexor or extensor tendon repair and to identify factors associated with inter-side sensory differences. In this prospective observational study, 56 patients with clinically preserved preoperative light touch sensation were assessed at least 8 weeks after tendon repair. In flexor tendon injuries, digital nerve continuity was additionally confirmed intraoperatively. Sensory function was evaluated using the Semmes-Weinstein monofilament test, with the corresponding contralateral digit serving as an internal control. Factors associated with inter-side sensory differences were examined using multivariable logistic regression. A monofilament-detected inter-side sensory difference was identified in 14 patients (25%), all of whom also demonstrated reduced light touch sensation on postoperative clinical examination. In group comparisons, patients with sensory differences had a higher body mass index, a longer interval from surgery to evaluation, and more frequent involvement of the non-dominant extremity. In multivariable analysis, non-dominant extremity involvement was independently associated with the presence of a monofilament-detected sensory difference; injury to the dominant extremity was associated with lower odds of a sensory difference compared with injury to the non-dominant extremity (OR = 0.21, 95% CI: 0.05-0.86). Inter-side sensory differences were detected during postoperative evaluation in a subset of patients with clinically preserved preoperative sensation. Non-dominant extremity involvement was independently associated with sensory differences, although the underlying mechanisms remain uncertain. These findings support systematic sensory assessment after tendon repair and highlight the need for further prospective studies incorporating baseline quantitative sensory testing and longitudinal follow-up.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.3389/fsurg.2026.2010645",
+    "title": "Functional reinterpretation of the long head of the biceps tendon: a tension-dependent framework for shoulder stability and reconstruction.",
+    "journal": "Frontiers in Surgery",
+    "journal_list": "A",
+    "authors": "Wu W, Li H, Zhong Y, Ran L, Fu Y, Guan T, Bao D.",
+    "published_date": "2026-12-11",
+    "doi": "10.3389/fsurg.2026.2010645",
+    "pmid": "43248286",
+    "url": "https://doi.org/10.3389/fsurg.2026.2010645",
+    "abstract": "The long head of the biceps tendon (LHBT) has conventionally been treated as a dispensable pain generator and is routinely sacrificed through tenotomy or tenodesis. Emerging biomechanical evidence supports a fundamental reappraisal. The LHBT contributes to glenohumeral stability through passive tension and restraint of humeral head translation, and in rotator cuff insufficiency its compensatory tension partially restores joint centering. The biceps pulley complex maintains the tendon within the intertubercular groove and is frequently compromised in progressive rotator cuff pathology. Surgical strategies range from pain-oriented tenotomy and tension-preserving tenodesis to superior capsular reconstruction (SCR), in which the LHBT serves as a vascularized local autograft providing both humeral head depression and static restraint against superior migration. Intraoperative tension control, however, remains subjective and unstandardized. Finite element analysis is maturing into a validated and increasingly patient-specific simulation platform, although viscoelastic decay of the initial tension and fixation-interface failure remain insufficiently modeled. Integrating joint-level biomechanics with cellular mechanobiology, we propose the tensional homeostasis window (THW) as a testable conceptual framework whose bounds are defined in measurable terms: a minimum restraining preload, ceilings set by cartilage contact pressure, graft strain, and fixation-interface limits, and an explicit tension-decay trajectory, with the possibility of an empty window when restraint demands exceed what the tissues can safely bear. This perspective applies specifically to tendons that retain load-bearing capacity; for severely degenerated tendons, tenotomy remains an appropriate and often preferable option. Recognizing the LHBT as a tension-modulating stabilizer reframes surgical decision-making in complex shoulder disorders.",
+    "open_access": false,
+    "publication_types": [
+      "Review",
+      "Journal Article"
+    ],
+    "paper_type": "review",
     "categories": [
       "Other / Unclassified"
     ],
@@ -6113,6 +6720,28 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.tcr.2026.101508",
+    "title": "Staged talocrural arthrodesis using the induced membrane technique with partial preservation of subtalar motion for infected pilon fracture nonunion: A case report.",
+    "journal": "Trauma Case Reports",
+    "journal_list": "A",
+    "authors": "Ota S, Watanabe Y, Sasaki G, Yasui Y, Yamashita S, Arakawa K, Honda A, Saka N, Kawano H.",
+    "published_date": "2026-12-10",
+    "doi": "10.1016/j.tcr.2026.101508",
+    "pmid": "43249347",
+    "url": "https://doi.org/10.1016/j.tcr.2026.101508",
+    "abstract": "Infected nonunion after a pilon fracture with extensive bone loss is a difficult limb-salvage problem, particularly when talocrural arthrodesis is required but complete subtalar arthrodesis is clinically undesirable. We report a 41-year-old man with infected nonunion and extensive bone loss after an open pilon fracture. Methicillin-resistant Staphylococcus aureus had been isolated from deep tissue cultures at the previous hospital, whereas deep tissue cultures obtained at our institution were negative. After radical debridement, a vancomycin-loaded polymethylmethacrylate spacer and temporary retrograde Steinmann pin fixation were used in the first stage. Six weeks later, the spacer was removed, and talocrural arthrodesis was performed with retrograde intramedullary nail fixation, using the induced membrane technique for bone defect reconstruction. Complete subtalar arthrodesis was intentionally avoided. At 5 years after surgery, infection had not recurred, bony union was achieved, and the patient walked without pain or assistive devices. Approximately 15 degrees of residual hindfoot motion was observed clinically and on dynamic lateral ankle radiographs, suggesting preservation of some subtalar mobility. This staged strategy may warrant consideration in selected patients with infected pilon fracture nonunion and extensive bone loss when avoidance of complete subtalar arthrodesis is clinically desirable.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1016/j.tcr.2026.101504",
     "title": "Spontaneous osteogenesis in a traumatic brain-injured patient with a five-centimetre segmental tibial bone defect following an open lower leg fracture.",
     "journal": "Trauma Case Reports",
@@ -6329,6 +6958,28 @@
     "matched_keywords": []
   },
   {
+    "id": "doi:10.1016/j.tcr.2026.101472",
+    "title": "Limited internal fixation and circular external fixation for a tibial pilon fracture with an irremovable 30-year-old intramedullary nail: A case report.",
+    "journal": "Trauma Case Reports",
+    "journal_list": "A",
+    "authors": "Eda Y, Iwasashi M, Yanagisawa Y, Homma Y.",
+    "published_date": "2026-12-10",
+    "doi": "10.1016/j.tcr.2026.101472",
+    "pmid": "43248998",
+    "url": "https://doi.org/10.1016/j.tcr.2026.101472",
+    "abstract": "Treatment of tibial pilon fractures is technically demanding, particularly when complicated by retained implants from previous surgeries. We present a rare case of a comminuted tibial pilon fracture involving an irremovable intramedullary nail implanted 30 years prior. The fracture was successfully managed using Limited Internal Fixation with an External Fixator (LIFEF), combining low-profile mini-plates and a circular external fixator (CEF). A 49-year-old man sustained a comminuted left tibial pilon fracture (AO/OTA 43C3.1) and multiple concomitant injuries following a 5-m fall. He had a retained tibial nail from a tibial shaft fracture sustained 30 years prior. Intraoperative attempts at nail removal were abandoned due to strong osseous integration. To achieve anatomical articular reduction without risking iatrogenic injury from forced nail removal, we employed the LIFEF method. Low-profile mini-plates were utilized for articular reduction, while a CEF provided definitive mechanical stability. Bone union was confirmed at 6 months postoperatively. At the 1-year follow-up, the patient was able to ambulate independently despite slight residual pain. The LIFEF technique offered a viable salvage solution for this complex trauma, enabling anatomical reduction and stable fixation while avoiding the risks associated with the forceful extraction of a strongly adherent implant. This hybrid approach serves as a valuable surgical option for pilon fractures complicated by retained intramedullary implants.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
     "id": "doi:10.1302/2633-1462.712.bjo-2026-0314.r1",
     "title": "Is the dynamic extension test an accurate clinical test of a complete anterior cruciate ligament injury? : a prospective blinded study.",
     "journal": "Bone & Joint Open",
@@ -6388,6 +7039,50 @@
       "Journal Article"
     ],
     "paper_type": "original",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.tcr.2026.101500",
+    "title": "Femoral diaphyseal fracture associated with pole dancing: A case report.",
+    "journal": "Trauma Case Reports",
+    "journal_list": "A",
+    "authors": "Martonovich N, Shalom R, Shadmi N, Behrbalk E.",
+    "published_date": "2026-12-10",
+    "doi": "10.1016/j.tcr.2026.101500",
+    "pmid": "43248955",
+    "url": "https://doi.org/10.1016/j.tcr.2026.101500",
+    "abstract": "Pole dance is a physically demanding discipline that combines strength, flexibility, and acrobatic maneuvers, while also exposing participants to a risk of falls from height and an increasingly recognized spectrum of musculoskeletal injuries. While most reported injuries are overuse-related, severe traumatic injuries may also occur. We present a rare case of spiral femoral diaphyseal fracture in a 20-year-old female recreational intermediate pole dancer who developed acute right thigh pain and inability to bear weight while performing a \"ballerina spin\", without falling or sustaining direct trauma. Plain radiographs confirmed a spiral mid-diaphyseal fracture of the right femur. The patient was treated surgically with retrograde intramedullary nailing and showed favorable early recovery, with progressive functional improvement and radiographic callus formation at 2 months. This case suggests that certain pole-dance maneuvers may expose the femur to substantial torsional loading when one lower limb is anchored around the pole while the body continues to rotate. Although rare, femoral shaft fracture should be recognized as a potential indirect torsional injury in pole dance.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.tcr.2026.101499",
+    "title": "Emergent resuscitative hysterotomy for severe maternal trauma with uterine rupture and pelvic ring fracture in late pregnancy.",
+    "journal": "Trauma Case Reports",
+    "journal_list": "A",
+    "authors": "Fukuyama Y, Nakamura S, Ogawa A, Ueda T, Yasumatsu H, Mashiko K, Fukagawa T, Hara Y.",
+    "published_date": "2026-12-10",
+    "doi": "10.1016/j.tcr.2026.101499",
+    "pmid": "43249044",
+    "url": "https://doi.org/10.1016/j.tcr.2026.101499",
+    "abstract": "Severe trauma during late pregnancy is rare but challenging because simultaneous resuscitation of the mother and fetus is required, often under time-critical conditions and with limited evidence to guide management. We report a case of third-trimester maternal trauma complicated by traumatic uterine rupture and an unstable pelvic ring fracture following a motor vehicle collision. Specifically, a 21-year-old primigravida at 38 weeks' gestation arrived in profound hemorrhagic shock with a positive focused assessment with sonography for trauma and pelvic instability. Early prehospital communication enabled the immediate mobilization of obstetric, pediatric, trauma, orthopedic, radiology, and critical care teams. Resuscitative emergency hysterotomy was initiated 13 min after hospital arrival, revealing massive hemoperitoneum and uterine rupture with fetal extrusion into the peritoneal cavity. Although delivery was achieved within 15 min, the neonate was in cardiopulmonary arrest and could not be resuscitated. Maternal hemorrhage was controlled through uterine repair, aortic occlusion, massive transfusion, external pelvic fixation, and transcatheter arterial embolization. Definitive pelvic fixation was performed subsequently, and the patient ultimately achieved full functional recovery with preserved fertility. This case highlights the importance of early multidisciplinary coordination, decisive leadership, and consideration of pregnancy-specific physiology in managing severe maternal trauma. Although the fetus did not survive, rapid resuscitative hysterotomy before maternal cardiac arrest likely contributed to maternal survival. Additionally, early integration of psychiatric support facilitated psychological recovery after stillbirth. Comprehensive trauma care in pregnancy must address life-threatening injuries and long-term functional and psychological outcomes.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
     "categories": [
       "Other / Unclassified"
     ],
@@ -8091,6 +8786,28 @@
       "Other"
     ],
     "paper_type": "other",
+    "categories": [
+      "Other / Unclassified"
+    ],
+    "matched_keywords": []
+  },
+  {
+    "id": "doi:10.1016/j.tcr.2026.101465",
+    "title": "C. acnes infection in tibia non-union: A case series.",
+    "journal": "Trauma Case Reports",
+    "journal_list": "A",
+    "authors": "McDonald JC, Renterghem J, Rice S, Pascal SC.",
+    "published_date": "2026-12-08",
+    "doi": "10.1016/j.tcr.2026.101465",
+    "pmid": "43249250",
+    "url": "https://doi.org/10.1016/j.tcr.2026.101465",
+    "abstract": "Cutibacterium acnes (C. acnes) is a common organism found in human skin flora. It is a relatively common organism causing infection in upper extremity orthopedic surgeries. However, it does cause indolent infections in the lower extremity that can lead to non-union. In this case series we present three patients who were all found to have non-unions that had positive operating room (OR) cultures for C. acnes. All three initially presented with open fractures. There was suspicion for infection pre-operatively in only one of the patients. Two of the patients were treated with staged procedures involving intramedullary (IM) nail removal, antibiotic cement coated nail and antibiotic cement spacer placement followed by exchange nail, spacer removal, and bone grafting to employ the induced membrane technique. The third was treated with an exchange nail, nail diameter increase, and compression at the fracture site. All three patients received six weeks of intravenous antibiotics and all three healed their non-unions. C. acnes is a relatively uncommon cause of infected non-union in the lower extremity. In this series we show three patients treated with two different modalities. Though C. acnes infection is an uncommon cause of lower extremity infected non-union, orthopedic surgeons must keep it in their differential to appropriately work up and treat these infections.",
+    "open_access": false,
+    "publication_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "paper_type": "case",
     "categories": [
       "Other / Unclassified"
     ],
