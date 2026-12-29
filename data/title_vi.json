@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-28T23:25:58+00:00",
+  "updated_at_utc": "2026-12-29T08:27:10+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6909,6 +6909,138 @@
     "doi:10.1097/corr.0000000000004257": {
       "en": "CORR Insights®: Do Upper-limb Shortening Procedures That Preserve Hand Function in Patients With Large Upper-limb Sarcomas Improve Functional and Patient-reported Outcomes Compared With Amputation?",
       "vi": "Thực hiện các thủ tục giảm giá trên có bảo tồn Hàm Tay trong Bệnh nhân với Sarse trên cao cải thiện hàm và kết quả bệnh nhân so sánh với Aputation?"
+    },
+    "doi:10.1371/journal.pone.0361624": {
+      "en": "Immediate orthotic effects of tibialis anterior electrical stimulation on gait parameters and lower-limb joint kinematics in patients with mild stroke-induced foot drop: A pilot study.",
+      "vi": "Hiệu ứng kháng sinh ngay lập tức của tibialis phía trước điện kích thích các tham số gait và động cơ khớp dưới trong các bệnh nhân với giảm nhẹ do đột quỵ chân: một nghiên cứu phi công."
+    },
+    "doi:10.1097/corr.0000000000004256": {
+      "en": "CORR Insights®: How Does Hematopoietic Stem Cell Gene Therapy Affect Hip Dysplasia in Mucopolysaccharidosis Type I Hurler Syndrome? Radiological Outcomes at a Minimum 4-Year Follow-up.",
+      "vi": "Bệnh viện tâm thần Hematopoetic Stem Gene Therapy ảnh hưởng thế nào đến Hip Dyslapsia ở Mucopolysacrigosis Type I Hurler?"
+    },
+    "doi:10.1177/19417381261508244": {
+      "en": "Prevalence of Generalized Joint Hypermobility and Its Relationship to Injury in Competitive Swimmers.",
+      "vi": "Sự ưu tiên của sự gia nhập đa sắc tộc và mối quan hệ với sự khai man trong những người bơi lội."
+    },
+    "doi:10.1002/ars2.70180": {
+      "en": "ChatGPT Provides More Accurate Information on Anterior Cruciate Ligament Reconstruction in English Than in Non-English Languages.",
+      "vi": "ChatGPT cung cấp thêm thông tin chính xác hơn về việc tái xây dựng lại khu vực bị đóng đinh trong tiếng Anh hơn là trong ngôn ngữ không phải tiếng Anh."
+    },
+    "doi:10.1016/j.ejrad.2026.113439": {
+      "en": "Quantitative CT and related image analyses for body composition and skeletal assessment in type 2 diabetes mellitus: A narrative review.",
+      "vi": "Chụp cắt lớp định lượng và phân tích hình ảnh liên quan đến cấu trúc cơ thể và đánh giá xương trong loại 2 đường tiểu đường: một bài kiểm tra tường thuật."
+    },
+    "doi:10.1002/jeo2.71044": {
+      "en": "Patient-specific instrumentation in cadaveric multiligament knee reconstruction: Inter-tunnel relationships and limited accuracy of tunnel placement.",
+      "vi": "Thiết bị đặc trưng của bệnh nhân trong việc tái tạo đầu gối đa dạng tử thi: các mối quan hệ gián tiếp với nhau và hạn chế sự chính xác của vị trí đường hầm."
+    },
+    "doi:10.1002/jeo2.71031": {
+      "en": "Outcomes of total knee arthroplasty in obese patients with and without preoperative weight loss: A systematic review.",
+      "vi": "Kết quả của toàn bộ động mạch đầu gối trong bệnh nhân béo phì và không giảm cân trước khi phẫu thuật: một bài phê bình có hệ thống."
+    },
+    "doi:10.1002/jeo2.71053": {
+      "en": "Meniscal tissue quality and tear chronicity in work-related knee injuries: Arthroscopic, magnetic resonance imaging and histopathological findings.",
+      "vi": "Chất lượng mô Meniscal và co lại trong các vết thương liên quan đến đầu gối làm việc: Arthrcocic, hình ảnh cộng hưởng từ và các phát hiện ngoại cảm."
+    },
+    "doi:10.1002/jeo2.71041": {
+      "en": "High patient-acceptable symptom state at minimum 2-year follow-up after medial meniscus posterior root repair with centralisation for the extruded meniscus.",
+      "vi": "Triệu chứng cao có thể chấp nhận ở mức ít nhất 2 năm sau khi bệnh nhân phục hồi cơ thể sau khi truyền thông phục hồi cơ thể bằng cách tập trung cho bệnh nhân."
+    },
+    "doi:10.1002/jeo2.71030": {
+      "en": "Football-related anterior cruciate ligament ruptures over 14 years: Stable injury profiles, increasingly documented concomitant injuries and evolving surgical management.",
+      "vi": "Bóng bầu dục liên quan đến các vết vỡ dây chằng trong suốt 14 năm: các hồ sơ chấn thương ổn định, ngày càng được ghi nhận là bị thương tích và tiến hành quản lý phẫu thuật."
+    },
+    "doi:10.1002/jeo2.71038": {
+      "en": "Combined all-inside ankle and subtalar arthroscopy for anatomic repair of the anterior talofibular and calcaneofibular ligaments: A cadaveric feasibility study.",
+      "vi": "Kết hợp tất cả bên trong mắt cá chân và bên dưới xương hô hấp nhân tạo cho việc sửa chữa tế bào thần kinh của tế bào thần kinh não trước và các dây chằng của tử cung: một nghiên cứu về khả năng xác chết."
+    },
+    "doi:10.1002/jeo2.71019": {
+      "en": "Bone marrow aspirate concentrate injections for the treatment of knee osteoarthritis: A systematic review and meta-analysis.",
+      "vi": "Tủy xương tập trung tiêm để điều trị viêm xương đầu gối: kiểm tra hệ thống và phân tích dị ứng."
+    },
+    "doi:10.1002/jeo2.71049": {
+      "en": "Bone marrow aspirate concentrate and stromal vascular fraction display distinct profiles and differentially modulate osteoarthritic synovial fibroblast inflammation in vitro.",
+      "vi": "Tủy xương tập trung và phân số mạch nội soi hiển thị các hồ sơ riêng biệt và các phân số khác nhau khác nhau khác nhau và các dấu hiệu khác nhau khác nhau của chứng viêm khớp sợi thần kinh hình thành trong vitro."
+    },
+    "doi:10.1002/jeo2.71054": {
+      "en": "A more distal initial femoral tunnel position might be associated with excessive migration after primary double-bundle anterior cruciate ligament reconstruction.",
+      "vi": "Một vị trí đường hầm đầu tiên khác có thể liên quan đến việc di cư quá mức sau khi tái tạo lại dây chằng hai chân trước."
+    },
+    "doi:10.70352/scrj.cr.26-0847": {
+      "en": "Delayed Pneumothorax Associated with an Intrathoracic Bony Projection during Rib Fracture Healing: A Case Report.",
+      "vi": "Bị trì hoãn trong quá trình chữa lành vết thương: Một bản tường trình."
+    },
+    "doi:10.7717/peerj.21971": {
+      "en": "Kinesio tape versus dynamic tape: effects on ankle and knee biomechanics during a side-cutting task in young adult males.",
+      "vi": "Băng Kinesio đấu với băng năng động: tác động lên mắt cá chân và đầu gối trong một nhiệm vụ cắt phụ ở nam trưởng thành."
+    },
+    "doi:10.1016/j.ijotn.2026.101349": {
+      "en": "Efficacy of a novel ERAS Dual-Track nursing protocol on postoperative recovery following clavicle fracture management: A retrospective cohort study.",
+      "vi": "Giải phẫu của một cuốn tiểu thuyết ERAS Dual-Track trong quá trình phục hồi sau khi giải phẫu sau khi quản lý xương gãy xương: một nghiên cứu hồi tưởng của quân đội."
+    },
+    "doi:10.1016/j.artd.2026.102203": {
+      "en": "Treatment of Recurrent Hip Dislocation Following Total Hip Arthroplasty Using Cerclage Augmentation.",
+      "vi": "Điều trị sự suy thoái khuynh hướng tạm thời sau toàn bộ hip Artroplasty sử dụng Cerclage Augmentation."
+    },
+    "doi:10.1016/j.artd.2026.102241": {
+      "en": "Hemiarthroplasty in Geriatric Femoral Neck Fracture Patients With Type II Diabetes: Lower Complication Rates Associated With Preoperative Glucagon Like Peptide-1 Receptor Agonist Utilization.",
+      "vi": "Bệnh nhân mắc bệnh xơ cứng cổ thuộc hệ thần kinh bạch huyết (Hemiartrotrotroplasy in Geriatric Fecital fecy) với kiểu II Diabetes: Tỷ lệ hợp tác thấp với Preltic Glucagon giống như Peptide-1 Receptor Agonist Utition."
+    },
+    "doi:10.3389/fsurg.2026.1943446": {
+      "en": "Contemporary lateral extra-articular tenodesis in high-risk anterior cruciate ligament reconstruction: indications, surgical principles, and clinical evidence.",
+      "vi": "Sự giải phẫu ngoại khóa mở rộng với khả năng tái tạo dây chằng trước có rủi ro cao: dấu hiệu, nguyên tắc phẫu thuật, và bằng chứng lâm sàng."
+    },
+    "doi:10.3389/fsurg.2026.1870972": {
+      "en": "Clinical and functional outcomes of the \"Back Door\" technique using greater tuberosity osteotomy for neglected locked anterior shoulder dislocation.",
+      "vi": "Kết quả y tế và chức năng của kỹ thuật \"cửa sau\" sử dụng sự phân hủy ống lớn hơn cho việc bị bỏ bê việc cắt bỏ vai trước."
+    },
+    "doi:10.1016/j.artd.2026.102239": {
+      "en": "Clinical Measurement Accuracy of an Artificial Intelligence-Assisted Computed Tomography-Based Navigation System for Cup Orientation, Leg-Length Discrepancy, and Offset in Total Hip Arthroplasty.",
+      "vi": "Tính chính xác y tế của một hệ thống định vị trái phép nhân tạo-sự hỗ trợ của trí thông minh nhân tạo-nhân tạo-Bastography cho dự án Cup Định hướng, môn kỉ luật Leg-Lingththththath, và bù đắp trong tổng bộ hip Artroplasty."
+    },
+    "doi:10.3389/fsurg.2026.1958953": {
+      "en": "Technical determinants of medial meniscus posterior root repair: suture configuration, fixation strategy, and functional healing.",
+      "vi": "Các nhà kỹ thuật quyết định về việc chữa bệnh từ rễ cây trung tâm: cấu hình khâu, chiến lược sửa chữa và chữa lành chức năng."
+    },
+    "doi:10.3389/fsurg.2026.1992279": {
+      "en": "Short-term observational outcomes of unicondylar knee arthroplasty versus total knee arthroplasty in highly-selected elderly patients with medial compartment osteoarthritis and unconventional morphological features.",
+      "vi": "Kết quả quan sát ngắn hạn của các tác phẩm nghệ thuật đầu gối đơn bào so với toàn bộ nghệ thuật đầu gối trong các bệnh nhân cao tuổi được bầu chọn cao tuổi với viêm khớp trung bình và tính năng hình thái khác thường."
+    },
+    "doi:10.1016/j.tcr.2026.101510": {
+      "en": "Reverse apple-bite fracture: A rare pattern of posteromedial tibial plateau fracture-dislocation with PCL avulsion.",
+      "vi": "gãy trái táo ngược: một mẫu hiếm có của vùng cao nguyên xương mông bị nứt xương cùng với sự giãn nở của PCL."
+    },
+    "doi:10.3389/fsurg.2026.1928002": {
+      "en": "Orthogonal dual-plate fixation with autologous iliac bone grafting and platelet-rich plasma for humeral shaft nonunion: a retrospective case series.",
+      "vi": "Kết hợp hai bảng với các khớp xương tự động ghép và các mẫu plasma giàu có cho việc không phát âm trục thần kinh: một loạt các trường hợp hồi tưởng."
+    },
+    "doi:10.3389/fsurg.2026.1991187": {
+      "en": "Non-dominant extremity involvement is associated with inter-side sensory differences at postoperative evaluation after tendon repair.",
+      "vi": "Sự tham gia không giới hạn ở cực bắc liên quan đến sự khác biệt về cảm xúc liên-bên nhau tại đánh giá sau khi phẫu thuật sau khi sửa chữa gân."
+    },
+    "doi:10.3389/fsurg.2026.2010645": {
+      "en": "Functional reinterpretation of the long head of the biceps tendon: a tension-dependent framework for shoulder stability and reconstruction.",
+      "vi": "Sự giải thích hàm số của đầu dài của gân bắp tay: một khuôn khổ phụ thuộc vào sự ổn định vai và tái tạo."
+    },
+    "doi:10.1016/j.tcr.2026.101508": {
+      "en": "Staged talocrural arthrodesis using the induced membrane technique with partial preservation of subtalar motion for infected pilon fracture nonunion: A case report.",
+      "vi": "Hệ thần kinh hóa giai đoạn bằng cách sử dụng kỹ thuật màng cảm ứng với một phần bảo tồn chuyển động phụ của pilon bị gãy không phải là dấu hiệu: một báo cáo về trường hợp."
+    },
+    "doi:10.1016/j.tcr.2026.101472": {
+      "en": "Limited internal fixation and circular external fixation for a tibial pilon fracture with an irremovable 30-year-old intramedullary nail: A case report.",
+      "vi": "hạn chế sự cố định nội bộ và sự cố định hình tròn bên ngoài cho một vết nứt xương sống với một cái đinh 30 năm tuổi không thể lay chuyển được: một báo cáo."
+    },
+    "doi:10.1016/j.tcr.2026.101500": {
+      "en": "Femoral diaphyseal fracture associated with pole dancing: A case report.",
+      "vi": "Chứng nứt xương chân liên quan đến nhảy múa cột: một báo cáo."
+    },
+    "doi:10.1016/j.tcr.2026.101499": {
+      "en": "Emergent resuscitative hysterotomy for severe maternal trauma with uterine rupture and pelvic ring fracture in late pregnancy.",
+      "vi": "Hệ thần kinh ruột hồi sinh cho chấn thương nghiêm trọng của người mẹ bị vỡ xương chậu và vỡ xương chậu sau khi mang thai."
+    },
+    "doi:10.1016/j.tcr.2026.101465": {
+      "en": "C. acnes infection in tibia non-union: A case series.",
+      "vi": "Nhiễm trùng hạch C. không nhiễm trùng tibia: một chuỗi trường hợp."
     }
   }
 }
