@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-30T20:19:09+00:00",
+  "updated_at_utc": "2026-12-31T08:00:57+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -7161,6 +7161,86 @@
     "doi:10.3389/fsurg.2026.1933686": {
       "en": "Uni-portal non-coaxial spinal endoscopic resection of thoracic intraspinal and extraspinal schwannomas: a case series of 4 patients and description of a novel surgical technique.",
       "vi": "Một loạt 4 bệnh nhân và mô tả về kỹ thuật phẫu thuật mới."
+    },
+    "PMC:PMC13917633": {
+      "en": "One-year outcomes after surgery within 48 hours of admission for acute hip fractures occurring 1–3 months after ischemic stroke diagnosis: an exploratory retrospective cohort study",
+      "vi": "Kết quả một năm sau khi phẫu thuật trong vòng 48 giờ thừa nhận gãy xương hông cấp tính xảy ra 1–3 tháng sau khi chẩn đoán đột quỵ thiếu máu cục bộ: một nghiên cứu thăm dò cơ quan thám hiểm"
+    },
+    "doi:10.1016/j.joca.2026.12.016": {
+      "en": "circMED13L exacerbates obesity-related osteoarthritis by promoting PURA proteasomal degradation.",
+      "vi": "Viêm màng não liên quan đến béo phì bằng cách thúc đẩy sự thoái hóa pURA proteasamal."
+    },
+    "doi:10.1016/j.knee.2026.104734": {
+      "en": "Tibial post fractures following first-generation JOURNEY I bicruciate-stabilized total knee arthroplasty: a retrospective cohort study.",
+      "vi": "Những vết gãy sau khi thế hệ đầu tiên JOURNEY tôi bị vỡ toàn bộ động mạch đầu gối: một nghiên cứu hồi tưởng của quân đội."
+    },
+    "doi:10.1097/prs.0000000000013696": {
+      "en": "The Thin TDAP Flap for Microvascular Lower Extremity Reconstruction.",
+      "vi": "Cuộc tái xây dựng vi mạch TDAP của vi mạch hạ cấp."
+    },
+    "doi:10.1177/19386400261516901": {
+      "en": "Short- and Long-Term Complications Following Ankle Fracture Surgery By Surgeon Specialty: An Analysis of the PearlDiver National Healthcare Claims Database.",
+      "vi": "Một phân tích về chăm sóc sức khỏe quốc gia PearlDiver."
+    },
+    "doi:10.1111/os.70476": {
+      "en": "Revision Surgery After Failed Anterior Cruciate Ligament Reconstruction: Techniques, Outcomes, Return to Sport, and Complications. A Systematic Review.",
+      "vi": "Cuộc phẫu thuật tái khám phá sau khi thất bại."
+    },
+    "doi:10.1016/j.jbspin.2026.106201": {
+      "en": "How Neuroimaging can help to understand and manage Chronic Pain in Inflammatory Rheumatic Diseases.",
+      "vi": "Làm thế nào việc thụ tinh thần kinh có thể giúp hiểu và kiểm soát được cơn đau kinh niên trong các bệnh viêm màng não."
+    },
+    "doi:10.1016/j.jsurg.2026.104303": {
+      "en": "Cognitive Friction and Orthopedic Judgment: Explanatory Depth, Effortful Thought, and Decision Quality.",
+      "vi": "Sự phối hợp giữa ma túy và sự phán xét chỉnh hình: Độ sâu, suy nghĩ đầy cố gắng và chất lượng quyết định."
+    },
+    "doi:10.1097/corr.0000000000004255": {
+      "en": "CORR® Curriculum-Orthopaedic Education: Does Residency Program Size Matter?",
+      "vi": "Sự giáo dục về tính chất của hệ thống giáo dục trình tự phục hồi có quan trọng không?"
+    },
+    "PMC:PMC13917764": {
+      "en": "Patient‐Specific Instrumentation‐Assisted Distal Femoral Extension Osteotomy With Concomitant Patellar Tendon Advancement for Fixed Knee Flexion Contracture in a Child With Cerebral Palsy and Crouch Gait: A Case Report",
+      "vi": "Bệnh nhân đặc biệt bị chứng rối loạn tâm thần khi bị rối loạn chức năng mở rộng ngoại luân, với sự tiến bộ của Patellar Tendon cho hợp đồng liên tục Flexion trong một đứa trẻ với trẻ bị chứng rối loạn thần kinh phân liệt và Crouch Gait: Một bản tường trình của tòa án"
+    },
+    "doi:10.1002/ccr3.74183": {
+      "en": "Patient-Specific Instrumentation-Assisted Distal Femoral Extension Osteotomy With Concomitant Patellar Tendon Advancement for Fixed Knee Flexion Contracture in a Child With Cerebral Palsy and Crouch Gait: A Case Report.",
+      "vi": "Bệnh nhân-Specifation Distal Fecitic Extal Fecitic hoạt động cắt ngang với sự tiến bộ của Patellar Tendon cho hợp đồng liên tục Flexeion trong một đứa trẻ với Cerebral Palsy và Crouch Gait: Một bản tường trình."
+    },
+    "doi:10.1016/j.jbiomech.2026.113769": {
+      "en": "Abnormal flexion-extension range and associated coupling in the degenerative cervical spine: a kinematic study using dual-plane X-ray imaging.",
+      "vi": "Một cuộc nghiên cứu động vật bằng cách sử dụng hình ảnh tia X-quang hai mặt và liên kết với nhau trong xương sống thoái hóa: một cuộc nghiên cứu về động cơ học."
+    },
+    "doi:10.1016/j.jbiomech.2026.113763": {
+      "en": "Achilles tendon and plantar fascia in older runners: Sex differences in MRI characteristics and acute footwear effects on loading.",
+      "vi": "Achilles xu hướng và thực vật phát xít trong các cuộc chạy đua cũ: sự khác biệt về tình dục về đặc tính MRI và tác dụng chân dài khi nạp đạn."
+    },
+    "doi:10.1016/j.injury.2026.114054": {
+      "en": "What happens to the survivors? Quality of life, functional outcomes, and return to work after pelvic and acetabular fractures in patients with polytrauma in India.",
+      "vi": "Điều gì xảy ra với những người sống sót? và trở lại làm việc sau khi bị chấn thương xương chậu và gãy xương chậu ở bệnh nhân với đa giác ở Ấn Độ."
+    },
+    "doi:10.1016/j.injury.2026.114056": {
+      "en": "Assessment of pelvic incidence in patients with fragility fractures of the pelvis: a multicenter retrospective case-control study.",
+      "vi": "Hỗ trợ tỷ lệ xương chậu cho bệnh nhân bị gãy xương chậu: một nghiên cứu về sự hồi tưởng của nhiều trường hợp kiểm soát."
+    },
+    "doi:10.1016/j.injury.2026.114026": {
+      "en": "Achilles tendon ruptures over twenty years in the United States: Long-term trends, pandemic disruption, and sex-specific activity patterns.",
+      "vi": "Achilles bị đứt gân hơn 20 năm ở Hoa Kỳ: xu hướng dài hạn, sự gián đoạn đại dịch, và các kiểu hoạt động cụ thể về tình dục."
+    },
+    "doi:10.1177/21514593261520848": {
+      "en": "Cephalomedullary Nailing for Garden I-II Subcapital Femoral Neck Fractures: A Retrospective Single-Center Case Series.",
+      "vi": "Đóng đinh cho Garden I-All suntal Fecttal Colations: một giải đấu một tâm chấn một chiều."
+    },
+    "doi:10.1177/23259671261463091": {
+      "en": "Sex-Based Disparities in the Utilization of Isolated Lateral Release Versus Medial Patellofemoral Ligament (MPFL) Reconstruction for Instability: A Nationwide Analysis of 19,374 Patients.",
+      "vi": "Sự bất bình đẳng tình dục trong việc thụ phấn cho việc giải phóng các bệnh nhân cách ly dị thuộc tiểu bang Medial Patellofectment (MPFL) tái cấu trúc cho sự bất khả xâm phạm: Một quốc gia phân tích rộng rãi của 19.374 bệnh nhân."
+    },
+    "doi:10.3389/fsurg.2026.1927609": {
+      "en": "One-year outcomes after surgery within 48 hours of admission for acute hip fractures occurring 1-3 months after ischemic stroke diagnosis: an exploratory retrospective cohort study.",
+      "vi": "Kết quả một năm sau khi phẫu thuật trong vòng 48 giờ thừa nhận gãy xương hông cấp tính xảy ra 17 tháng sau khi chẩn đoán đột quỵ thiếu máu cục bộ: một nghiên cứu tái tạo cơ thể."
+    },
+    "doi:10.3389/fsurg.2026.1993441": {
+      "en": "Femoral vein adventitial cystic disease misdiagnosed as deep vein thrombosis: a case report and diagnostic pitfall analysis.",
+      "vi": "Chứng rối loạn tâm lý tĩnh mạch sinh ra u nang bị chẩn đoán sai như rối loạn tĩnh mạch sâu: một báo cáo trường hợp và phân tích chẩn đoán bệnh trầm trọng."
     }
   }
 }
