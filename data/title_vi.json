@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-31T20:36:35+00:00",
+  "updated_at_utc": "2027-01-01T08:33:28+00:00",
   "translations": {
     "doi:10.1177/19386400261501524": {
       "en": "Surgical Intervention for Massive Lesions (>3cm2): Proceedings of the International Congress on Cartilage Repair of the Ankle.",
@@ -6743,8 +6743,8 @@
       "vi": "Triệu chứng thời gian đặc biệt và động cơ tự phục hồi cơn đau sau khi phẫu thuật cho bệnh thoái hóa tủy não."
     },
     "doi:10.1016/j.joca.2026.12.007": {
-      "en": "Stimulate to Relieve: Harnessing Bioelectronic Medicine in Osteoarthritis through Vagus Nerve Stimulation.",
-      "vi": "Kích thích cho Relieve: Harnessing Bimic Medicine in Osteoarthrtis thông qua thuật kích thích Vagus Nerve."
+      "en": "Stimulate to relieve: Harnessing bioelectronic medicine in osteoarthritis through vagus nerve stimulation.",
+      "vi": "Động cơ để giảm bớt: nhiễm sắc thể sinh học trong viêm khớp xương não thông qua kích thích thần kinh vagus."
     },
     "doi:10.1177/21925682261520234": {
       "en": "Evaluation of Paraspinal Muscle Quality Using Hounsfield Unit in Simple Elliptical Regions of Interest: Correlation With Magnetic Resonance Imaging-Based Intramuscular Fat Infiltration in Spine Surgery Patients.",
@@ -7241,6 +7241,390 @@
     "doi:10.3389/fsurg.2026.1993441": {
       "en": "Femoral vein adventitial cystic disease misdiagnosed as deep vein thrombosis: a case report and diagnostic pitfall analysis.",
       "vi": "Chứng rối loạn tâm lý tĩnh mạch sinh ra u nang bị chẩn đoán sai như rối loạn tĩnh mạch sâu: một báo cáo trường hợp và phân tích chẩn đoán bệnh trầm trọng."
+    },
+    "doi:10.1097/bot.0000000000003246": {
+      "en": "Uncorrected Preoperative Malnutrition Is Associated with Worse Outcomes after Operative Fixation of Diaphyseal Tibial Fractures.",
+      "vi": "Suy dinh dưỡng trước khi giải phẫu là kết hợp với những kết quả tệ hơn sau khi giải quyết các triệu chứng tiểu đường."
+    },
+    "doi:10.1097/bot.0000000000003302": {
+      "en": "Twenty Years of Grant-Funded Research by the Foundation for Orthopedic Trauma (FOT): What Impact Have We Made?",
+      "vi": "Hai mươi năm nghiên cứu về Kinh Thánh do Tổ chức Nghiên cứu về chấn thương chỉnh hình (FOT): Chúng ta đã gây ra những ảnh hưởng nào?"
+    },
+    "doi:10.1097/bot.0000000000003238": {
+      "en": "Surgical Fixation Enhances Discharge Independence in Elderly Patients With Fragility Fractures of the Pelvis.",
+      "vi": "Giải phẫu gia tăng khả năng độc lập trong bệnh nhân cao tuổi với các mối quan hệ phức tạp của Pelvis."
+    },
+    "doi:10.1097/bot.0000000000003270": {
+      "en": "Setting the Foundation for Orthopaedic Trauma Service, Education, and Research.",
+      "vi": "Thiết lập nền tảng cho Dịch vụ chấn thương chỉnh hình, giáo dục và nghiên cứu."
+    },
+    "doi:10.1097/bot.0000000000003282": {
+      "en": "Revisiting the Use of a Femoral Distractor for Provisional Reduction of Lateral Compression Pelvic Injuries: A Technical Trick.",
+      "vi": "Liên kết việc sử dụng một người bị bệnh tâm thần phân tâm để tạm thời dùng thuốc chống trầm cảm sau này: Một mánh khóe kỹ thuật."
+    },
+    "doi:10.1097/bot.0000000000003284": {
+      "en": "Rapid Visualization Assay Identifies Polymicrobial Bacterial Presence in 30 minutes: A Case Report of an Underdiagnosed Pediatric Osteomyelitis.",
+      "vi": "Khả năng hình ảnh hóa nhanh nhất trong vòng 30 phút nữa là chứng đa dạng sinh học. Một bản báo cáo của một bệnh viêm tủy sống tiểu đường."
+    },
+    "doi:10.1097/bot.0000000000003291": {
+      "en": "Plasma Metabolomic Profiling Discriminates Fracture-Related Infection From Uninfected Controls: A Prospective Case-Control Pilot Study.",
+      "vi": "Một cuộc nghiên cứu về phi công phi công siêu đẳng về khả năng dự đoán."
+    },
+    "doi:10.1097/bot.0000000000003264": {
+      "en": "Outcomes of One-Stage Infected Humerus Nonunion Repair in Patients With Prior Operative Fracture Fixation.",
+      "vi": "Kết quả của việc sửa chữa bệnh nhân một lần không liên quan đến bệnh nhân với việc mắc kẹt trước khi kết cấu."
+    },
+    "doi:10.1097/bot.0000000000003243": {
+      "en": "Nine Months of Fluoxetine Aids in the Reduction of Posttraumatic Stress Symptoms After a Traumatic Musculoskeletal Injury: A Randomized Controlled Trial.",
+      "vi": "Chín tháng của sự viện trợ Fluoxetine trong việc rút lại sự căng thẳng sau chấn thương tâm lý sau khi chấn thương Musculoskeleal Injury: một thử nghiệm kiểm soát ngẫu nhiên."
+    },
+    "doi:10.1097/bot.0000000000003240": {
+      "en": "Minimally Invasive Screw Fixation of Olecranon Fractures.",
+      "vi": "Một cách tối thiểu là sửa chữa các vết nứt của Olecranon."
+    },
+    "doi:10.1097/bot.0000000000003237": {
+      "en": "Fragmented Sleep and Opioid Medication Utilization During Hospitalization After Orthopaedic Trauma.",
+      "vi": "Trong thời gian nhập viện, sau chấn thương tâm lý."
+    },
+    "doi:10.1097/bot.0000000000003266": {
+      "en": "Fixation of Zone 2 Sacral Fractures Using a Novel Compressive Bolt: A Biomechanical Comparison.",
+      "vi": "Thay đổi khu vực 2 Saucracctal bằng cách sử dụng một bu lông nén Novel: một so sánh cơ học."
+    },
+    "doi:10.1097/bot.0000000000003235": {
+      "en": "Early Definitive Fixation and Risk of Deep Surgical Site Infection After Tibial Plateau ORIF: A Systematic Review and Meta-analysis.",
+      "vi": "Phòng chống khủng bố và nguy cơ nhiễm trùng nghiêm trọng sau khi xét nghiệm động mạch chủ của Tibiial Review và phân tích gộp."
+    },
+    "doi:10.1097/bot.0000000000003278": {
+      "en": "Building Toward International Orthopaedic Trauma Success: Collaborative Models for Sustainable Trauma Care in Low- and Middle-Income Countries.",
+      "vi": "Dự án xây dựng đối với thành công chấn thương tâm lý quốc tế: Mô hình hợp tác cho chăm sóc chấn thương có thể duy trì được tại các nước có thu nhập thấp và trung tâm."
+    },
+    "doi:10.1097/bot.0000000000003244": {
+      "en": "An Analysis of Risk Factors for Failure After Operative Treatment of Displaced Femoral Neck Fractures in Patients 18-60 Years of Age.",
+      "vi": "Phân tích các yếu tố rủi ro cho sự thất bại sau khi điều trị bằng phẫu thuật thay thế các rối loạn cảm xúc ở cổ trong bệnh nhân 18-60 năm tuổi."
+    },
+    "doi:10.1097/bot.0000000000003239": {
+      "en": "A Comprehensive Guide to Tibial Nailing Systems for Short Segment Nailing Procedures.",
+      "vi": "Một hướng dẫn hợp lý đến hệ thống đóng đinh Tibial cho những thủ tục ngắn gọn."
+    },
+    "PMC:PMC13920108": {
+      "en": "Two-year outcomes after decompression alone, short-segment fusion, and long-segment fusion for degenerative lumbar scoliosis with spinal stenosis: a descriptive retrospective cohort study",
+      "vi": "Kết quả hai năm sau khi giảm áp lực một mình, hợp hạch ngắn, và hợp hạch lâu dài cho bệnh xơ cứng xương sống thoái hóa với chứng suy nhược cột sống: một nghiên cứu phản xạ phản xạ."
+    },
+    "PMC:PMC13920062": {
+      "en": "The association between drain number and postoperative wound complications after lumbar fusion surgery: a propensity score-matched cohort study",
+      "vi": "Sự kết hợp giữa số ống thoát nước và biến chứng vết thương sau phẫu thuật kết hợp tủy sống: một nghiên cứu tập thể có xu hướng tương ứng với nhau"
+    },
+    "doi:10.1097/corr.0000000000004252": {
+      "en": "The Forward Movement: Amplifying Black Voices on Race and Orthopaedics-Withstanding the Waves.",
+      "vi": "Phong trào phía trước: Apllaze Black Voices on Race and Orthopadics- song song với sóng."
+    },
+    "doi:10.52628/92.4.15793": {
+      "en": "Percutaneous decompression, sclerotherapy and bone marrow concentrate injection for aneurysmal bone cysts: a retrospective case series.",
+      "vi": "Nhiễm trùng da, liệu pháp trị liệu và tủy xương tập trung tiêm cho u nang xương phình mạch: một loạt các trường hợp hồi tưởng."
+    },
+    "doi:10.1097/corr.0000000000004237": {
+      "en": "Not the Last Word: Surgeons Are From Mars, Patients Are From Venus.",
+      "vi": "Không phải từ cuối cùng: Các bác sĩ phẫu thuật đến từ Sao Hỏa, bệnh nhân đến từ sao Kim."
+    },
+    "doi:10.52628/92.4.15500": {
+      "en": "Long-term outcomes of tumor megaprostheses in patients with musculoskeletal tumors of the lower extremity: Implant survival and functional outcomes.",
+      "vi": "Kết quả lâu dài của khối u là những khối u này trong bệnh nhân với những khối u musculoskeleleal ở đầu cùng dưới: sự sống còn và kết quả chức năng."
+    },
+    "doi:10.52628/92.4.15624": {
+      "en": "Lengxi Pill is associated with enhanced cartilage autophagy in osteoarthritis through modulation of the PI3K-AKT-mTOR pathway.",
+      "vi": "Lãnhxi Pill có liên quan đến sự tự động hóa tăng cường trong viêm khớp xương não thông qua sự điều chỉnh của con đường PI3K-AK-AK-mTOR."
+    },
+    "doi:10.1371/journal.pone.0364839": {
+      "en": "Does Tai Chi improve self-reported ankle stability and sensorimotor function in individuals with chronic ankle instability? A systematic review and multilevel meta-analysis.",
+      "vi": "Tai Chi có cải thiện khả năng tự bảo vệ mắt cá chân và chức năng cảm biến của những cá nhân bị bất ổn ở mắt cá chân không?"
+    },
+    "doi:10.1111/os.70502": {
+      "en": "Clinical and Radiographic Outcomes of the Femoral Neck System Versus Cannulated Compression Screws for Pauwels Type III Femoral Neck Fractures: A Retrospective Study.",
+      "vi": "Những kết quả lâm sàng và phóng xạ của hệ thống đùi vô luân đối lập với những cái vít nén có thể được kích thích cho các cặp hợp chất Pauwels Type III Fecimact necks: Một cuộc nghiên cứu về cấu trúc tái thiết."
+    },
+    "doi:10.52628/92.4.15777": {
+      "en": "Bankart repair with biceps tenodesis versus Bankart repair with SLAP repair in patients over 35 years.",
+      "vi": "Thợ sửa chữa ngân hàng với bắp tay mười phần mềm so với việc sửa chữa SLAP cho bệnh nhân hơn 35 năm."
+    },
+    "doi:10.1371/journal.pone.0364835": {
+      "en": "Association between hip disorders and sagittal spinal deformity: A 10-year nationwide cohort study.",
+      "vi": "Liên kết giữa rối loạn hông và sự biến dạng cột sống: một cuộc nghiên cứu trên toàn quốc 10 năm."
+    },
+    "doi:10.52628/92.4.16097": {
+      "en": "Anatomical injury severity profiles among survivors of road traffic injuries in southwestern Colombia.",
+      "vi": "Hồ sơ chấn thương nghiêm trọng nghiêm trọng của những người sống sót sau chấn thương giao thông trên đường ở tây nam Colombia."
+    },
+    "doi:10.1097/corr.0000000000004260": {
+      "en": "What Do Registries Not Record After the Operation? The Value of the Achieved Postoperative Alignment for Identifying Revision After TKA: A Nested-model Analysis.",
+      "vi": "Những gì đăng ký không được ghi lại sau chiến dịch? Giá trị của Achieved sau khi giải phẫu cho việc nhận dạng Revision sau TKA: một phân tích tổ chức-model."
+    },
+    "doi:10.1016/j.bone.2026.118233": {
+      "en": "Vertex-wise lumbar vertebral surface asymmetry in professional male cricket fast bowlers.",
+      "vi": "Xương sống động vật học trên bề mặt aymmetry trong những tay ném bóng đàn ông chuyên nghiệp."
+    },
+    "PMC:PMC13925997": {
+      "en": "The “Single‐Sling” Technique: Anterior Cruciate Ligament Autograft Hamstring Semitendinosus and Gracilis Graft Preparation With Equal Strand Tension",
+      "vi": "SingleSling Technique: Một phần liên quan đến việc đóng đinh hệ thần kinh tự động tự động tự động tự động lên dây thần kinh Setendinosus và Graclis Graft prepare With aphex và lo lắng"
+    },
+    "PMC:PMC13926115": {
+      "en": "The Suture Pull‐Through Technique With Preorganized Suture Management for Labral Reconstruction or Augmentation During Hip Arthroscopy",
+      "vi": "Chương trình Suture kéo xe qua Technique với Hệ thống Quản lý Cơ chế có tổ chức để xây dựng lại hệ thống thí nghiệm hoặc tái cấu trúc trong thời gian nghiên cứu hip Arthroscopy"
+    },
+    "doi:10.1002/atn2.70435": {
+      "en": "The Suture Pull-Through Technique With Preorganized Suture Management for Labral Reconstruction or Augmentation During Hip Arthroscopy.",
+      "vi": "Hệ thống quản lý công nghệ thông qua Technique có tổ chức để xây dựng lại hệ thống thí nghiệm hay tái cấu trúc trong thời gian nghiên cứu hip Arthroscopy."
+    },
+    "PMC:PMC13926510": {
+      "en": "The Endoscopic Debridement, Ostectomy, Medial Release, and Radiofrequency Procedure With Gastrocnemius Recession Improves Pain and Function in Patients With Recalcitrant Plantar Fasciitis at 6‐Month Follow‐Up",
+      "vi": "Cuộc tranh luận nội soi, phẫu thuật cắt ống dẫn tinh, truyền thông và tiến trình chẩn đoán thông thường với việc giải phẫu mô phỏng đã cải thiện cơn đau và chức năng trong bệnh nhân với bệnh nhân với chứng viêm vòi trứng tái phát ở số 6"
+    },
+    "doi:10.1002/ars2.70187": {
+      "en": "The Endoscopic Debridement, Ostectomy, Medial Release, and Radiofrequency Procedure With Gastrocnemius Recession Improves Pain and Function in Patients With Recalcitrant Plantar Fasciitis at 6-Month Follow-Up.",
+      "vi": "Cuộc tranh luận nội soi, phẫu thuật cắt ống dẫn tinh, truyền thông, và tiến trình thông thường với mô phỏng cách thức giải phẫu tâm lý học cải thiện cơn đau và chức năng trong bệnh nhân với bệnh nhân với chứng viêm vòi trứng tái phát ở mức 6Month follow-Up."
+    },
+    "doi:10.1002/atn2.70418": {
+      "en": "The \"Single-Sling\" Technique: Anterior Cruciate Ligament Autograft Hamstring Semitendinosus and Gracilis Graft Preparation With Equal Strand Tension.",
+      "vi": "Single-Sling\" Technique: một bộ phận tự động đóng đinh Ligaft Ham string Setendinosus và Graclis Graft Pref Preclique với sự căng thẳng ngang nhau."
+    },
+    "PMC:PMC13926843": {
+      "en": "Prophylactic knee bracing for primary injury prevention in sports: Biomechanical support but inconsistent clinical evidence—A systematic review",
+      "vi": "Nhiễm trùng đầu gối gây thương tổn chính trong thể thao: hỗ trợ cơ khí nhưng không phù hợp với các bằng chứng lâm sàng - một xem xét hệ thống"
+    },
+    "doi:10.1002/jeo2.71043": {
+      "en": "Prophylactic knee bracing for primary injury prevention in sports: Biomechanical support but inconsistent clinical evidence-A systematic review.",
+      "vi": "Nhiễm trùng đầu gối gây thương tổn chính trong thể thao: hỗ trợ cơ khí nhưng không phù hợp với các bằng chứng-A hệ thống."
+    },
+    "PMC:PMC13926476": {
+      "en": "Pediatric Cheerleading Injuries Occur in Age‐Dependent Patterns Before and After the 2020 US Cheer Rule Standardization",
+      "vi": "Biểu đồ cổ vũ cho trẻ sơ sinh trước và sau khi chế độ cổ vũ của Mỹ vào năm 2020"
+    },
+    "doi:10.1002/ars2.70184": {
+      "en": "Pediatric Cheerleading Injuries Occur in Age-Dependent Patterns Before and After the 2020 US Cheer Rule Standardization.",
+      "vi": "Hoạt náo viên trẻ vị thành niên trước và sau chế độ cổ vũ của Mỹ năm 2020."
+    },
+    "doi:10.1002/ars2.70190": {
+      "en": "Open Latarjet Procedure for Anterior Shoulder Instability Is Associated With Greater Internal Rotation Strength Deficits Than Arthroscopic Bankart Repair at 6 Months.",
+      "vi": "Mở Latarjet Procedure cho Bộ Nội Vụ Teddy Instity là kết hợp với sức mạnh thay đổi nội bộ hơn so với bảo vệ ngân hàng nghệ thuật nghệ thuật Arthrcopic ở 6 tháng."
+    },
+    "PMC:PMC13926475": {
+      "en": "Open Latarjet Procedure for Anterior Shoulder Instability Is Associated With Greater Internal Rotation Strength Deficits Than Arthroscopic Bankart Repair at 6 Months",
+      "vi": "Mở Latarjet Procedure for A nội vụ Teddy Instity là kết hợp với sức mạnh thay đổi nội bộ hơn so với công việc sửa chữa tại 6 tháng"
+    },
+    "PMC:PMC13926842": {
+      "en": "Lateral extra‐articular tenodesis is frequently performed during revision anterior cruciate ligament reconstruction with slope‐reducing osteotomy, but its additional clinical benefit remains uncertain: A systematic review",
+      "vi": "Phần bổ sung thêm vào tinh hoàn sau này thường được thực hiện trong quá trình hiệu chỉnh dây chằng trước khi tái tạo lại với độ dốc gây ra sự phân giải tinh hoàn, nhưng lợi ích lâm sàng bổ sung vẫn chưa chắc chắn: Một cuộc xem xét hệ thống"
+    },
+    "doi:10.1002/jeo2.71056": {
+      "en": "Lateral extra-articular tenodesis is frequently performed during revision anterior cruciate ligament reconstruction with slope-reducing osteotomy, but its additional clinical benefit remains uncertain: A systematic review.",
+      "vi": "Sự giải phẫu ngoại khóa thường được thực hiện trong quá trình chỉnh sửa dây chằng phía trước với sự phân giải độ dốc, nhưng lợi ích lâm sàng bổ sung vẫn chưa chắc chắn: Một sự xem xét hệ thống."
+    },
+    "PMC:PMC13926873": {
+      "en": "Joint instability beyond laxity: A cross‐joint scoping review with a proposed six‐axis vocabulary, the STABLE Hexagon",
+      "vi": "Liên kết bất ổn vượt quá sự lỏng lẻo: Một bài phê bình đối chiếu với một đề xuất sáu từ vựng trục kích thích, hệ thống Hexagon STable"
+    },
+    "doi:10.1002/jeo2.71061": {
+      "en": "Joint instability beyond laxity: A cross-joint scoping review with a proposed six-axis vocabulary, the STABLE Hexagon.",
+      "vi": "Kết hợp bất ổn vượt ra ngoài sự lỏng lẻo: một bài phê bình chéo kết hợp với một từ vựng sáu trục đề xuất, hệ thống Hexagon STable."
+    },
+    "doi:10.1016/j.knee.2026.104733": {
+      "en": "Ipsilateral knee pain in patients with hip osteoarthritis despite the absence of radiographic knee osteoarthritis: associated factors and clinical course after total hip arthroplasty.",
+      "vi": "Đau đầu gối của bệnh nhân bị viêm khớp hông mặc dù không có viêm xương đầu gối phóng xạ: yếu tố liên quan và khóa học lâm sàng sau khi hoàn toàn co thắt hông."
+    },
+    "PMC:PMC13925999": {
+      "en": "Intrameniscal Biological Augmentation With Platelet‐Rich Plasma During Arthroscopic Meniscal Repair: A Surgical Technique",
+      "vi": "Intrameniscal Biugmentation With DeteletRich Plasma Trong thời gian Arthrcoic Meniscal thợ sửa chữa: Một phương pháp phẫu thuật kỹ thuật"
+    },
+    "doi:10.1002/atn2.70429": {
+      "en": "Intrameniscal Biological Augmentation With Platelet-Rich Plasma During Arthroscopic Meniscal Repair: A Surgical Technique.",
+      "vi": "Intrameniscal Biugmentation With Detlet-Rich Plasma Trong thời gian Arthrcoic Meniscal thợ sửa chữa: một phòng phẫu thuật Technique."
+    },
+    "PMC:PMC13926840": {
+      "en": "High awareness but persistent misconceptions regarding robotic assistance in arthroplasty: A multicentre UK cross‐sectional survey",
+      "vi": "Ý thức cao nhưng hiểu lầm dai dẳng liên quan đến sự trợ giúp của robot trong lĩnh vực nghệ thuật: một cuộc khảo sát hàng loạt của Anh qua các hoạt động giải phẫu"
+    },
+    "doi:10.1002/jeo2.71058": {
+      "en": "High awareness but persistent misconceptions regarding robotic assistance in arthroplasty: A multicentre UK cross-sectional survey.",
+      "vi": "Ý thức cao nhưng hiểu lầm dai dẳng liên quan đến sự trợ giúp của người máy trong ngành nghệ thuật: một cuộc khảo sát xuyên đại nước Anh."
+    },
+    "doi:10.1097/bot.0000000000003334": {
+      "en": "Glucagon-like Peptide-1 Agonist Usage is Not Associated with Tibial Shaft Fracture Nonunion: A Large Database Retrospective Study.",
+      "vi": "Glucagon-như Peptide-1 Agonist không được liên kết với không có kết cấu Tibial: một cuộc nghiên cứu tái thiết cơ sở dữ liệu lớn."
+    },
+    "doi:10.1002/atn2.70446": {
+      "en": "Endoscopic Pubic Symphysis Debridement and Symphysectomy for Osteomyelitis Using Arthroscopic Techniques.",
+      "vi": "Viêm màng ngoài màng não sử dụng phương pháp kỹ thuật thẩm mỹ."
+    },
+    "PMC:PMC13925998": {
+      "en": "Endoscopic Pubic Symphysis Debridement and Symphysectomy for Osteomyelitis Using Arthroscopic Techniques",
+      "vi": "Viêm màng ngoài màng não sử dụng phương pháp kỹ thuật thẩm mỹ để cắt bỏ các triệu chứng viêm màng não mãn tính."
+    },
+    "PMC:PMC13926844": {
+      "en": "Classical contraindications were not independently associated with patient dissatisfaction after medial opening‐wedge high tibial osteotomy",
+      "vi": "Các khóa huấn luyện cổ điển không đơn độc liên kết với bệnh nhân bất mãn sau khi truyền thông mở giải phẫu xương hàm cao"
+    },
+    "doi:10.1002/jeo2.71055": {
+      "en": "Classical contraindications were not independently associated with patient dissatisfaction after medial opening-wedge high tibial osteotomy.",
+      "vi": "Các khóa huấn luyện cổ điển không đơn thuần liên kết với bệnh nhân bất mãn sau khi truyền thông mở đường cao cấp xương hàm."
+    },
+    "PMC:PMC13926116": {
+      "en": "Arthroscopic‐Assisted Anatomic Reconstruction of Coracoclavicular and Acromioclavicular Ligament With Tensionable Cerclage Tape and Hamstring Tendon for Chronic Acromioclavicular Joint Dislocation",
+      "vi": "Bộ phận tái cấu trúc nghệ thuật của Coracoclale và Acromiclavel Ligament với băng keo phân phối căng thẳng và Ham string Tdon cho sự phân chia kinh niên."
+    },
+    "doi:10.1002/atn2.70443": {
+      "en": "Arthroscopic-Assisted Anatomic Reconstruction of Coracoclavicular and Acromioclavicular Ligament With Tensionable Cerclage Tape and Hamstring Tendon for Chronic Acromioclavicular Joint Dislocation.",
+      "vi": "Phòng chống vi phạm bản quyền - tổ chức tái cấu trúc Anatomic của Coracoclale và Acromioclale Ligament với băng keo phân phối căng thẳng và Ham string Tendon cho việc phân phối kinh niên."
+    },
+    "PMC:PMC13926845": {
+      "en": "Arthroscopic meniscus allograft transplantation using bone‐bridge fixation is associated with improved patient‐reported outcomes at mid‐term follow‐up: A prospective longitudinal study focusing on medial meniscus allograft transplantation",
+      "vi": "Bệnh nhân đã được cải thiện kết quả tại giữa niên đại học theo sau: Một nghiên cứu dài tương lai tập trung vào việc cấy ghép đàn ông truyền thông toàn vẹn."
+    },
+    "doi:10.1002/jeo2.71059": {
+      "en": "Arthroscopic meniscus allograft transplantation using bone-bridge fixation is associated with improved patient-reported outcomes at mid-term follow-up: A prospective longitudinal study focusing on medial meniscus allograft transplantation.",
+      "vi": "Cơ quan cấy ghép động vật học bằng cách sử dụng cầu xương liên kết với kết quả đã được cải thiện của bệnh nhân ở giữa kỳ tiếp theo: một nghiên cứu dài tương lai tập trung vào việc cấy ghép đàn ông truyền thông."
+    },
+    "doi:10.1371/journal.pone.0364293": {
+      "en": "A Cumulative index of relative cervical spinal cord narrowing across multiple cervical levels and its clinical association in community-dwelling residents.",
+      "vi": "Một chỉ số chữa trị của tủy sống não thu hẹp qua nhiều cấp độ cổ tử cung và liên kết lâm sàng với những cư dân chăm sóc cộng đồng."
+    },
+    "doi:10.1016/j.joca.2026.12.015": {
+      "en": "3'tRNAAsp(GTC)-derived fragment links inflammation to post-transcriptional reprogramming in chondrocytes during osteoarthritis.",
+      "vi": "3'RNA ASp(GTC) có liên kết viêm sau khi tái lập trình trong tế bào trong thời kỳ viêm màng não."
+    },
+    "PMC:PMC13920660": {
+      "en": "Topical Application of Acemannan‐Enriched Microemulsion in the Treatment of Severe Diabetic Foot Ulcer: A Case Report",
+      "vi": "Ứng dụng cao cấp của Acemannan Enminriched Microemultion trong việc điều trị bệnh tiểu đường nghiêm trọng Chân Ulcer: A Case Report"
+    },
+    "doi:10.1002/ccr3.74220": {
+      "en": "Topical Application of Acemannan-Enriched Microemulsion in the Treatment of Severe Diabetic Foot Ulcer: A Case Report.",
+      "vi": "Ứng dụng cao cấp của Acemannan-Enriched Microemultion trong phương pháp điều trị của Bộ Ngoại giao Chân Ulcer nghiêm trọng: A Case Report."
+    },
+    "doi:10.1177/18632521261521262": {
+      "en": "Radiographic and perioperative outcomes of pemberton, dega, and salter osteotomy for residual acetabular dysplasia: A single-center cohort study.",
+      "vi": "Chương trình phóng xạ và kết quả hoạt động không hoạt động của bệnh than, dega, và muối làm phẫu thuật cắt lớp cho chứng rối loạn nhịp tim còn sót lại: một nghiên cứu tập thể đơn."
+    },
+    "PMC:PMC13919797": {
+      "en": "Radiographic and perioperative outcomes of pemberton, dega, and salter osteotomy for residual acetabular dysplasia: A single-center cohort study",
+      "vi": "Hình phóng xạ và kết quả hoạt động không hợp tác của peberton, dega, và muối Oseter oste phẫu thuật cắt lớp còn sót lại của cơ thể con rối: một cuộc nghiên cứu đơn tập thể"
+    },
+    "doi:10.1016/j.injury.2026.114059": {
+      "en": "Total humeral reconstruction as a limb-salvage solution for severe post-traumatic humeral destruction: A consecutive single-centre case series.",
+      "vi": "Hoàn toàn tái tạo lại là một giải pháp liên tục cho sự phá hủy sau chấn thương nghiêm trọng sau chấn thương tâm lý: một loạt các vụ án một lần liên tiếp."
+    },
+    "doi:10.1097/bot.0000000000003332": {
+      "en": "Rise in Dual Plate Fixation and Humeral Shaft Fractures: An Institutional Perspective and Cost Analysis of Single vs Dual Plates.",
+      "vi": "Đứng lên tại Dual colate và Humeral Shaft Fratation: Một phối cảnh hiến pháp và chi phí phân tích các đĩa đơn và các giá trị."
+    },
+    "doi:10.1097/bot.0000000000003333": {
+      "en": "In Vivo Assessment of AMP2, a Novel Ceramic-Binding BMP-2, with Bone Marrow Aspirate in the Chronic Caprine Tibial Defect Model.",
+      "vi": "Trong Vvo Assesment of AMP2, một Novel Ceraming-BMP-2, với xương Marrow Aspirate trong Mô hình phòng thủ của Thời Gian."
+    },
+    "doi:10.1016/j.injury.2026.114039": {
+      "en": "Transsacral treatment of unstable FFP IVb fractures of the posterior pelvic ring along the S1 transsacral corridor - Where can implants be anchored to compress the fractures?",
+      "vi": "Cách điều trị xuyên đại dương bằng cách bẻ gãy xương chậu không ổn định dọc theo hành lang S1 transsacral - nơi có thể cấy ghép để nén các xương gãy?"
+    },
+    "doi:10.1136/bmjsem-2026-003425": {
+      "en": "ACL injury incidence and return to play in Finnish women's football: a five-season prospective study.",
+      "vi": "Tỉ lệ chấn thương ACL và trở lại chơi bóng đá của phụ nữ Phần Lan: một nghiên cứu tương lai năm mùa."
+    },
+    "doi:10.1177/23259671261511378": {
+      "en": "The Financial and Performance Burden of Ulnar Collateral Ligament Surgery in Major League Baseball: A 3-Tier Cost Framework With Matched Control Analysis.",
+      "vi": "Một khung chi phí 3-Tier hoạt động với phân tích kiểm soát phù hợp."
+    },
+    "doi:10.1177/23259671261506769": {
+      "en": "Stem Cell-Based Therapies for Osteoarthritis and Sports Medicine-Related Musculoskeletal Conditions: Regulatory, Clinical, and Emerging Access Pathways in the United States.",
+      "vi": "Điều kiện của tế bào gốc-Basment Therapies cho bệnh viêm màng cứng cực tím và Thể thao Y học-Reculoskeleal: Điều kiện điều tiết, phòng khám, và Emerging đường ra vào ở Hoa Kỳ."
+    },
+    "doi:10.1177/23259671261497853": {
+      "en": "Pectoralis Major Rupture During the Bench Press: A Systematic Video Analysis of Injury Patterns.",
+      "vi": "Phân tích video hệ thống về mẫu tổn thương trong thời kỳ báo chí Bench: Một đoạn phim được phân tích theo hệ thống."
+    },
+    "doi:10.1177/23259671261511706": {
+      "en": "Increasing Total Cholesterol Is Associated With Knee Osteoarthritis Diagnosis After Anterior Cruciate Ligament Reconstruction: A Retrospective Study.",
+      "vi": "Gia tăng toàn bộ Cholesterol là liên kết với viêm màng não Osteoarthrosis Sau khi bị đóng đinh lên cột sống: Một cuộc nghiên cứu tái thiết."
+    },
+    "doi:10.1177/23259671261511694": {
+      "en": "Biomechanical Comparison of Suture Configurations and Residual Tear Size in Repair of Midbody Radial Tears of the Lateral Meniscus: A Porcine Model Study.",
+      "vi": "Sự so sánh cơ học về cấu hình Suture và kích cỡ nước mắt tái tạo trong việc sửa chữa những giọt nước mắt phóng xạ Midybody của Meniscus: Một cuộc nghiên cứu kiểu mẫu Porcine."
+    },
+    "doi:10.1016/j.artd.2026.102247": {
+      "en": "A Novel Low-Profile Intra-Incisional Pin Guide Improves Accuracy and Consistency in Robotic-Assisted Total Knee Arthroplasty Pin Placement: A Sawbone Validation Study.",
+      "vi": "Một tờ Novel Low Profile Intra-Incistional Pin Guide cải thiện tính chính xác và tính hợp nhất trong tập đoàn robot- Assisted althopopopopopopy Pin Place: Một cuộc nghiên cứu kiểm tra xương rồng."
+    },
+    "PMC:PMC13925610": {
+      "en": "A Novel Low-Profile Intra-Incisional Pin Guide Improves Accuracy and Consistency in Robotic-Assisted Total Knee Arthroplasty Pin Placement: A Sawbone Validation Study",
+      "vi": "Một chương trình hướng dẫn về sự chính xác và nhất quán trong nhóm Robot - Assisted althopopopopopopy Pin Place: Một cuộc nghiên cứu kiểm tra xương rồng"
+    },
+    "doi:10.1016/j.artd.2026.102183": {
+      "en": "Reviewing the Google Reviews of Arthroplasty Surgeons: Patterns and Implications for Practice Evaluation and Improvement.",
+      "vi": "Xem lại Google Reviews of Artroplasy S Docs: khuôn mẫu và phép nhân để thực hành định giá và cải thiện."
+    },
+    "PMC:PMC13925633": {
+      "en": "Reviewing the Google Reviews of Arthroplasty Surgeons: Patterns and Implications for Practice Evaluation and Improvement",
+      "vi": "Xem lại Google Reviews of Artroplasy S Docs: Mẫu và phép nhân để thực hiện định giá và cải thiện"
+    },
+    "doi:10.1177/23259671261512335": {
+      "en": "Posterior Deltoid Thickness After Rotator Cuff Repair: Response.",
+      "vi": "Sự dày đặc bên trong Deltoid sau khi sửa chữa Rotator Cuff: trả lời."
+    },
+    "doi:10.1016/j.artd.2026.102233": {
+      "en": "Machine Learning Models for Predicting Hospital Readmission Following Total Joint Arthroplasty: A Systematic Review and Meta-Analysis.",
+      "vi": "Máy học mô hình để dự đoán sự tham gia của bệnh viện sau tổng tham gia: Một cuộc kiểm tra hệ thống và phân tích gộp."
+    },
+    "PMC:PMC13925640": {
+      "en": "Machine Learning Models for Predicting Hospital Readmission Following Total Joint Arthroplasty: A Systematic Review and Meta-Analysis",
+      "vi": "Máy học mô hình cho việc dự đoán chương trình đọc bệnh viện theo sau Tổng bộ tham gia: Một cuộc kiểm tra hệ thống và phân tích gộp"
+    },
+    "doi:10.1016/j.artd.2026.102236": {
+      "en": "Intraoperative Stress Angles as Predictors of Postoperative Coronal Alignment in Robotic-Assisted Medial Unicompartmental Knee Arthroplasty.",
+      "vi": "Sự căng thẳng không hoạt động với tư cách là những nhà tiên đoán về thời kỳ hậu phẫu thuật kết hợp với robot- Hỗ trợ Medial Unicompartment knee Artroplasy."
+    },
+    "PMC:PMC13925601": {
+      "en": "Intraoperative Stress Angles as Predictors of Postoperative Coronal Alignment in Robotic-Assisted Medial Unicompartmental Knee Arthroplasty",
+      "vi": "Hội chứng căng thẳng không hoạt động với tư cách là những nhà tiên đoán của thời kỳ hậu phẫu thuật kết hợp với robot- Hỗ trợ Medial Unicompartent knee Artroplasy"
+    },
+    "doi:10.1016/j.artd.2026.102245": {
+      "en": "Hospital-Wide Readmission Performance Is Associated With THA and TKA Readmission Performance Under the CMS Hospital Readmissions Reduction Program.",
+      "vi": "Hiệu suất đọc sách của bệnh viện là kết hợp với 3A và TKA đọc sách dưới chương trình đọc sách của bệnh viện CMS."
+    },
+    "PMC:PMC13925614": {
+      "en": "Hospital-Wide Readmission Performance Is Associated With THA and TKA Readmission Performance Under the CMS Hospital Readmissions Reduction Program",
+      "vi": "Việc đọc sách theo chiều hướng bệnh viện được kết hợp với 3A và TKA đọc được thực hiện dưới chương trình đọc sách của bệnh viện CMS"
+    },
+    "doi:10.1177/23259671261508267": {
+      "en": "Greater Postoperative Medial Proximal Tibial Angle Is Associated With Failure to Recover Presymptomatic Sports Activity After High Tibial Osteotomy.",
+      "vi": "Các hoạt động thể thao đa năng sau khi giải phẫu hạch bạch cầu cao hơn liên kết với thất bại trong việc khôi phục lại Presymptomatic hoạt động thể thao sau khi giải phẫu thần kinh cao cấp Tibial Oste."
+    },
+    "doi:10.1177/23259671261511828": {
+      "en": "Area Deprivation Index as an Independent Factor of Surgical Delay After Anterior Cruciate Ligament Injury.",
+      "vi": "Chỉ số thiệt hại khu vực là một yếu tố độc lập của phẫu thuật trì hoãn sau khi bị đóng đinh vào tù."
+    },
+    "doi:10.3389/fsurg.2026.1991100": {
+      "en": "Two-year outcomes after decompression alone, short-segment fusion, and long-segment fusion for degenerative lumbar scoliosis with spinal stenosis: a descriptive retrospective cohort study.",
+      "vi": "Kết quả hai năm sau khi giảm áp lực một mình, hợp hạch ngắn, và hợp hạch lâu dài cho bệnh xơ cứng xương sống thoái hóa với chứng suy nhược cột sống: một nghiên cứu phản xạ."
+    },
+    "doi:10.3389/fsurg.2026.1899304": {
+      "en": "The association between drain number and postoperative wound complications after lumbar fusion surgery: a propensity score-matched cohort study.",
+      "vi": "Sự kết hợp giữa số ống thoát nước và các biến chứng vết thương sau phẫu thuật kết hợp tủy sống: một nghiên cứu tập thể có xu hướng tương ứng với nhau."
+    },
+    "doi:10.3389/fsurg.2026.2052312": {
+      "en": "Physiology-guided surgical decision-making in polytrauma: linking shock index, perfusion markers, and the timing of damage control versus definitive surgery.",
+      "vi": "Sinh lý học giải phẫu ở polytrauma: liên kết chỉ số sốc điện, đánh dấu tiếp xúc, và thời gian kiểm soát thiệt hại so với phẫu thuật dứt khoát."
+    },
+    "doi:10.1177/23259671261501358": {
+      "en": "Long-Term Changes in Plantar Pressure After Full-Thickness Peroneus Longus Tendon Harvest: A Pedobarographic Study.",
+      "vi": "Cuộc thăm dò dài thay đổi trong áp suất nhà máy sau khi bệnh dịch tràn ngập Peroneus Longus Tendon Thu hoạch: một cuộc nghiên cứu chuyên môn."
+    },
+    "doi:10.1177/2050313x261518462": {
+      "en": "Clinical outcomes of artificial dermis-assisted skin grafting for diabetic foot gangrene stump reconstruction: A case series.",
+      "vi": "Kết quả lâm sàng của việc lột da nhân tạo ghép với nhau để tái tạo lại gốc tiểu đường: một chuỗi trường hợp."
+    },
+    "doi:10.1016/j.tcr.2026.101509": {
+      "en": "Irreducible posterolateral elbow dislocation caused by buttonholing of radial head through lateral capsule: A case report.",
+      "vi": "Một bản báo cáo."
+    },
+    "PMC:PMC13920655": {
+      "en": "Irreducible posterolateral elbow dislocation caused by buttonholing of radial head through lateral capsule: A case report",
+      "vi": "Một báo cáo về vụ án."
     }
   }
 }
